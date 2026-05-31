@@ -67,7 +67,7 @@
     "Icon": "rbxassetid://111270635333643"
   },
   "FarronCreek": {
-    "Name": "farron creek ⌛",
+    "Name": "farron creek ?",
     "Tags": [
       "Community"
     ],
@@ -388,7 +388,7 @@
     "Icon": "rbxassetid://73678409141768"
   },
   "PeacefulPlateau": {
-    "Name": "peaceful plateau ⌛",
+    "Name": "peaceful plateau ?",
     "Tags": [
       "Community"
     ],
@@ -631,7 +631,7 @@
         "Weight": 1
       },
       "ModernRavenrock": {
-        "Weight": 10
+        "Weight": 1
       },
       "RavenRanch": {
         "Weight": 1
@@ -1023,7 +1023,7 @@
     "Unavailable": true
   },
   "SwampRock": {
-    "Unavailable": false,
+    "Unavailable": true,
     "Name": "swamp rock",
     "Tags": [
       "Community"

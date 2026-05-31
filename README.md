@@ -3,7 +3,7 @@
 
 A repo that contains lists of content inside untitled tag game.
 
-We will only update this every major update.
+We will only update this every update.
 
 
 ## Why did we make this?

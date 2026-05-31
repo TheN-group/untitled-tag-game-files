@@ -74,7 +74,7 @@
   "skeleton": {
     "Rarity": "Mythic",
     "Image": "rbxassetid://17580996055",
-    "Description": "man im dead 💀",
+    "Description": "man im dead ??",
     "DisplayName": "skeleton"
   },
   "Leprechaun": {
@@ -177,7 +177,7 @@
   },
   "employee": {
     "Image": "rbxassetid://17581178891",
-    "Description": "man im a great asset to the company 💀",
+    "Description": "man im a great asset to the company ??",
     "Exclude": true,
     "Rarity": "Legendary",
     "DisplayName": "employee"
@@ -192,7 +192,7 @@
   },
   "toony": {
     "Image": "rbxassetid://17599383150",
-    "Description": "man im all tooned up 💀",
+    "Description": "man im all tooned up ??",
     "AuthorsNew": "1448365173",
     "Rarity": "Mythic",
     "Author": "geocolada",
@@ -216,7 +216,6 @@
     "Image": "rbxassetid://17617086834",
     "Description": "4 freaking studs",
     "Rarity": "Admin",
-    "AdminOnly": true,
     "Variants": {
       "Enraged": {
         "Image": "rbxassetid://17618539228",
@@ -224,6 +223,7 @@
         "DisplayName": "4 freaking studs"
       }
     },
+    "AdminOnly": true,
     "DisplayName": "scp-096"
   },
   "Vampire": {
@@ -345,16 +345,16 @@
     "AuthorsNew": "320935834"
   },
   "TreasureFinder": {
-    "Rarity": "Outrageous",
+    "AuthorsNew": [
+      "704409337",
+      "3900962844"
+    ],
     "Image": "rbxassetid://18769330288",
     "Description": "dude i suck at this",
     "Exclude": true,
     "Price": 0,
     "Author": "shinonWasTaken & 23sanx",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ],
+    "Rarity": "Outrageous",
     "DisplayName": "treasurerer"
   },
   "AprilFools_Bob": {
@@ -504,11 +504,11 @@
     "DisplayName": "astronaut",
     "Image": "rbxassetid://18868881503",
     "Exclude": true,
-    "Rarity": "Outrageous",
     "AuthorsNew": [
       "704409337",
       "3900962844"
-    ]
+    ],
+    "Rarity": "Outrageous"
   },
   "drone": {
     "Image": "rbxassetid://17600045598",
@@ -784,13 +784,13 @@
   "TrackRunner": {
     "Image": "rbxassetid://17713547536",
     "Description": "she a runner she a trackstar",
-    "DisplayName": "track runner",
-    "Author": "maplazalea & shaddinaround",
-    "Rarity": "Epic",
     "AuthorsNew": [
       "195818320",
       "179214622"
-    ]
+    ],
+    "Author": "maplazalea & shaddinaround",
+    "Rarity": "Epic",
+    "DisplayName": "track runner"
   },
   "god": {
     "Image": "rbxassetid://18307772546",
@@ -901,13 +901,13 @@
   "Janitor": {
     "Image": "rbxassetid://18771492464",
     "Description": "im moppin 'ere",
-    "DisplayName": "janitor",
-    "Author": "ChandelureBoi & Niclekk",
-    "Rarity": "Epic",
     "AuthorsNew": [
       "1632374261",
       "724254153"
-    ]
+    ],
+    "Author": "ChandelureBoi & Niclekk",
+    "Rarity": "Epic",
+    "DisplayName": "janitor"
   },
   "THEBLOXER": {
     "Image": "rbxassetid://128250763905061",
@@ -932,7 +932,7 @@
     "AuthorsNew": "153586043"
   },
   "Knight": {
-    "Description": "LEEEEEROOOOOOOOOOY JENKIIIIINNNS",
+    "Rarity": "Outrageous",
     "Price": 0,
     "Author": "shinonWasTaken & 23sanx",
     "Variants": {
@@ -945,11 +945,11 @@
     "DisplayName": "knight",
     "LikeAndGroup": true,
     "Image": "rbxassetid://18309579270",
-    "Rarity": "Outrageous",
     "AuthorsNew": [
       "704409337",
       "3900962844"
-    ]
+    ],
+    "Description": "LEEEEEROOOOOOOOOOY JENKIIIIINNNS"
   },
   "nightguard": {
     "Image": "rbxassetid://116287517793946",
@@ -1041,13 +1041,13 @@
   "Cardiobunny": {
     "Image": "rbxassetid://18312589833",
     "Description": "murderous tendencies out the wazoo",
-    "DisplayName": "cardiobunny",
-    "Author": "shinonWasTaken & 23sanx",
-    "Rarity": "Mythic",
     "AuthorsNew": [
       "704409337",
       "3900962844"
-    ]
+    ],
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Mythic",
+    "DisplayName": "cardiobunny"
   },
   "Samurai": {
     "Image": "rbxassetid://136640068908045",
@@ -1398,12 +1398,12 @@
     "Image": "rbxassetid://108409761929374",
     "Description": "my potions are too strong for you",
     "Exclude": true,
-    "Rarity": "Outrageous",
-    "Author": "shinonWasTaken & 23sanx",
     "AuthorsNew": [
       "704409337",
       "3900962844"
     ],
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Outrageous",
     "DisplayName": "wizard"
   },
   "SCARECROW": {
@@ -1425,13 +1425,13 @@
   "Detective": {
     "Image": "rbxassetid://18309980307",
     "Description": "You are: Detective",
-    "DisplayName": "detective",
-    "Author": "shinonWasTaken & 23sanx",
-    "Rarity": "Mythic",
     "AuthorsNew": [
       "704409337",
       "3900962844"
-    ]
+    ],
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Mythic",
+    "DisplayName": "detective"
   },
   "witch": {
     "Image": "rbxassetid://102177185622232",
@@ -1444,13 +1444,13 @@
   "Scientist": {
     "Image": "rbxassetid://90970995183033",
     "Description": "ze healing is not as rewarding as ze hurting",
-    "DisplayName": "scientist",
-    "Author": "shinonWasTaken & 23sanx",
-    "Rarity": "Mythic",
     "AuthorsNew": [
       "704409337",
       "3900962844"
-    ]
+    ],
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Mythic",
+    "DisplayName": "scientist"
   },
   "TheComedian": {
     "Image": "rbxassetid://124677749805798",
@@ -1608,13 +1608,13 @@
   "Drakobloxxer": {
     "Image": "rbxassetid://129697909721570",
     "Description": "YOU MUST DIEEEE",
-    "DisplayName": "DRAKOBLOXXER",
-    "Author": "ChandelureBoi and Eef_X3 ",
-    "Rarity": "Epic",
     "AuthorsNew": [
       "1632374261",
       "177714903"
-    ]
+    ],
+    "Author": "ChandelureBoi and Eef_X3 ",
+    "Rarity": "Epic",
+    "DisplayName": "DRAKOBLOXXER"
   },
   "lsplash": {
     "Image": "rbxassetid://17599726968",
@@ -1711,7 +1711,7 @@
   "1x1x1x1": {
     "Rarity": "Outrageous",
     "Image": "rbxassetid://17580061485",
-    "Description": "d��������������ng.........you got owned...",
+    "Description": "d??????????????ng.........you got owned...",
     "DisplayName": "1x1x1x1"
   },
   "PRINCESS": {
@@ -1781,24 +1781,24 @@
   "ShortFuse": {
     "Image": "rbxassetid://80430844055890",
     "Description": "\"IM DA BOMB\" - ChandelureBoi",
-    "DisplayName": "shortfuse",
-    "Author": "maplazalea and shaddinaround",
-    "Rarity": "Epic",
     "AuthorsNew": [
       "195818320",
       "179214622"
-    ]
+    ],
+    "Author": "maplazalea and shaddinaround",
+    "Rarity": "Epic",
+    "DisplayName": "shortfuse"
   },
   "PlagueDoctor": {
     "Image": "rbxassetid://18312522334",
     "Description": "oh good heavens, it's worse than i thought.",
     "Exclude": true,
-    "Rarity": "Outrageous",
-    "Author": "shinonWasTaken & 23sanx",
     "AuthorsNew": [
       "704409337",
       "3900962844"
     ],
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Outrageous",
     "DisplayName": "pestilent"
   },
   "Chance Taker": {
@@ -2105,11 +2105,11 @@
   "BILL": {
     "Image": "rbxassetid://129279366688453",
     "Description": "im beautiful and i know it",
-    "Rarity": "Legendary",
     "AuthorsNew": [
       "195818320",
       "179214622"
     ],
+    "Rarity": "Legendary",
     "Author": "maplazalea and shaddinaround",
     "Variants": {
       "bill_handsome": {
@@ -2137,13 +2137,13 @@
     "LikeAndGroup": true,
     "Image": "rbxassetid://18325895613",
     "Description": "smells like teen spirit",
-    "Rarity": "Outrageous",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
     "AuthorsNew": [
       "704409337",
       "3900962844"
     ],
+    "Price": 0,
+    "Author": "shinonWasTaken & 23sanx",
+    "Rarity": "Outrageous",
     "DisplayName": "rockstar"
   },
   "testingoutfit": {
@@ -2217,16 +2217,16 @@
     "AuthorsNew": "687076701"
   },
   "vaultboy": {
-    "Rarity": "Outrageous",
+    "AuthorsNew": [
+      "704409337",
+      "3900962844"
+    ],
     "Image": "rbxassetid://139186300067310",
     "Description": "i feel like war does change but idk that's just me guys",
     "Exclude": true,
     "Price": 0,
     "Author": "shinonWasTaken & 23sanx",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ],
+    "Rarity": "Outrageous",
     "DisplayName": "vault man"
   },
   "chef": {
@@ -2263,7 +2263,7 @@
     "Image": "rbxassetid://97215158809159",
     "Rarity": "Transcendental",
     "Price": 1000,
-    "Description": "🗿",
+    "Description": "??",
     "DisplayName": "rock"
   },
   "ChickenBucket": {
@@ -2293,13 +2293,13 @@
   "browncoat": {
     "Image": "rbxassetid://75324262176418",
     "Description": "brains...",
-    "DisplayName": "browncoat",
-    "Author": "ChandelureBoi & Niclekk",
-    "Rarity": "Epic",
     "AuthorsNew": [
       "1632374261",
       "724254153"
-    ]
+    ],
+    "Author": "ChandelureBoi & Niclekk",
+    "Rarity": "Epic",
+    "DisplayName": "browncoat"
   },
   "silverfit": {
     "Rarity": "Epic",
