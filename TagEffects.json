@@ -114,7 +114,7 @@
   "popup": {
     "Rarity": "Mythic",
     "Image": "rbxassetid://17613047791",
-    "Description": "D?O? ?Y?O?U? ?W?A?N?T? ?F?R?E?E? ?T?I?X????? ?C?O?I?N?S??????? ?C?L?I?C?K? ?H?E?R?E?",
+    "Description": "D̶O̴ ̸Y̶O̴U̸ ̴W̴A̴N̷T̸ ̴F̸R̵E̶E̸ ̸T̶I̴X̶?̸?̴ ̸C̵O̸I̴N̴S̸?̴?̵?̷ ̶C̸L̵I̶C̴K̶ ̴H̴E̷R̷E̷",
     "DisplayName": "popup"
   },
   "rightclickcut": {
@@ -144,7 +144,7 @@
   "ice": {
     "Rarity": "Epic",
     "Image": "rbxassetid://17637267628",
-    "Description": "????? ??????? ???????",
+    "Description": "早上好中国 现在我有冰激淋 我很喜欢冰激淋",
     "DisplayName": "ice"
   },
   "PaperGarfield": {
@@ -506,7 +506,7 @@
   },
   "tomb": {
     "Image": "rbxassetid://18322854834",
-    "Description": "RIP ??",
+    "Description": "RIP 💀",
     "AuthorsNew": "1448365173",
     "Author": "geocolada",
     "Rarity": "Outrageous",

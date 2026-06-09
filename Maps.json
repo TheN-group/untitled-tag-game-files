@@ -4,7 +4,7 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.407843, 0.192157, 0.192157",
     "Unavailable": true,
     "Icon": "rbxassetid://78701953358598"
   },
@@ -14,19 +14,19 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.403922, 0.74902, 0.431373",
     "Unavailable": true,
     "Icon": "rbxassetid://118037547153808"
   },
   "SinkingRocketArena": {
-    "Color": null,
+    "Color": "0.690196, 0.203922, 0.0392157",
     "Unavailable": true,
     "Name": "sinking rocket arena",
     "Icon": "rbxassetid://17448815127"
   },
   "HauntedMansion": {
     "Name": "haunted mansion",
-    "Color": null,
+    "Color": "0.411765, 0.25098, 0.156863",
     "Unavailable": false,
     "Variants": {
       "MellowMansion": {
@@ -43,7 +43,7 @@
     "Tags": [
       "Testing"
     ],
-    "Color": null,
+    "Color": "0.615686, 0.615686, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://92860666117332"
   },
@@ -52,7 +52,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.364706, 0.443137, 0.580392",
     "Author": "vert (@verticoz)",
     "Icon": "rbxassetid://119471836943330",
     "Unavailable": true
@@ -62,19 +62,19 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://111270635333643"
   },
   "FarronCreek": {
-    "Name": "farron creek ?",
+    "Name": "farron creek",
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.270588, 0.435294, 0.0784314",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://18762633278",
-    "Unavailable": false
+    "Unavailable": true
   },
   "RealisticGlassHouses": {
     "Unavailable": true,
@@ -82,7 +82,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.419608, 0.682353, 1",
     "Author": "codin",
     "Icon": "rbxassetid://102739125051490",
     "Weight": 20
@@ -92,7 +92,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.282353, 0.717647, 0.917647",
     "Author": "kupi (@kupiofficial) & true_pavuk (@ratpi352)",
     "Icon": "rbxassetid://101945493984707",
     "Unavailable": true
@@ -102,7 +102,7 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.423529, 0.2, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://138518977961570"
   },
@@ -111,7 +111,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.243137, 0.576471, 0.223529",
     "Author": "BoxGuy67 (@Icantfly67) & BaconDad (@RBX_BaconDad)",
     "Icon": "rbxassetid://122214357670195",
     "Unavailable": true
@@ -121,7 +121,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.333333, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://8829642481"
   },
@@ -131,7 +131,7 @@
       "Legacy",
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.305882, 0.588235, 0.227451",
     "Unavailable": true,
     "Icon": "rbxassetid://138325884301608"
   },
@@ -140,7 +140,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.172549, 0.211765, 0.152941",
     "Author": "kupi (@kupiofficial) & iBan (@iDeezBlox)",
     "Icon": "rbxassetid://95065379610389",
     "Unavailable": true
@@ -151,12 +151,12 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.74902, 0.733333, 0.509804",
     "Unavailable": true,
     "Icon": "rbxassetid://105400572729123"
   },
   "InitiationCrossroads": {
-    "Color": null,
+    "Color": "0.290196, 0.160784, 0.545098",
     "Unavailable": true,
     "Name": "ci crossroads",
     "Icon": "rbxassetid://89292410615831"
@@ -167,7 +167,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.380392, 0.337255, 0.305882",
     "Unavailable": true,
     "Icon": "rbxassetid://130803538427379"
   },
@@ -176,7 +176,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0156863, 0.356863, 0.345098",
     "Author": "@SnowyCrest",
     "Icon": "rbxassetid://124966408421459",
     "Unavailable": true
@@ -186,7 +186,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.427451, 0, 0.00784314",
     "Author": "redekbo (@redekbob)",
     "Icon": "rbxassetid://117042408528016",
     "Unavailable": false
@@ -196,7 +196,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.160784, 0.0941176, 0.364706",
     "Author": "Fork (@XxZiegfriedxX)",
     "Icon": "rbxassetid://110381136280413",
     "Unavailable": true
@@ -206,7 +206,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.278431, 0.686275, 1",
     "Author": "mypic (@mypic1)  & iBan (@ibanfata)",
     "Icon": "rbxassetid://128118123614834",
     "Unavailable": true
@@ -217,7 +217,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.819608, 0.792157, 0.505882",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://120890290860010",
     "Weight": 15
@@ -227,7 +227,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "1, 0.388235, 0.14902",
     "Unavailable": true,
     "Variants": {
       "RavenRockXMAS": {
@@ -244,14 +244,14 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.32549, 0.729412, 1",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://128799035859367",
     "Unavailable": false
   },
   "Bloxburg": {
     "Name": "bloxburg",
-    "Color": null,
+    "Color": "0.164706, 0.639216, 1",
     "Unavailable": false,
     "Icon": "rbxassetid://15739378255",
     "Variants": {
@@ -259,7 +259,7 @@
         "Weight": 10
       },
       "ModernBloxburg": {
-        "Weight": 10
+        "Weight": 5
       },
       "Chinatown": {
         "Weight": 10
@@ -270,21 +270,20 @@
     }
   },
   "RavageRock": {
-    "Name": "ravage rock",
+    "Name": "ravage rock ⌛",
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.47451, 0, 0",
     "Author": "sprites (@XanjwarHdALT)",
-    "Icon": "rbxassetid://18762752878",
-    "Unavailable": true
+    "Icon": "rbxassetid://18762752878"
   },
   "CreepyPaths": {
     "Name": "creepypaths",
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0.211765, 0.588235, 0.52549",
     "Unavailable": true,
     "Icon": "rbxassetid://96029466690134"
   },
@@ -293,14 +292,14 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.176471, 0.184314, 0.329412",
     "Author": "@Xxshotgunfloodchamp1 & @brobrothersforever",
     "Icon": "rbxassetid://17844407419",
     "Unavailable": true
   },
   "FactionAction": {
     "Name": "faction action (wip)",
-    "Color": null,
+    "Color": "0.156863, 0.160784, 0.290196",
     "Unavailable": false,
     "Variants": [],
     "Icon": "rbxassetid://16748276431"
@@ -310,7 +309,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.643137, 0.34902",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://137150131345442",
     "Unavailable": true
@@ -320,7 +319,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.329412, 0.129412, 0.00784314",
     "Unavailable": true,
     "Icon": "rbxassetid://114623644024138"
   },
@@ -330,7 +329,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.807843, 0.870588, 0.882353",
     "Unavailable": true,
     "Icon": "rbxassetid://110633917137282"
   },
@@ -339,7 +338,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.741176, 0.988235, 1",
     "Author": "vert (@verticoz)",
     "Icon": "rbxassetid://17844200995",
     "Unavailable": true
@@ -350,7 +349,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.709804, 0.737255, 0.764706",
     "Unavailable": true,
     "Icon": "rbxassetid://109900487896405"
   },
@@ -359,7 +358,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.290196, 0.160784, 0.545098",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://96503097032757",
     "Unavailable": true
@@ -369,7 +368,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://107755638414080"
   },
@@ -378,7 +377,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0, 0.517647, 0",
     "Unavailable": true,
     "Variants": {
       "SatansStronghold": {
@@ -388,26 +387,26 @@
     "Icon": "rbxassetid://73678409141768"
   },
   "PeacefulPlateau": {
-    "Name": "peaceful plateau ?",
+    "Name": "peaceful plateau",
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.239216, 0.596078, 0",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://107233880836521",
-    "Unavailable": false
+    "Unavailable": true
   },
   "RavenRockXMAS": {
     "Name": "xmas raven rock",
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0.615686, 0.835294, 0.788235",
     "Unavailable": true,
     "Icon": "rbxassetid://124760556878616"
   },
   "SantasStronghold": {
-    "Color": null,
+    "Color": "0.831373, 0.980392, 1",
     "Icon": "rbxassetid://17448971262",
     "Variants": {
       "SatansStronghold": {
@@ -422,7 +421,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.501961, 0.701961, 1",
     "Author": "i dunno",
     "Icon": "rbxassetid://132794939903703",
     "Weight": 20
@@ -432,7 +431,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.372549, 0.0745098, 0.0431373",
     "Author": "sprites (@XanjwarHdALT)",
     "Icon": "rbxassetid://18762632472",
     "Unavailable": true
@@ -443,7 +442,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.854902, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://9514021324"
   },
@@ -452,7 +451,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.411765, 0.25098, 0.156863",
     "Unavailable": true,
     "Icon": "rbxassetid://8549728884"
   },
@@ -461,7 +460,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.54902, 0.180392",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://136828919958297",
     "Unavailable": true
@@ -471,7 +470,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.556863, 1, 0.458824",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://18762632669",
     "Unavailable": true
@@ -481,7 +480,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.713726, 0.509804, 1",
     "Author": "golden (@Niclekk)",
     "Icon": "rbxassetid://120512867953325",
     "Unavailable": false
@@ -491,7 +490,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://95971815539021"
   },
@@ -501,7 +500,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.654902, 1, 0.529412",
     "Unavailable": true,
     "Icon": "rbxassetid://100146458888100"
   },
@@ -510,7 +509,7 @@
     "Tags": [
       "Testing"
     ],
-    "Color": null,
+    "Color": "0.615686, 0.615686, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://82861252125433"
   },
@@ -520,7 +519,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.784314, 0.717647, 0.458824",
     "Unavailable": true,
     "Icon": "rbxassetid://115646079112312"
   },
@@ -531,7 +530,7 @@
       "Community",
       "Competitive"
     ],
-    "Color": null,
+    "Color": "0.615686, 0.313726, 0.141176",
     "Unavailable": true,
     "Icon": "rbxassetid://75135081382501"
   },
@@ -541,7 +540,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0784314, 0.666667, 0.521569",
     "Unavailable": true,
     "Icon": "rbxassetid://90748531204303"
   },
@@ -550,7 +549,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0, 0.0156863",
     "Author": "@arcadeant",
     "Icon": "rbxassetid://137506206064662",
     "Unavailable": true
@@ -561,7 +560,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.972549, 0.607843",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://98213317272800",
     "Weight": 15
@@ -571,7 +570,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0, 1, 0.0666667",
     "Author": "@ZappyZooms",
     "Icon": "rbxassetid://113774718243470",
     "Unavailable": true
@@ -581,7 +580,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.333333, 0.498039, 0.270588",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://107959598076115",
     "Unavailable": true
@@ -591,13 +590,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://129157553663584"
   },
   "Skylands": {
     "Name": "skylands",
-    "Color": null,
+    "Color": "0.290196, 0.160784, 0.545098",
     "Unavailable": true,
     "Icon": "rbxassetid://103570166345124",
     "VoidGoesToSpawns": true
@@ -607,7 +606,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.141176, 0.113725, 0.113725",
     "Author": "vert (@verticoz)",
     "Icon": "rbxassetid://94111091378850",
     "Unavailable": true
@@ -617,24 +616,24 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.784314, 0.227451, 0.0588235",
     "Unavailable": true,
     "Icon": "rbxassetid://9225216251"
   },
   "RavenRock": {
     "Name": "raven rock",
-    "Color": null,
+    "Color": "0.486275, 0.776471, 0.713726",
     "Unavailable": false,
     "Icon": "rbxassetid://15739396912",
     "Variants": {
       "ZenRock": {
-        "Weight": 1
+        "Weight": 10
       },
       "ModernRavenrock": {
-        "Weight": 1
+        "Weight": 5
       },
       "RavenRanch": {
-        "Weight": 1
+        "Weight": 10
       }
     }
   },
@@ -643,7 +642,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://85469165207093"
   },
@@ -653,7 +652,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.376471, 0.513726, 0.764706",
     "Unavailable": true,
     "Icon": "rbxassetid://9522478048"
   },
@@ -662,13 +661,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.235294, 0.498039, 0.352941",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://103060821415928",
     "Unavailable": true
   },
   "BloxCity": {
-    "Color": null,
+    "Color": "0.47451, 0.956863, 1",
     "Unavailable": true,
     "Name": "blox city (wip)",
     "Icon": "rbxassetid://15739378255"
@@ -678,7 +677,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.486275, 0.498039, 0.341176",
     "Author": "butter (@montemajami)",
     "Icon": "rbxassetid://122167422342846",
     "Unavailable": true
@@ -688,7 +687,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.184314, 0.184314, 0.184314",
     "Unavailable": true,
     "Icon": "rbxassetid://94521739706690"
   },
@@ -699,7 +698,7 @@
       "Community",
       "Competitive"
     ],
-    "Color": null,
+    "Color": "0.596078, 0.678431, 0.545098",
     "Unavailable": true,
     "Icon": "rbxassetid://9514021473"
   },
@@ -708,7 +707,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.643137, 0.235294, 0.976471",
     "Author": "FunkyPurple (@0OFunkyPurple)",
     "Icon": "rbxassetid://95229026850394",
     "Unavailable": true
@@ -718,7 +717,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.643137, 0.34902",
     "Author": "golden (@Niclekk) & maple (@maplazalea)",
     "Icon": "rbxassetid://87591435486547",
     "Unavailable": true
@@ -728,7 +727,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.54902, 0.180392",
     "Author": "sprites (@XanjwarHdALT)",
     "Icon": "rbxassetid://102454630631624",
     "Unavailable": true
@@ -738,7 +737,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.564706, 0.647059, 0.568627",
     "Author": "@SnowyCrest",
     "Icon": "rbxassetid://82538836818669",
     "Unavailable": true
@@ -748,12 +747,12 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.47451, 0.956863, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://15739378255"
   },
   "AquaArena": {
-    "Color": null,
+    "Color": "0.290196, 0.290196, 0.890196",
     "Unavailable": true,
     "Name": "aqua arena",
     "Icon": "rbxassetid://115850299731296"
@@ -763,7 +762,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "1, 0.52549, 0.270588",
     "Unavailable": true,
     "Variants": {
       "Lava Bloxburg": {
@@ -787,12 +786,12 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.882353, 0.458824",
     "Unavailable": true,
     "Icon": "rbxassetid://110372871274376"
   },
   "4GlassHouses": {
-    "Color": null,
+    "Color": "0.333333, 0.666667, 1",
     "Unavailable": true,
     "Name": "4-way glass houses",
     "Icon": "rbxassetid://16719345506"
@@ -803,13 +802,13 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.309804, 0.298039, 0.25098",
     "Unavailable": true,
     "Icon": "rbxassetid://120204671837108"
   },
   "Construction": {
     "Name": "construction",
-    "Color": null,
+    "Color": "0.698039, 0.87451, 0.835294",
     "Author": "@TippmanPaintball",
     "Icon": "rbxassetid://122359923238978",
     "Unavailable": true
@@ -819,7 +818,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.980392, 0.886275, 1",
     "Author": "kupi (@kupiofficial) & dylusional (@dylude0)",
     "Icon": "rbxassetid://104049633579621",
     "Unavailable": true
@@ -830,7 +829,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.235294, 0.309804, 0.223529",
     "Unavailable": true,
     "Icon": "rbxassetid://101569190947407"
   },
@@ -840,7 +839,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.356863, 0.341176, 0.321569",
     "Unavailable": true,
     "Icon": "rbxassetid://9514021187"
   },
@@ -849,13 +848,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0666667, 0.639216, 0.133333",
     "Author": "sune (@ssunareii)",
     "Icon": "rbxassetid://129188574626439",
     "Unavailable": true
   },
   "ss2": {
-    "Color": null,
+    "Color": "0.831373, 0.980392, 1",
     "Unavailable": true,
     "Name": "santa's stronghold reboot (wip)",
     "Icon": "rbxassetid://135645851118660"
@@ -865,7 +864,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://91866526276008"
   },
@@ -875,7 +874,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.67451, 0.74902, 0.607843",
     "Unavailable": true,
     "Icon": "rbxassetid://130666185196422"
   },
@@ -884,7 +883,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.305882, 0.756863, 0.203922",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://77559566647488",
     "Unavailable": true
@@ -894,7 +893,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.294118, 0.0431373, 0.0470588",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://115683689925683",
     "Unavailable": false
@@ -905,7 +904,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.572549, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://9514021024"
   },
@@ -914,7 +913,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.333333, 0.666667, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://8561238171"
   },
@@ -923,17 +922,17 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "1, 0, 0.866667",
     "Unavailable": true,
     "Icon": "rbxassetid://137862402184891"
   },
   "GlassHouses": {
     "Name": "glass houses",
-    "Color": null,
+    "Color": "0.333333, 0.666667, 1",
     "Unavailable": false,
     "Variants": {
       "RealisticGlassHouses": {
-        "Weight": 10
+        "Weight": 5
       },
       "MedievalGlassHouses": {
         "Weight": 10
@@ -953,7 +952,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.4, 0",
     "Unavailable": true,
     "Icon": "rbxassetid://127747591773049"
   },
@@ -963,7 +962,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0, 1, 0.85098",
     "Unavailable": true,
     "Icon": "rbxassetid://15131363195"
   },
@@ -972,7 +971,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.113725, 0.298039, 0.0705882",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://18762633278",
     "Unavailable": true
@@ -982,7 +981,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0, 1",
     "Author": "@menatrobel & itss (@itssuperman35)",
     "Icon": "rbxassetid://94554957343097",
     "Unavailable": true
@@ -992,7 +991,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.666667, 0.972549, 1",
     "Author": "kupi (@kupiofficial)",
     "Icon": "rbxassetid://78606249288790",
     "Unavailable": true
@@ -1002,14 +1001,14 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0666667, 0.639216, 0.133333",
     "Author": "maple (@maplazalea)",
     "Icon": "rbxassetid://84348614507994",
     "Unavailable": true
   },
   "SlappyRoads": {
     "Name": "slappyroads",
-    "Color": null,
+    "Color": "0.305882, 0.756863, 0.203922",
     "Unavailable": true,
     "Icon": "rbxassetid://134100206880668",
     "VoidGoesToSpawns": true
@@ -1017,7 +1016,7 @@
   "ModernEra": {
     "Name": "modern era",
     "Weight": 15,
-    "Color": null,
+    "Color": "0.737255, 0.317647, 0.0156863",
     "Author": "@Zora560",
     "Icon": "rbxassetid://93909862901184",
     "Unavailable": true
@@ -1028,13 +1027,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0470588, 0.192157, 0.0627451",
     "Author": "sprites (@XanjwarHdALT)",
     "Icon": "rbxassetid://132224331147664",
     "Weight": 15
   },
   "BoringBastion": {
-    "Color": null,
+    "Color": "0.415686, 0.415686, 0.415686",
     "Unavailable": true,
     "Name": "boring bastion",
     "Icon": "rbxassetid://107648785850446"
@@ -1044,7 +1043,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.164706, 0.639216, 1",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://135645851118660",
     "Unavailable": true
@@ -1054,18 +1053,18 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.407843, 0.407843, 0.407843",
     "Unavailable": true,
     "Icon": "rbxassetid://119516336936071"
   },
   "WalledGlassHouses": {
-    "Color": null,
+    "Color": "0.309804, 0.501961, 0.784314",
     "Unavailable": true,
     "Name": "walled glass houses",
     "Icon": "rbxassetid://100130545118625"
   },
   "Area51": {
-    "Color": null,
+    "Color": "0.141176, 0.152941, 0.203922",
     "Name": "area 51",
     "Icon": "rbxassetid://74224349966856"
   },
@@ -1074,7 +1073,7 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.34902, 0.45098, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://94762027379837"
   },
@@ -1083,7 +1082,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.00784314, 0.352941, 0.0509804",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://18762632669",
     "Unavailable": true
@@ -1093,7 +1092,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.705882, 1, 0.32549",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://8549729461",
     "Unavailable": true
@@ -1103,7 +1102,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0.286275, 1, 0.0705882",
     "Unavailable": true,
     "Variants": {
       "ParallelRoads": {
@@ -1127,7 +1126,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.835294, 0.227451, 0.239216",
     "Unavailable": true,
     "Icon": "rbxassetid://9514019897"
   },
@@ -1136,7 +1135,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.505882, 0.337255, 0.223529",
     "Unavailable": true,
     "Icon": "rbxassetid://103504316917599"
   },
@@ -1145,7 +1144,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.643137, 0.34902",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://137150131345442",
     "Unavailable": true
@@ -1155,7 +1154,7 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://93993429759823"
   },
@@ -1164,7 +1163,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.760784, 0.713726, 0.705882",
     "Author": "mypic (@mypic1)",
     "Icon": "rbxassetid://130963870688347",
     "Unavailable": true
@@ -1174,7 +1173,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://105972089928900"
   },
@@ -1183,7 +1182,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.545098, 0.67451, 0.482353",
     "Author": "i dunnor",
     "Icon": "rbxassetid://128365255615633",
     "Unavailable": true
@@ -1193,7 +1192,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.831373, 0.980392, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://8571300913"
   },
@@ -1202,7 +1201,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.960784, 0.803922, 0.188235",
     "Unavailable": true,
     "Icon": "rbxassetid://8549729846"
   },
@@ -1211,19 +1210,19 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://135645851118660"
   },
   "AprilFoolsRavenRock": {
-    "Color": null,
+    "Color": "0.486275, 0.776471, 0.713726",
     "Unavailable": true,
     "Name": "raven rock (legacy)",
     "Icon": "rbxassetid://135645851118660"
   },
   "RocketArena": {
     "Name": "rocket arena",
-    "Color": null,
+    "Color": "0.690196, 0.14902, 0.0784314",
     "Unavailable": true,
     "Icon": "rbxassetid://17448815127",
     "Variants": {
@@ -1242,7 +1241,7 @@
     }
   },
   "CandyLand": {
-    "Color": null,
+    "Color": "0.968627, 0.545098, 0.839216",
     "Unavailable": true,
     "Name": "candy land",
     "Icon": "rbxassetid://112441209002369"
@@ -1253,7 +1252,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.729412, 0.643137, 0.533333",
     "Unavailable": true,
     "Icon": "rbxassetid://139346736806354"
   },
@@ -1263,7 +1262,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.501961, 0.701961, 1",
     "Author": "i dunno",
     "Icon": "rbxassetid://76327158400123",
     "Weight": 20
@@ -1273,7 +1272,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://125639625243003"
   },
@@ -1282,7 +1281,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.85098, 0.337255, 0.917647",
     "Author": "maple (@maplazalea)",
     "Icon": "rbxassetid://71317300690782",
     "Unavailable": true
@@ -1292,7 +1291,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.278431, 0.686275, 1",
     "Author": "mypic (@mypic1)",
     "Icon": "rbxassetid://103922914290036",
     "Unavailable": true
@@ -1302,7 +1301,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://131874758097046"
   },
@@ -1312,13 +1311,13 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.431373, 0.584314, 0.305882",
     "Unavailable": true,
     "Icon": "rbxassetid://73145935618260"
   },
   "SlapArena": {
     "Name": "slaparena",
-    "Color": null,
+    "Color": "0.305882, 0.756863, 0.203922",
     "Unavailable": true,
     "Icon": "rbxassetid://92287738443024",
     "VoidGoesToSpawns": true
@@ -1328,7 +1327,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://135645851118660"
   },
@@ -1337,7 +1336,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.164706, 0.639216, 1",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://18615710706",
     "Unavailable": true
@@ -1348,7 +1347,7 @@
       "Legacy",
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.505882, 0.505882, 0.505882",
     "Unavailable": true,
     "Icon": "rbxassetid://89927529481991"
   },
@@ -1357,7 +1356,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.129412, 0.129412, 0.129412",
     "Unavailable": true,
     "Icon": "rbxassetid://113344074924691"
   },
@@ -1366,7 +1365,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 1, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://75690909755664"
   },
@@ -1375,13 +1374,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0745098, 0.4, 1",
     "Author": "maple (@maplazalea)",
     "Icon": "rbxassetid://111747229623216",
     "Unavailable": true
   },
   "hm2": {
-    "Color": null,
+    "Color": "0.831373, 0.980392, 1",
     "Unavailable": true,
     "Name": "haunted mansion reboot (wip)",
     "Icon": "rbxassetid://135645851118660"
@@ -1391,7 +1390,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.4, 0.654902, 0.294118",
     "Author": "@Ronkhus",
     "Icon": "rbxassetid://114178523202873",
     "Unavailable": true
@@ -1401,14 +1400,14 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.576471, 0.776471, 0.427451",
     "Author": "@SnowyCrest",
     "Icon": "rbxassetid://17861155185",
     "Unavailable": true
   },
   "ChaosCanyon": {
     "Name": "chaos canyon",
-    "Color": null,
+    "Color": "0.960784, 0.803922, 0.188235",
     "Unavailable": false,
     "Variants": {
       "FarronCreek": {
@@ -1420,22 +1419,21 @@
   "FestiveTown2": {
     "Name": "festive town",
     "Weight": 15,
-    "Color": null,
+    "Color": "0.372549, 0.207843, 0.705882",
     "Unavailable": false,
     "Icon": "rbxassetid://84423907130095"
   },
   "ToyArena": {
-    "Name": "toy arena",
+    "Name": "toy arena ⌛",
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.4, 0.321569",
     "Author": "Bloxerise (@Squistic)",
-    "Icon": "rbxassetid://126396927728689",
-    "Unavailable": true
+    "Icon": "rbxassetid://126396927728689"
   },
   "wuhbluh": {
-    "Color": null,
+    "Color": "0, 0, 0",
     "Unavailable": true,
     "Name": "wuhbluh",
     "Icon": "rbxassetid://135645851118660"
@@ -1445,13 +1443,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.560784, 1, 0.494118",
     "Author": "i dunno",
     "Icon": "rbxassetid://127089536845588",
-    "Unavailable": false
+    "Unavailable": true
   },
   "CrossPaths": {
-    "Color": null,
+    "Color": "0.47451, 0.815686, 1",
     "Unavailable": false,
     "Name": "crosspaths",
     "Icon": "rbxassetid://128276370864973"
@@ -1461,7 +1459,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.196078, 0.372549, 0.196078",
     "Author": "@Woomyko",
     "Icon": "rbxassetid://18762633100",
     "Unavailable": true
@@ -1471,7 +1469,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.905882, 0.690196",
     "Author": "mypic (@mypic1)",
     "Icon": "rbxassetid://135457015599322",
     "Unavailable": true
@@ -1482,7 +1480,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.85098, 0.337255, 0.917647",
     "Author": "maple (@maplazalea)",
     "Icon": "rbxassetid://123427539456128",
     "Unavailable": true
@@ -1492,7 +1490,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "1, 0.513726, 0.952941",
     "Unavailable": true,
     "Variants": {
       "4GlassHouses": {
@@ -1510,7 +1508,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.898039, 0.988235, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://81751684311054"
   },
@@ -1519,7 +1517,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.607843, 0.262745",
     "Author": "sune (@ssunareii)",
     "Icon": "rbxassetid://18762632105",
     "Unavailable": true
@@ -1529,7 +1527,7 @@
     "Tags": [
       "Silly"
     ],
-    "Color": null,
+    "Color": "0.34902, 0.45098, 0.615686",
     "Unavailable": true,
     "Icon": "rbxassetid://80982237945893"
   },
@@ -1539,7 +1537,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.360784, 0.388235, 0.435294",
     "Author": "bobo (@Pokehero132)",
     "Icon": "rbxassetid://134944239377724",
     "Weight": 15
@@ -1549,7 +1547,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.737255, 0.317647, 0.0156863",
     "Unavailable": true,
     "Icon": "rbxassetid://123952304951522"
   },
@@ -1558,7 +1556,7 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.156863, 0.498039, 0.278431",
     "Unavailable": true,
     "Icon": "rbxassetid://8549729461"
   },
@@ -1568,7 +1566,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.290196, 0.498039, 0.541176",
     "Unavailable": true,
     "Icon": "rbxassetid://111063164286144"
   },
@@ -1577,7 +1575,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.643137, 0.34902",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://106545665288432",
     "Unavailable": false
@@ -1587,22 +1585,21 @@
     "Tags": [
       "Legacy"
     ],
-    "Color": null,
+    "Color": "0.784314, 0.341176, 0.0235294",
     "Unavailable": true,
     "Icon": "rbxassetid://8588104139"
   },
   "HighwayHavoc": {
-    "Name": "highway havoc",
+    "Name": "highway havoc ⌛",
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.0901961, 0.537255, 0.560784",
     "Author": "chronical (@thatchronical)",
-    "Icon": "rbxassetid://18762632911",
-    "Unavailable": true
+    "Icon": "rbxassetid://18762632911"
   },
   "Crassruds": {
-    "Color": null,
+    "Color": "0.380392, 0.458824, 0.294118",
     "Unavailable": true,
     "Name": "crassruds",
     "Icon": "rbxassetid://16737044942"
@@ -1613,7 +1610,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.952941, 0.929412, 0.0470588",
     "Unavailable": true,
     "Icon": "rbxassetid://114358974020016"
   },
@@ -1622,7 +1619,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0.054902, 0.976471, 0",
     "Unavailable": true,
     "Variants": {
       "AquaArena": {
@@ -1644,7 +1641,7 @@
     "Icon": "rbxassetid://106091470074461"
   },
   "Craigville": {
-    "Color": null,
+    "Color": "0.243137, 0.227451, 0.203922",
     "Icon": "rbxassetid://97664337203841",
     "Name": "craigville",
     "Weight": 20
@@ -1655,18 +1652,21 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.376471, 0.513726, 0.764706",
     "Unavailable": true,
     "Icon": "rbxassetid://101689645045884"
   },
   "CrossRoads": {
     "Name": "crossroads",
-    "Color": null,
+    "Color": "0.305882, 0.756863, 0.203922",
     "Unavailable": false,
     "Icon": "rbxassetid://15763910669",
     "Variants": {
       "ParallelRoads": {
         "Weight": 15
+      },
+      "CrossyRoads": {
+        "Weight": 10
       },
       "TownRoads": {
         "Weight": 10
@@ -1678,13 +1678,13 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.376471, 0.0901961",
     "Author": "chronical (@thatchronical)",
     "Icon": "rbxassetid://75992218811442",
     "Unavailable": true
   },
   "ParallelRoads": {
-    "Color": null,
+    "Color": "0.329412, 0.792157, 0.215686",
     "Unavailable": true,
     "Name": "parallelroads",
     "Icon": "rbxassetid://82084775089463"
@@ -1694,7 +1694,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.494118, 0.0862745, 0.0705882",
     "Author": "nerd (@ck7608)",
     "Icon": "rbxassetid://18762632242",
     "Unavailable": true
@@ -1704,7 +1704,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "0.647059, 0.184314, 1",
     "Unavailable": true,
     "Variants": {
       "PeacefulPlateau": {
@@ -1722,7 +1722,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.4, 0.631373, 0.419608",
     "Unavailable": true,
     "Icon": "rbxassetid://72993835484923"
   },
@@ -1732,7 +1732,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.517647, 0.356863, 0.168627",
     "Unavailable": true,
     "Icon": "rbxassetid://9514019469"
   },
@@ -1742,7 +1742,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.647059, 0.423529, 0.337255",
     "Unavailable": true,
     "Icon": "rbxassetid://111379996925785"
   },
@@ -1751,7 +1751,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "1, 0.898039, 0.52549",
     "Author": "i dunno",
     "Icon": "rbxassetid://135645851118660",
     "Unavailable": true
@@ -1761,7 +1761,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.639216, 0.513726, 0.513726",
     "Author": "i dunnor",
     "Icon": "rbxassetid://137668782900886",
     "Unavailable": true
@@ -1771,7 +1771,7 @@
     "Tags": [
       "Community"
     ],
-    "Color": null,
+    "Color": "0.192157, 0.388235, 0.580392",
     "Author": "chamber (@chammysss)",
     "Icon": "rbxassetid://126694108606672",
     "Unavailable": true
@@ -1782,7 +1782,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.388235, 0.423529, 0.439216",
     "Unavailable": true,
     "Icon": "rbxassetid://86895170048683"
   },
@@ -1791,7 +1791,7 @@
     "Tags": [
       "Seasonal"
     ],
-    "Color": null,
+    "Color": "1, 0.392157, 0.0117647",
     "Unavailable": true,
     "Variants": {
       "ActionFaction": {
@@ -1801,7 +1801,7 @@
     "Icon": "rbxassetid://130583723620460"
   },
   "Courtyard": {
-    "Color": null,
+    "Color": "0.262745, 0.172549, 0.32549",
     "Icon": "rbxassetid://93639715592068",
     "Name": "courtyard",
     "Weight": 4
@@ -1813,7 +1813,7 @@
       "Community",
       "Competitive"
     ],
-    "Color": null,
+    "Color": "0.6, 0.545098, 0.439216",
     "Unavailable": true,
     "Icon": "rbxassetid://106676724395321"
   },
@@ -1823,7 +1823,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0, 0.682353, 1",
     "Unavailable": true,
     "Icon": "rbxassetid://9514020265"
   },
@@ -1833,7 +1833,7 @@
       "Silly",
       "Testing"
     ],
-    "Color": null,
+    "Color": "0.47451, 1, 0.607843",
     "Unavailable": true,
     "Icon": "rbxassetid://122487718886127"
   },
@@ -1844,7 +1844,7 @@
       "Silly",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.380392, 0.462745, 0.615686",
     "Author": "i dunno (i dunno)",
     "Icon": "rbxassetid://107425649387327",
     "Unavailable": true
@@ -1855,7 +1855,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.243137, 0.317647, 0.27451",
     "Unavailable": true,
     "Icon": "rbxassetid://131813052955492"
   },
@@ -1865,7 +1865,7 @@
       "Legacy",
       "Community"
     ],
-    "Color": null,
+    "Color": "0.4, 0.231373, 0.631373",
     "Unavailable": true,
     "Icon": "rbxassetid://112312155132501"
   }
