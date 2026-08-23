@@ -1,151 +1,152 @@
 {
   "Subspace": {
     "Image": "rbxassetid://127805047296163",
-    "Rarity": "Legendary",
-    "DisplayName": "subspace",
-    "Author": "debelopment",
     "Description": "you subspace me, i feel it",
-    "AuthorsNew": "184995393"
+    "Rarity": "Legendary",
+    "Author": "debelopment",
+    "AuthorsNew": "184995393",
+    "DisplayName": "subspace"
   },
   "HeartTrail": {
     "Image": "rbxassetid://134081324901324",
-    "Rarity": "Valentines2026",
-    "DisplayName": "chocolate box",
-    "Author": "kupiofficial",
     "Description": "all the chocolate is crushed...",
-    "AuthorsNew": "5815261033"
+    "Rarity": "Valentines2026",
+    "Author": "kupiofficial",
+    "AuthorsNew": "5815261033",
+    "DisplayName": "chocolate box"
   },
   "Decorated Tree": {
     "Image": "rbxassetid://119243478178568",
-    "Rarity": "Holiday2025",
-    "DisplayName": "decorated tree",
-    "Author": "squistic",
     "Description": "🎄🎄🎄",
-    "AuthorsNew": "465782547"
+    "Rarity": "Holiday2025",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "decorated tree"
   },
   "cape": {
     "Image": "rbxassetid://134110332064958",
-    "Rarity": "Epic",
-    "DisplayName": "cape",
-    "Author": "debelopment",
     "Description": "not really a good idea...",
-    "AuthorsNew": "184995393"
+    "Rarity": "Epic",
+    "Author": "debelopment",
+    "AuthorsNew": "184995393",
+    "DisplayName": "cape"
   },
   "CherryBlossom": {
     "Image": "rbxassetid://75732328969970",
-    "Rarity": "Epic",
-    "DisplayName": "cherry blossom",
-    "Author": "TotalGameControl",
     "Description": "there's beauty in elegance",
-    "AuthorsNew": "509318712"
+    "Rarity": "Epic",
+    "Author": "TotalGameControl",
+    "AuthorsNew": "509318712",
+    "DisplayName": "cherry blossom"
   },
   "Cloudy": {
-    "Rarity": "Mythic",
     "Image": "rbxassetid://18326647234",
     "Description": "for today's weather report...",
+    "Rarity": "Mythic",
     "DisplayName": "cloudy"
   },
-  "Illusions": {
-    "Image": "rbxassetid://95968614966478",
-    "Rarity": "Legendary",
-    "DisplayName": "illusions",
-    "Author": "sydgyx",
-    "Description": "don't get it twisted",
-    "AuthorsNew": "1028732387"
+  "Knight": {
+    "Image": "rbxassetid://71566667347344",
+    "Description": "YOU SHALL NOT PASS",
+    "Rarity": "Outrageous",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "knight"
   },
   "Kinetic": {
-    "Rarity": "Outrageous",
     "Image": "rbxassetid://18326438814",
     "Description": "kinetic! sorry i couldn't think of anything",
+    "Rarity": "Outrageous",
     "DisplayName": "kinetic"
   },
   "TankKnight": {
     "Image": "rbxassetid://82479717612017",
-    "Rarity": "Outrageous",
-    "DisplayName": "tank knight",
-    "Author": "squistic",
     "Description": "shield hero who",
-    "AuthorsNew": "465782547"
+    "Rarity": "Outrageous",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "tank knight"
   },
   "OverfilledBriefcase": {
     "Image": "rbxassetid://134315618073577",
-    "Rarity": "Epic",
-    "DisplayName": "overfilled briefcase",
-    "Author": "O9o",
     "Description": "my boss said if i lose any of the 150 top secret documents in my suitcase i would get fired, i hope i dont lose any of them!",
-    "AuthorsNew": "465782547"
+    "Rarity": "Epic",
+    "Author": "O9o",
+    "AuthorsNew": "465782547",
+    "DisplayName": "overfilled briefcase"
   },
   "RadioHead": {
     "Image": "rbxassetid://87157581642959",
-    "Rarity": "Epic",
-    "DisplayName": "radio head",
-    "Author": "squistic",
     "Description": "CAUSE I'M A-",
-    "AuthorsNew": "465782547"
+    "Rarity": "Epic",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "radio head"
   },
-  "BitWave": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18326357323",
-    "Description": "so retro",
-    "DisplayName": "bitwave"
+  "ZFight": {
+    "Image": "rbxassetid://17864076801",
+    "Description": "incredibly unsatisfying",
+    "Rarity": "Special",
+    "AdminOnly": true,
+    "DisplayName": "zfight"
   },
   "Vantablack": {
-    "Rarity": "Special",
     "Image": "rbxassetid://17863944808",
     "Description": "blackest black in all of black",
+    "Rarity": "Special",
     "DisplayName": "vantablack"
   },
   "Snowflakes": {
     "Image": "rbxassetid://117009805981097",
-    "Rarity": "Holiday2024",
-    "DisplayName": "snowflakes",
-    "Author": "im_klinxed",
     "Description": "my back is always so cold",
-    "AuthorsNew": "3052742990"
+    "Rarity": "Holiday2024",
+    "Author": "im_klinxed",
+    "AuthorsNew": "3052742990",
+    "DisplayName": "snowflakes"
   },
   "Encrypted": {
     "Image": "rbxassetid://97284176786893",
-    "Rarity": "Epic",
-    "DisplayName": "encrypted",
-    "Author": "semiserze",
     "Description": "YUdrZ2FTQjNZWE4wWldRZ2VXOTFjaUIwYVcxbA==",
-    "AuthorsNew": "1418024443"
+    "Rarity": "Epic",
+    "Author": "semiserze",
+    "AuthorsNew": "1418024443",
+    "DisplayName": "encrypted"
   },
-  "Sparklinghands": {
-    "Image": "rbxassetid://104217869470190",
-    "Rarity": "Legendary",
-    "DisplayName": "sparkling hands",
-    "Author": "sydgyx",
-    "Description": "has a small chance of setting you on fire",
-    "AuthorsNew": "1028732387"
+  "PersonalSun": {
+    "Image": "rbxassetid://138097837443460",
+    "Description": "The sun is a deadly laser!",
+    "Rarity": "Mythic",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "personal sun"
   },
   "Tron2": {
-    "Rarity": "Outrageous",
     "Image": "rbxassetid://17863978420",
     "Description": "a VERY long trail",
+    "Rarity": "Outrageous",
     "DisplayName": "tron 2"
   },
   "SaltNPepper": {
     "Image": "rbxassetid://137656913983685",
-    "Rarity": "Rare",
-    "DisplayName": "salt n' pepper",
-    "Author": "squistic",
     "Description": "season ur stuff",
-    "AuthorsNew": "465782547"
+    "Rarity": "Rare",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "salt n' pepper"
   },
   "TESTING": {
+    "AuthorsNew": "465782547",
     "Image": "rbxassetid://130356692411756",
     "Description": "the missile knows where it is by knowing where it isn't",
-    "DisplayName": "trail test",
     "Rarity": "Legendary",
     "Author": "squistic",
     "AdminOnly": true,
-    "AuthorsNew": "465782547"
+    "DisplayName": "trail test"
   },
   "Comet": {
     "Image": "rbxassetid://17864039765",
-    "Rarity": "Mythic",
     "Description": "from le stars",
+    "Rarity": "Mythic",
     "Variants": {
       "RainbowComet": {
         "Image": "rbxassetid://17864041914",
@@ -157,151 +158,151 @@
   },
   "Snarp": {
     "Image": "rbxassetid://18349781396",
-    "Rarity": "Admin",
     "Description": "snarp",
+    "Rarity": "Admin",
     "AdminOnly": true,
     "DisplayName": "snarp"
   },
   "HomingMissile": {
     "Image": "rbxassetid://130356692411756",
-    "Rarity": "Legendary",
-    "DisplayName": "homing missile",
-    "Author": "anlhaaju",
     "Description": "the missile knows where it is by knowing where it isn't",
-    "AuthorsNew": "928888421"
+    "Rarity": "Legendary",
+    "Author": "anlhaaju",
+    "AuthorsNew": "928888421",
+    "DisplayName": "homing missile"
   },
   "Segmented": {
     "Image": "rbxassetid://84801808051345",
-    "Rarity": "Legendary",
-    "DisplayName": "segmented",
-    "Author": "sydgyx",
     "Description": "in a constant state of falling apart",
-    "AuthorsNew": "1028732387"
+    "Rarity": "Legendary",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "segmented"
   },
   "Visualizer": {
     "Image": "rbxassetid://18327807153",
-    "Rarity": "Admin",
     "Description": "visualizer",
+    "Rarity": "Admin",
     "AdminOnly": true,
     "DisplayName": "visualizer"
   },
   "Bonsai": {
     "Image": "rbxassetid://92979687229203",
-    "Rarity": "Epic",
-    "DisplayName": "bonsai",
-    "Author": "im_klinxed",
     "Description": "this tree is older than me",
-    "AuthorsNew": "3052742990"
+    "Rarity": "Epic",
+    "Author": "im_klinxed",
+    "AuthorsNew": "3052742990",
+    "DisplayName": "bonsai"
   },
   "IceSkates": {
     "Image": "rbxassetid://74440677458669",
-    "Rarity": "Holiday2024",
-    "DisplayName": "ice skating",
-    "Author": "sydgyx",
     "Description": "bro i keep sliding",
-    "AuthorsNew": "1028732387"
+    "Rarity": "Holiday2024",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "ice skating"
   },
   "CelestialHead": {
     "Image": "rbxassetid://112441275810803",
-    "Rarity": "Legendary",
-    "DisplayName": "celestial head",
-    "Author": "sydgyx",
     "Description": "seeing stars",
-    "AuthorsNew": "1028732387"
+    "Rarity": "Legendary",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "celestial head"
   },
   "Pride": {
     "Image": "rbxassetid://17864218140",
-    "Rarity": "Special",
-    "Price": 0,
     "Description": "happy pride month! (has several variants!)",
+    "Price": 0,
+    "Rarity": "Special",
     "Variants": {
-      "Gilbert": {
-        "DisplayName": "gilbert",
-        "Texture": "rbxassetid://17886814509"
-      },
-      "Philly": {
-        "DisplayName": "philly",
-        "Texture": "rbxassetid://17886813645"
-      },
-      "Bi": {
-        "DisplayName": "bi",
-        "Texture": "rbxassetid://17886814920"
-      },
       "Ace": {
-        "DisplayName": "ace",
-        "Texture": "rbxassetid://17886815136"
-      },
-      "MLM": {
-        "DisplayName": "m.l.m.",
-        "Texture": "rbxassetid://17886814289"
-      },
-      "Pan": {
-        "DisplayName": "pan",
-        "Texture": "rbxassetid://17886813869"
+        "Texture": "rbxassetid://17886815136",
+        "DisplayName": "ace"
       },
       "Abro": {
-        "DisplayName": "abro",
-        "Texture": "rbxassetid://17886815404"
+        "Texture": "rbxassetid://17886815404",
+        "DisplayName": "abro"
       },
-      "ColorsSix": {
-        "DisplayName": "6 color",
-        "Texture": "rbxassetid://17886813458"
+      "Bi": {
+        "Texture": "rbxassetid://17886814920",
+        "DisplayName": "bi"
       },
-      "Fluid": {
-        "DisplayName": "fluid",
-        "Texture": "rbxassetid://17886814701"
+      "Philly": {
+        "Texture": "rbxassetid://17886813645",
+        "DisplayName": "philly"
       },
       "WLW": {
-        "DisplayName": "w.l.w.",
-        "Texture": "rbxassetid://17886813002"
+        "Texture": "rbxassetid://17886813002",
+        "DisplayName": "w.l.w."
       },
-      "NB": {
-        "DisplayName": "n.b.",
-        "Texture": "rbxassetid://17886814111"
+      "Pan": {
+        "Texture": "rbxassetid://17886813869",
+        "DisplayName": "pan"
+      },
+      "MLM": {
+        "Texture": "rbxassetid://17886814289",
+        "DisplayName": "m.l.m."
+      },
+      "ColorsSix": {
+        "Texture": "rbxassetid://17886813458",
+        "DisplayName": "6 color"
+      },
+      "Fluid": {
+        "Texture": "rbxassetid://17886814701",
+        "DisplayName": "fluid"
       },
       "Trans": {
-        "DisplayName": "trans",
-        "Texture": "rbxassetid://17886813269"
+        "Texture": "rbxassetid://17886813269",
+        "DisplayName": "trans"
+      },
+      "NB": {
+        "Texture": "rbxassetid://17886814111",
+        "DisplayName": "n.b."
+      },
+      "Gilbert": {
+        "Texture": "rbxassetid://17886814509",
+        "DisplayName": "gilbert"
       }
     },
     "DisplayName": "pride"
   },
   "StringLights": {
     "Image": "rbxassetid://126511190767654",
-    "Rarity": "Holiday2024",
-    "DisplayName": "string lights",
-    "Author": "im_klinxed and jamlovesgigan",
     "Description": "idk where im getting the electricity for these lights",
-    "AuthorsNew": "3052742990"
+    "Rarity": "Holiday2024",
+    "Author": "im_klinxed and jamlovesgigan",
+    "AuthorsNew": "3052742990",
+    "DisplayName": "string lights"
   },
   "SpeedCoilTrail": {
     "Image": "rbxassetid://121922955321836",
-    "Rarity": "Outrageous",
-    "DisplayName": "speedcoil",
-    "Author": "maplazalea",
     "Description": "i am speed",
-    "AuthorsNew": "195818320"
+    "Rarity": "Outrageous",
+    "Author": "maplazalea",
+    "AuthorsNew": "195818320",
+    "DisplayName": "speedcoil"
   },
   "Snowflake Power": {
     "Image": "rbxassetid://93297839816197",
-    "Rarity": "Holiday2025",
-    "DisplayName": "snowflake power",
-    "Author": "squistic",
     "Description": "🥶🥶🥶",
-    "AuthorsNew": "465782547"
+    "Rarity": "Holiday2025",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "snowflake power"
   },
   "Driftin": {
     "Image": "rbxassetid://99866700655567",
-    "Rarity": "Legendary",
-    "DisplayName": "driftin",
-    "Author": "im_klinxed",
     "Description": "VROOOOMMMM SKKRRRRRRRRTTTTTT",
-    "AuthorsNew": "3052742990"
+    "Rarity": "Legendary",
+    "Author": "im_klinxed",
+    "AuthorsNew": "3052742990",
+    "DisplayName": "driftin"
   },
   "Gradient": {
     "Image": "rbxassetid://17863990360",
-    "Rarity": "Uncommon",
     "Description": "it fades and stuff",
+    "Rarity": "Uncommon",
     "Variants": {
       "LightGradient": {
         "Image": "rbxassetid://17863990360",
@@ -318,327 +319,326 @@
   },
   "Ablaze": {
     "Image": "rbxassetid://72470168029679",
-    "Rarity": "Epic",
-    "DisplayName": "ablaze",
-    "Author": "geocolada",
     "Description": "catch these hands",
-    "AuthorsNew": "1448365173"
+    "Rarity": "Epic",
+    "Author": "geocolada",
+    "AuthorsNew": "1448365173",
+    "DisplayName": "ablaze"
   },
   "Arithmetic": {
-    "Rarity": "Mythic",
     "Image": "rbxassetid://109418194349719",
     "Description": "i love squares",
+    "Rarity": "Mythic",
     "DisplayName": "arithmetic"
   },
   "Freedom": {
     "Image": "rbxassetid://18308449996",
-    "Rarity": "Special",
-    "Price": 0,
     "Description": "happy 4th of july!",
+    "Price": 0,
+    "Rarity": "Special",
     "DisplayName": "freedom"
   },
   "RealPNG": {
-    "Rarity": "Rare",
     "Image": "rbxassetid://17864006881",
     "Description": "dude trust me its real",
+    "Rarity": "Rare",
     "DisplayName": "real PNG"
   },
   "MeteorFists": {
     "Image": "rbxassetid://109844359799496",
-    "Rarity": "Mythic",
-    "DisplayName": "meteor fists",
-    "Author": "squistic",
     "Description": "Feeling like meteorite",
-    "AuthorsNew": "465782547"
+    "Rarity": "Mythic",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "meteor fists"
   },
   "Basic": {
-    "Rarity": "Common",
     "Image": "rbxassetid://17864025807",
     "Description": "i mean yeah its basic",
+    "Rarity": "Common",
     "DisplayName": "basic"
   },
   "GuppyTrail": {
+    "Exclude": true,
     "Image": "rbxassetid://134730537163768",
     "Description": "how far have you traveled to get here",
-    "Exclude": true,
-    "DisplayName": "the trail",
-    "Author": "geocolada",
     "Rarity": "Outrageous",
-    "AuthorsNew": "1448365173"
+    "Author": "geocolada",
+    "AuthorsNew": "1448365173",
+    "DisplayName": "the trail"
   },
   "ghostrider": {
     "Image": "rbxassetid://111664215718754",
-    "Rarity": "Epic",
-    "DisplayName": "flaming skull",
-    "Author": "anlhaaju",
     "Description": "something smell's like it's burning",
-    "AuthorsNew": "928888421"
+    "Rarity": "Epic",
+    "Author": "anlhaaju",
+    "AuthorsNew": "928888421",
+    "DisplayName": "flaming skull"
   },
   "LovePower": {
     "Image": "rbxassetid://82010141357087",
-    "Rarity": "Valentines2026",
-    "DisplayName": "love power",
-    "Author": "squistic",
     "Description": "love is in the air, and attached to my back...",
-    "AuthorsNew": "465782547"
+    "Rarity": "Valentines2026",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "love power"
   },
   "Plus": {
-    "Rarity": "Uncommon",
     "Image": "rbxassetid://17864011662",
     "Description": "whats 9 plus 10",
+    "Rarity": "Uncommon",
     "DisplayName": "+"
   },
   "IdeaTrail": {
     "Image": "rbxassetid://91962390658203",
-    "Rarity": "Epic",
-    "DisplayName": "idea",
-    "Author": "squistic",
     "Description": "eureka!",
-    "AuthorsNew": "465782547"
+    "Rarity": "Epic",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "idea"
   },
   "DraculaWalker": {
     "Image": "rbxassetid://138694502184347",
-    "Rarity": "Outrageous",
-    "DisplayName": "dracula walker",
-    "Author": "debelopment",
     "Description": "i'm gonna tag your runner or whatever idk",
-    "AuthorsNew": "184995393"
+    "Rarity": "Outrageous",
+    "Author": "debelopment",
+    "AuthorsNew": "184995393",
+    "DisplayName": "dracula walker"
   },
   "Error": {
-    "Rarity": "Special",
     "Image": "rbxassetid://17863984465",
     "Description": "Sorry for legacy being buggy and stuff Haha",
+    "Rarity": "Special",
     "DisplayName": "error"
   },
-  "StarTrail": {
-    "Image": "rbxassetid://123459532053700",
+  "Illusions": {
+    "Image": "rbxassetid://95968614966478",
+    "Description": "don't get it twisted",
+    "Rarity": "Legendary",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "illusions"
+  },
+  "Sparklinghands": {
+    "Image": "rbxassetid://104217869470190",
+    "Description": "has a small chance of setting you on fire",
+    "Rarity": "Legendary",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "sparkling hands"
+  },
+  "Arrow": {
+    "Image": "rbxassetid://107910338975871",
+    "Description": "just incase you don't know where you're going",
     "Rarity": "Outrageous",
-    "DisplayName": "star",
-    "Author": "kupiofficial",
-    "Description": "constant state of collapsing",
-    "AuthorsNew": "5815261033"
-  },
-  "StarBeam": {
-    "Image": "rbxassetid://75176521516465",
-    "Rarity": "Rare",
-    "DisplayName": "star beam",
-    "Author": "squistic",
-    "Description": "this may be a star, but it won't give you plot armor",
-    "AuthorsNew": "465782547"
-  },
-  "NorthStarTrail": {
-    "Image": "rbxassetid://103998574672329",
-    "Rarity": "Epic",
-    "DisplayName": "polaris",
-    "Author": "squistic",
-    "Description": "where's my xmas tree",
-    "AuthorsNew": "465782547"
+    "Author": "EnjoyingObby",
+    "AuthorsNew": "3683428965",
+    "DisplayName": "arrow"
   },
   "Sparkletime": {
-    "Rarity": "Epic",
     "Image": "rbxassetid://18326479978",
     "Description": "invented in 670 AD!",
+    "Rarity": "Epic",
     "DisplayName": "sparkletime"
   },
   "Triangle": {
     "Image": "rbxassetid://82848126817125",
-    "Rarity": "Rare",
-    "DisplayName": "triangle",
-    "Author": "squistic",
     "Description": "a trail so sharp taggers might avoid you",
-    "AuthorsNew": "465782547"
-  },
-  "JetTrail": {
-    "Image": "rbxassetid://94276284897711",
-    "Rarity": "Legendary",
-    "DisplayName": "jet",
+    "Rarity": "Rare",
     "Author": "squistic",
-    "Description": "if i were to fold, ingenium would die!",
-    "AuthorsNew": "465782547"
+    "AuthorsNew": "465782547",
+    "DisplayName": "triangle"
   },
-  "StarRoot": {
-    "Image": "rbxassetid://116492281187463",
+  "StarTrail": {
+    "Image": "rbxassetid://123459532053700",
+    "Description": "constant state of collapsing",
     "Rarity": "Outrageous",
-    "DisplayName": "star power",
-    "Author": "darkmatix_x",
-    "Description": "i feel like there's twin plumbers chasing after me",
-    "AuthorsNew": "410339523"
-  },
-  "AwesomeHumanTrail": {
-    "Image": "rbxassetid://11512453126",
-    "Rarity": "Admin",
-    "Description": "testing testing 123",
-    "AdminOnly": true,
-    "DisplayName": "awesome human trail"
+    "Author": "kupiofficial",
+    "AuthorsNew": "5815261033",
+    "DisplayName": "star"
   },
   "Box": {
-    "Rarity": "Legendary",
     "Image": "rbxassetid://17864030354",
     "Description": "a real 3D trail",
+    "Rarity": "Legendary",
     "DisplayName": "box"
   },
-  "Boombox": {
-    "Image": "rbxassetid://135645851118660",
-    "Description": "test",
-    "DisplayName": "boombox",
+  "ACUnit": {
+    "Image": "rbxassetid://106781578131089",
+    "Description": "anyone feel that breeze?",
     "Rarity": "Outrageous",
-    "Author": "squistic",
-    "AdminOnly": true,
-    "AuthorsNew": "465782547"
+    "Author": "craigalaigg & squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "ac unit"
   },
-  "YinYang": {
-    "Image": "rbxassetid://95360847753992",
+  "StarBeam": {
+    "Image": "rbxassetid://75176521516465",
+    "Description": "this may be a star, but it won't give you plot armor",
     "Rarity": "Rare",
-    "DisplayName": "yinyang",
-    "Author": "Fonzi_2308",
-    "Description": "finally.. inner peace.. now what",
-    "AuthorsNew": "1870130002"
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "star beam"
+  },
+  "NorthStarTrail": {
+    "Image": "rbxassetid://103998574672329",
+    "Description": "where's my xmas tree",
+    "Rarity": "Epic",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "polaris"
+  },
+  "SecretSanta": {
+    "Image": "rbxassetid://125140431447995",
+    "Description": "please don't be socks",
+    "Rarity": "Holiday2024",
+    "Author": "debelopment",
+    "AuthorsNew": "184995393",
+    "DisplayName": "secret santa"
   },
   "frostbite": {
     "Image": "rbxassetid://121013291938104",
-    "Rarity": "Epic",
-    "DisplayName": "frostbite",
-    "Author": "sydgyx",
     "Description": "let me guess you really like freeze",
-    "AuthorsNew": "1028732387"
+    "Rarity": "Epic",
+    "Author": "sydgyx",
+    "AuthorsNew": "1028732387",
+    "DisplayName": "frostbite"
   },
   "Whirlpool": {
-    "Rarity": "Outrageous",
     "Image": "rbxassetid://17864105483",
     "Description": "try not to get sucked in!",
+    "Rarity": "Outrageous",
     "DisplayName": "whirlpool"
-  },
-  "Knight": {
-    "Image": "rbxassetid://71566667347344",
-    "Rarity": "Outrageous",
-    "DisplayName": "knight",
-    "Author": "squistic",
-    "Description": "YOU SHALL NOT PASS",
-    "AuthorsNew": "465782547"
-  },
-  "Arrow": {
-    "Image": "rbxassetid://107910338975871",
-    "Rarity": "Outrageous",
-    "DisplayName": "arrow",
-    "Author": "EnjoyingObby",
-    "Description": "just incase you don't know where you're going",
-    "AuthorsNew": "3683428965"
-  },
-  "Circle": {
-    "Image": "rbxassetid://94668118029675",
-    "Rarity": "Rare",
-    "DisplayName": "circle",
-    "Author": "squistic",
-    "Description": "it fits in the square hole",
-    "AuthorsNew": "465782547"
-  },
-  "Condiments": {
-    "Image": "rbxassetid://91323946165929",
-    "Rarity": "Rare",
-    "DisplayName": "condiments",
-    "Author": "squistic & iSneffles",
-    "Description": "where's the relish",
-    "AuthorsNew": "465782547"
-  },
-  "Tachophobia": {
-    "Image": "rbxassetid://120969114884655",
-    "Rarity": "Epic",
-    "DisplayName": "tachophobia",
-    "Author": "ck7608",
-    "Description": "welcome back over priced particle that was essentially a trail",
-    "AuthorsNew": "678190017"
-  },
-  "V": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://17864019154",
-    "Description": "vuh",
-    "DisplayName": "V"
-  },
-  "PentagonTrail": {
-    "Image": "rbxassetid://126766395837505",
-    "Rarity": "Rare",
-    "DisplayName": "pentagon",
-    "Author": "squistic",
-    "Description": "This isn't what I meant by the pentagon",
-    "AuthorsNew": "465782547"
-  },
-  "T": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://17864023152",
-    "Description": "tuh",
-    "DisplayName": "T"
-  },
-  "ZFight": {
-    "Image": "rbxassetid://17864076801",
-    "Rarity": "Special",
-    "Description": "incredibly unsatisfying",
-    "AdminOnly": true,
-    "DisplayName": "zfight"
   },
   "Spellbook": {
     "Image": "rbxassetid://103594272510788",
-    "Rarity": "Outrageous",
-    "DisplayName": "spellbook",
-    "Author": "Snowy_Triton, SophixieDust",
     "Description": "we luv casting spellz",
-    "AuthorsNew": "465782547"
+    "Rarity": "Outrageous",
+    "Author": "Snowy_Triton, SophixieDust",
+    "AuthorsNew": "465782547",
+    "DisplayName": "spellbook"
+  },
+  "YinYang": {
+    "Image": "rbxassetid://95360847753992",
+    "Description": "finally.. inner peace.. now what",
+    "Rarity": "Rare",
+    "Author": "Fonzi_2308",
+    "AuthorsNew": "1870130002",
+    "DisplayName": "yinyang"
+  },
+  "Circle": {
+    "Image": "rbxassetid://94668118029675",
+    "Description": "it fits in the square hole",
+    "Rarity": "Rare",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "circle"
+  },
+  "Condiments": {
+    "Image": "rbxassetid://91323946165929",
+    "Description": "where's the relish",
+    "Rarity": "Rare",
+    "Author": "squistic & iSneffles",
+    "AuthorsNew": "465782547",
+    "DisplayName": "condiments"
+  },
+  "Tachophobia": {
+    "Image": "rbxassetid://120969114884655",
+    "Description": "welcome back over priced particle that was essentially a trail",
+    "Rarity": "Epic",
+    "Author": "ck7608",
+    "AuthorsNew": "678190017",
+    "DisplayName": "tachophobia"
+  },
+  "PentagonTrail": {
+    "Image": "rbxassetid://126766395837505",
+    "Description": "This isn't what I meant by the pentagon",
+    "Rarity": "Rare",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "pentagon"
+  },
+  "Boombox": {
+    "AuthorsNew": "465782547",
+    "Image": "rbxassetid://135645851118660",
+    "Description": "test",
+    "Rarity": "Outrageous",
+    "Author": "squistic",
+    "AdminOnly": true,
+    "DisplayName": "boombox"
+  },
+  "T": {
+    "Image": "rbxassetid://17864023152",
+    "Description": "tuh",
+    "Rarity": "Rare",
+    "DisplayName": "T"
+  },
+  "StarRoot": {
+    "Image": "rbxassetid://116492281187463",
+    "Description": "i feel like there's twin plumbers chasing after me",
+    "Rarity": "Outrageous",
+    "Author": "darkmatix_x",
+    "AuthorsNew": "410339523",
+    "DisplayName": "star power"
+  },
+  "V": {
+    "Image": "rbxassetid://17864019154",
+    "Description": "vuh",
+    "Rarity": "Rare",
+    "DisplayName": "V"
   },
   "Solid": {
-    "Rarity": "Legendary",
     "Image": "rbxassetid://18326564387",
     "Description": "that's pretty solid",
+    "Rarity": "Legendary",
     "DisplayName": "solid"
   },
   "X": {
-    "Rarity": "Rare",
     "Image": "rbxassetid://17864016487",
     "Description": "xuh",
+    "Rarity": "Rare",
     "DisplayName": "X"
   },
   "Stinky": {
     "Image": "rbxassetid://113669608978837",
-    "Rarity": "Outrageous",
-    "DisplayName": "stinky",
-    "Author": "Kal_culu5",
     "Description": "its called aura bruh",
-    "AuthorsNew": "149996007"
-  },
-  "ACUnit": {
-    "Image": "rbxassetid://106781578131089",
     "Rarity": "Outrageous",
-    "DisplayName": "ac unit",
-    "Author": "craigalaigg & squistic",
-    "Description": "anyone feel that breeze?",
-    "AuthorsNew": "465782547"
+    "Author": "Kal_culu5",
+    "AuthorsNew": "149996007",
+    "DisplayName": "stinky"
   },
-  "SecretSanta": {
-    "Image": "rbxassetid://125140431447995",
-    "Rarity": "Holiday2024",
-    "DisplayName": "secret santa",
-    "Author": "debelopment",
-    "Description": "please don't be socks",
-    "AuthorsNew": "184995393"
+  "JetTrail": {
+    "Image": "rbxassetid://94276284897711",
+    "Description": "if i were to fold, ingenium would die!",
+    "Rarity": "Legendary",
+    "Author": "squistic",
+    "AuthorsNew": "465782547",
+    "DisplayName": "jet"
   },
   "Lovestruck": {
     "Image": "rbxassetid://125077883906209",
-    "Rarity": "Outrageous",
-    "DisplayName": "lovestruck",
-    "Author": "im_klinxed",
     "Description": "love bombing isn't enough",
-    "AuthorsNew": "3052742990"
+    "Rarity": "Outrageous",
+    "Author": "im_klinxed",
+    "AuthorsNew": "3052742990",
+    "DisplayName": "lovestruck"
+  },
+  "BitWave": {
+    "Image": "rbxassetid://18326357323",
+    "Description": "so retro",
+    "Rarity": "Outrageous",
+    "DisplayName": "bitwave"
   },
   "Tron": {
-    "Rarity": "Mythic",
     "Image": "rbxassetid://17863981243",
     "Description": "a very long trail",
+    "Rarity": "Mythic",
     "DisplayName": "tron"
   },
-  "PersonalSun": {
-    "Image": "rbxassetid://138097837443460",
-    "Rarity": "Mythic",
-    "DisplayName": "personal sun",
-    "Author": "squistic",
-    "Description": "The sun is a deadly laser!",
-    "AuthorsNew": "465782547"
+  "AwesomeHumanTrail": {
+    "Image": "rbxassetid://11512453126",
+    "Description": "testing testing 123",
+    "Rarity": "Admin",
+    "AdminOnly": true,
+    "DisplayName": "awesome human trail"
   }
 }
