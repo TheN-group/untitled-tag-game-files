@@ -1,2587 +1,2591 @@
 {
-  "MiawMeow": {
-    "Authors": "Funki_",
-    "Name": "miaw meow",
-    "AlbumCover": "rbxassetid://104393619635863",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "MatteTiles": {
-    "Authors": "rockblade_e",
-    "Name": "matte tiles",
-    "AlbumCover": "rbxassetid://72036102979261",
-    "Genre": "Lobby",
-    "AuthorsNew": "54064525"
-  },
-  "One Last Chance": {
-    "Authors": "Funki_",
-    "Name": "One Last Chance",
-    "AlbumCover": "rbxassetid://136050556946779",
-    "Genre": "Round",
-    "AuthorsNew": "3343558201"
-  },
-  "F0RC3 BR34CH": {
-    "Authors": [
-      "Astraxlite",
-      "FORSE54"
-    ],
-    "Name": "F0RC3 BR34CH",
-    "AlbumCover": "rbxassetid://77660745271816",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "2642162006",
-      "1107765527"
-    ]
-  },
-  "ChillOut": {
-    "Authors": "xanjwarhdalt",
-    "Name": "chill out",
-    "AlbumCover": "rbxassetid://118546739937212",
-    "Genre": "Lobby",
-    "AuthorsNew": "3170239406"
-  },
-  "w3lcm 2 r0blx": {
-    "Authors": "KateBuck",
-    "Name": "w3lcm 2 r0blx",
-    "AlbumCover": "rbxassetid://113276687268972",
-    "Genre": "Lobby",
-    "AuthorsNew": "1611008632"
-  },
-  "Adrenaline": {
-    "Authors": "VAVS",
-    "Name": "Adrenaline",
-    "AlbumCover": "rbxassetid://76814632922647",
-    "Genre": "Round",
-    "AuthorsNew": "1468712548"
-  },
-  "isotope": {
-    "Authors": "sally",
-    "Name": "isotope",
-    "AlbumCover": "rbxassetid://77169995614695",
-    "Genre": "Round",
-    "AuthorsNew": "6203839944"
-  },
-  "Maplesyrup": {
-    "Authors": "hazerred",
-    "Name": "maplesyrup",
-    "AlbumCover": "rbxassetid://87155970907600",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "Neutral Parti": {
-    "Authors": "Funki_",
-    "Name": "Neutral Parti",
-    "AlbumCover": "rbxassetid://70441356263406",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "Cataclysm": {
-    "Authors": "glunic",
-    "Name": "Cataclysm",
-    "AlbumCover": "rbxassetid://113844191867349",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "TagU": {
-    "Authors": "box",
-    "Name": "Tag U",
-    "AlbumCover": "rbxassetid://18756521564",
-    "Genre": "Lobby",
-    "AuthorsNew": "495086628"
-  },
-  "supernova": {
-    "Authors": "box",
-    "Name": "supernova",
-    "AlbumCover": "rbxassetid://88275574880906",
-    "Genre": "Round",
-    "AuthorsNew": "495086628"
-  },
-  "BloxiSwing!": {
-    "Authors": "Quagorto",
-    "Name": "BloxiSwing!",
-    "AlbumCover": "rbxassetid://111966494354746",
-    "Genre": "Lobby",
-    "AuthorsNew": "1155010745"
-  },
-  "crashout (thick mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (sus mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Crashsyrup": {
-    "Authors": "hazerred",
-    "Name": "maplesyrup",
-    "AlbumCover": "rbxassetid://87155970907600",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "169975062"
-  },
-  "Bomb": {
-    "Authors": "sulflix",
-    "Name": "rainbow remix",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Genre": "Round",
-    "AuthorsNew": "215699399"
-  },
-  "by the shore with you": {
-    "Authors": "lrnzo",
-    "Name": "by the shore with you",
-    "AlbumCover": "rbxassetid://116525810785633",
-    "Genre": "Lobby",
-    "AuthorsNew": "668979414"
-  },
-  "LastManStanding": {
-    "Authors": "jusstomeone",
-    "Name": "Last Man Standing",
-    "AlbumCover": "rbxassetid://18801843678",
-    "Genre": "Round",
-    "AuthorsNew": "3297950866"
-  },
-  "zirconium": {
-    "Authors": "one80",
-    "Name": "zirconium",
-    "AlbumCover": "rbxassetid://97852882359631",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "RunChu": {
-    "Authors": "chuuisinsane",
-    "Name": "run",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "sodastreet": {
-    "Authors": "box",
-    "Name": "sodastreet",
-    "AlbumCover": "rbxassetid://86796930000245",
-    "Genre": "Round",
-    "AuthorsNew": "495086628"
-  },
-  "LastRunnerStanding": {
-    "Authors": "shaddinaround",
-    "Name": "Last Runner Standing",
-    "AlbumCover": "rbxassetid://85996221434164",
-    "Genre": "Infected",
-    "AuthorsNew": "179214622"
-  },
-  "PlatformSynthesis": {
-    "Authors": [
-      "GabeSipache",
-      "NtCyann"
-    ],
-    "Name": "Platform Synthesis",
-    "AlbumCover": "rbxassetid://18756522307",
-    "Genre": "Lobby",
-    "AuthorsNew": [
-      "127354183",
-      "513022817"
-    ]
-  },
-  "ROBLIXinstru": {
-    "Authors": "joei",
-    "AlbumCover": "rbxassetid://17404349800",
-    "Name": "ROBLIX (instrumental)",
-    "Genre": "Lobby"
-  },
-  "ALL I NEED IS YOU": {
-    "Authors": "KONNOR",
-    "Name": "ALL I NEED IS YOU",
-    "AlbumCover": "rbxassetid://80116141226920",
-    "Genre": "Round",
-    "AuthorsNew": "1392848615"
-  },
-  "HAZE": {
-    "Authors": "one80",
-    "Name": "HAZE",
-    "AlbumCover": "rbxassetid://134063403010016",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "Sturdy": {
-    "Authors": "kupi",
-    "Name": "sturdy",
-    "AlbumCover": "rbxassetid://136228368394778",
-    "Genre": "Vault",
-    "AuthorsNew": "5815261033"
-  },
-  "TheGreatStrategy": {
-    "Authors": "Badliz",
-    "AlbumCover": "rbxassetid://15740929228",
-    "Name": "The Great Strategy",
-    "Genre": "Round"
-  },
-  "well restedv2": {
-    "Authors": "glunic",
-    "Name": "well rested",
-    "AlbumCover": "rbxassetid://96454435230466",
-    "Genre": "Lobby",
-    "AuthorsNew": "1242576398"
-  },
-  "RainingTacos": {
-    "Authors": "Parry Gripp",
-    "AlbumCover": "rbxassetid://129147628827205",
-    "Name": "Raining Tacos",
-    "Genre": "LobbyAprilFools"
-  },
-  "Meanwhile": {
-    "Authors": "shaddinaround",
-    "Name": "Meanwhile",
-    "AlbumCover": "rbxassetid://18756523756",
-    "Genre": "Vault",
-    "AuthorsNew": "179214622"
-  },
-  "QWERTY": {
-    "Authors": "nicopatty",
-    "Name": "QWERTY",
-    "AlbumCover": "rbxassetid://17016448294",
-    "Genre": "Round",
-    "AuthorsNew": "51326527"
-  },
-  "PRESS PLAY": {
-    "Authors": "KONNOR",
-    "Name": "PRESS PLAY",
-    "AlbumCover": "rbxassetid://102964521264734",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "JugRemix": {
-    "Authors": [
-      "MysticNuggets",
-      "Combat Initiation"
-    ],
-    "Name": "Juggernaut (remix)",
-    "AlbumCover": "rbxassetid://18631039265",
-    "Genre": "CombatInitiation",
-    "AuthorsNew": "2784167672"
-  },
-  "Universal": {
-    "Authors": "galaxymp3",
-    "Name": "Universal",
-    "AlbumCover": "rbxassetid://124775825021090",
-    "Genre": "Lobby",
-    "AuthorsNew": "110852131"
-  },
-  "B4 U Go": {
-    "Authors": "KONNOR",
-    "Name": "B4 U Go",
-    "AlbumCover": "rbxassetid://128022324784818",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "ClassicalConundrum": {
-    "Authors": "myralune",
-    "Name": "Classical Conundrum",
-    "AlbumCover": "rbxassetid://99591334407403",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "104611072"
-  },
-  "fresh air": {
-    "Authors": "glunic",
-    "Name": "fresh air",
-    "AlbumCover": "rbxassetid://84353096831127",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "SpoopyHour": {
-    "Authors": "RedPlayzYT20",
-    "Name": "spoopy hour",
-    "AlbumCover": "rbxassetid://104623610810453",
-    "Genre": "Hallows2024",
-    "AuthorsNew": "1121194791"
-  },
-  "HappyDayInRobloxia": {
-    "Authors": "ScorpioPilot",
-    "AlbumCover": "rbxassetid://15753400766",
-    "Name": "Happy Day In ROBLOXia",
-    "Genre": "Lobby"
-  },
-  "B!0xxer": {
-    "Authors": "JUSTdev",
-    "Name": "B!0xxer",
-    "AlbumCover": "rbxassetid://120375464076260",
-    "Genre": "Lobby",
-    "AuthorsNew": "2851971504"
-  },
-  "Respawned": {
-    "Authors": "Funki_TehG00B3R",
-    "Name": "Respawned",
-    "AlbumCover": "rbxassetid://120740577903489",
-    "Genre": "Round",
-    "AuthorsNew": "3343558201"
-  },
-  "bangkokchina": {
-    "Authors": "relow",
-    "Name": "bangkok",
-    "AlbumCover": "rbxassetid://110221390010121",
-    "Genre": "Lobby",
-    "AuthorsNew": "1683692685"
-  },
-  "TheDoodad": {
-    "Authors": "TanielCoolGuy",
-    "Name": "The Doodad",
-    "AlbumCover": "rbxassetid://18773670323",
-    "Genre": "Lobby",
-    "AuthorsNew": "83745151"
-  },
-  "marmalade dream boksed edit": {
-    "Authors": "box",
-    "Name": "marmelade dream boksed edit",
-    "AlbumCover": "rbxassetid://92745313334786",
-    "Genre": "Round",
-    "AuthorsNew": "495086628"
-  },
-  "HIGH UP": {
-    "Authors": "Funki_",
-    "Name": "HIGH_UP",
-    "AlbumCover": "rbxassetid://121596810078917",
-    "Genre": "Round",
-    "AuthorsNew": "3343558201"
-  },
-  "ParadiseFalls": {
-    "Authors": "Craig McConnell",
-    "AlbumCover": "rbxassetid://82728799360273",
-    "Name": "Paradise Falls",
-    "Genre": "LobbyAprilFools"
-  },
-  "Crashout": {
-    "Authors": "1nicopatty",
-    "Name": "crash out [tag mix]",
-    "AlbumCover": "rbxassetid://17771116085",
-    "Genre": "Round",
-    "AuthorsNew": "51326527"
-  },
-  "Solitaire": {
-    "Authors": "Gerd Kadenbach",
-    "AlbumCover": "rbxassetid://15785381707",
-    "Name": "Solitaire",
-    "Genre": "Lobby"
-  },
-  "crashout (hk97 mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (hk97 mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "PrimaBossaNova": {
-    "Authors": "Anthony Mawer",
-    "AlbumCover": "rbxassetid://15742281872",
-    "Name": "Prima Bossa Nova",
-    "Genre": "Lobby"
-  },
-  "QWERTYAprilFoolsMix": {
-    "Authors": "ELPANARP",
-    "Name": "QWERTY April Fools Mix",
-    "AlbumCover": "rbxassetid://104969117031772",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "2568180298"
-  },
-  "TagMe": {
-    "Authors": "MysticNuggets",
-    "Name": "Tag Me!",
-    "AlbumCover": "rbxassetid://17084493034",
-    "Genre": "Lobby",
-    "AuthorsNew": "2784167672"
-  },
-  "SnakesNTaggers": {
-    "Authors": "maplazalea",
-    "Name": "snakes n' taggers",
-    "AlbumCover": "rbxassetid://18756521762",
-    "Genre": "Round",
-    "AuthorsNew": "195818320"
-  },
-  "Delirium": {
-    "Authors": "uglyburger0",
-    "Name": "Delirium",
-    "AlbumCover": "rbxassetid://17886929783",
-    "Genre": "Infected",
-    "AuthorsNew": "22718068"
-  },
-  "CoolTag": {
-    "Authors": "kupi",
-    "Name": "cool tag",
-    "AlbumCover": "rbxassetid://98992566993893",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "Strollin": {
-    "Authors": "HumidKeyboard07",
-    "Name": "Strollin'",
-    "AlbumCover": "rbxassetid://18756523157",
-    "Genre": "Lobby",
-    "AuthorsNew": "467822208"
-  },
-  "Bubblegum": {
-    "Authors": "HazeEclipse",
-    "Name": "Bubblegum",
-    "AlbumCover": "rbxassetid://92211040050219",
-    "Genre": "Lobby",
-    "AuthorsNew": "7444068889"
-  },
-  "CrashStep": {
-    "Authors": "maplazalea",
-    "Name": "crash step",
-    "AlbumCover": "rbxassetid://107688793479820",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "195818320"
-  },
-  "coinslot final": {
-    "Authors": "blxco",
-    "Name": "coinslot",
-    "AlbumCover": "rbxassetid://119996435358137",
-    "Genre": "Round",
-    "AuthorsNew": "129460824"
-  },
-  "Delivery": {
-    "Authors": "kupiofficial ",
-    "Name": "Delivery",
-    "AlbumCover": "rbxassetid://112524156433419",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "MY HEART": {
-    "Authors": "KONNOR",
-    "Name": "MY HEART",
-    "AlbumCover": "rbxassetid://83456497517383",
-    "Genre": "Round",
-    "AuthorsNew": "1392848615"
-  },
-  "brkbtl": {
-    "Authors": "shaddinaround",
-    "Name": "brkbtl",
-    "AlbumCover": "rbxassetid://122324451547930",
-    "Genre": "Vault",
-    "AuthorsNew": "179214622"
-  },
-  "Snooze": {
-    "Authors": "chuuisinsane",
-    "Name": "snooze",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Lobby",
-    "AuthorsNew": "143173701"
-  },
-  "Love 101": {
-    "Authors": "KONNOR",
-    "Name": "Love 101",
-    "AlbumCover": "rbxassetid://119200817209147",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "well rested april": {
-    "Authors": "glunic",
-    "Name": "well rested",
-    "AlbumCover": "rbxassetid://96454435230466",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "1242576398"
-  },
-  "dist-guitar-idea": {
-    "Authors": "relow",
-    "Name": "guitar idea",
-    "AlbumCover": "rbxassetid://98708486973943",
-    "Genre": "Lobby",
-    "AuthorsNew": "1683692685"
-  },
-  "Quick Swim": {
-    "Authors": "Funki_",
-    "Name": "Quick Swim",
-    "AlbumCover": "rbxassetid://114561196359104",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "SeventhH6rn": {
-    "Authors": "vict6rrrr",
-    "Name": "seventh h6rn",
-    "AlbumCover": "rbxassetid://82048646212350",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "RecycledIntro": {
-    "Authors": "Daniel Bautista",
-    "AlbumCover": "rbxassetid://16738454738",
-    "Name": "Recycled Intro",
-    "Genre": "Round"
-  },
-  "Flori": {
-    "Authors": "hazerred",
-    "Name": "Flori",
-    "AlbumCover": "rbxassetid://75359698175123",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "GroundBeef": {
-    "Authors": "TanielCoolGuy",
-    "Name": "Ground Beef",
-    "AlbumCover": "rbxassetid://17551134267",
-    "Genre": "Lobby",
-    "AuthorsNew": "83745151"
-  },
-  "HereWeGoInst": {
-    "Authors": "Giants of Industry",
-    "AlbumCover": "rbxassetid://16717284183",
-    "Name": "Here We Go(Instrumental)",
-    "Genre": "Round"
-  },
-  "CombustionConundrum": {
-    "Authors": "myralune",
-    "Name": "Combustion Conundrum",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Genre": "Round",
-    "AuthorsNew": "104611072"
-  },
-  "WaitALittle": {
-    "Authors": "SpringyGN",
-    "Name": "Wait a Little",
-    "AlbumCover": "rbxassetid://94914151423993",
-    "Genre": "Vault",
-    "AuthorsNew": "387744247"
-  },
-  "sip": {
-    "Authors": "a1denn",
-    "Name": "sip",
-    "AlbumCover": "rbxassetid://105483061389120",
-    "Genre": "Lobby",
-    "AuthorsNew": "4168977238"
-  },
-  "Disco": {
-    "Authors": [
-      "chuuisinsane",
-      "ethanfiskeofficial"
-    ],
-    "Name": "disco",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Lobby",
-    "AuthorsNew": [
-      "143173701",
-      "ethanfiskeofficial"
-    ]
-  },
-  "SpeedAddict": {
-    "Authors": "Zdeněk Houb",
-    "AlbumCover": "rbxassetid://16736085777",
-    "Name": "Speed Addict (Remastered)",
-    "Genre": "Round"
-  },
-  "UTG return": {
-    "Authors": "MysticNuggets",
-    "Name": "RETURN",
-    "AlbumCover": "rbxassetid://102334979323601",
-    "Genre": "Lobby",
-    "AuthorsNew": "2784167672"
-  },
-  "Extra": {
-    "Authors": "kupiofficial",
-    "Name": "Extra",
-    "AlbumCover": "rbxassetid://117145503608204",
-    "Genre": "Round",
-    "AuthorsNew": "5815261033"
-  },
-  "Bloxy": {
-    "Authors": "kupi",
-    "Name": "bloxy blox",
-    "AlbumCover": "rbxassetid://105835335739901",
-    "Genre": "Vault",
-    "AuthorsNew": "5815261033"
-  },
-  "unknown barrier": {
-    "Authors": "Albeit",
-    "Name": "unknown barrier",
-    "AlbumCover": "rbxassetid://134621625768772",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "HipHopRemix": {
-    "Authors": "maplazalea",
-    "Name": "Hip Hop (UTG Remix)",
-    "AlbumCover": "rbxassetid://85345443239434",
-    "Genre": "Lobby",
-    "AuthorsNew": "195818320"
-  },
-  "MusicForAFilm": {
-    "Authors": "Daniel Bautista de Cabo",
-    "AlbumCover": "rbxassetid://15765293250",
-    "Name": "Opening Theme",
-    "Genre": "Round"
-  },
-  "LongTimeV2": {
-    "Authors": "Astraxlite",
-    "Name": "Long Time",
-    "AlbumCover": "rbxassetid://109434505376799",
-    "Genre": "Lobby",
-    "AuthorsNew": "2642162006"
-  },
-  "fresh air41": {
-    "Authors": "glunic",
-    "Name": "fresh air",
-    "AlbumCover": "rbxassetid://84353096831127",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "1242576398"
-  },
-  "CalmTag": {
-    "Authors": "kupi",
-    "Name": "Calm Tag",
-    "AlbumCover": "rbxassetid://77558059681622",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "LazySunday": {
-    "Authors": "Duncan Lamont",
-    "AlbumCover": "rbxassetid://15742181728",
-    "Name": "Lazy Sunday",
-    "Genre": "Lobby"
-  },
-  "beebubum": {
-    "Authors": "deelb",
-    "AlbumCover": "rbxassetid://98035267182191",
-    "Name": "beebubum",
-    "Genre": "Round"
-  },
-  "PocketPal 74": {
-    "Authors": "Vesper",
-    "Name": "Pocket Pal",
-    "AlbumCover": "rbxassetid://123439430613287",
-    "Genre": "Lobby",
-    "AuthorsNew": "265836565"
-  },
-  "Resting Time": {
-    "Authors": "kupiofficial",
-    "Name": "Resting Time",
-    "AlbumCover": "rbxassetid://92055675259008",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "GET BACK HERE!!": {
-    "Authors": "SalPotGuyy",
-    "Name": "GET BACK HERE!!",
-    "AlbumCover": "rbxassetid://82967304586167",
-    "Genre": "Round",
-    "AuthorsNew": "739962543"
-  },
-  "SixtySecondSprint": {
-    "Authors": "ryalbern",
-    "Name": "sixty second sprint",
-    "AlbumCover": "rbxassetid://114836581263621",
-    "Genre": "Round",
-    "AuthorsNew": "3566181246"
-  },
-  "QWERTYSuperCoolintheSchoolMix": {
-    "Authors": "patoboi",
-    "Name": "QWERTY Super Cool in the School Mix",
-    "AlbumCover": "rbxassetid://82051832452453",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "1290748475"
-  },
-  "die with style": {
-    "Authors": "shaddinaround",
-    "Name": "die with style",
-    "AlbumCover": "rbxassetid://99366576087019",
-    "Genre": "Lobby",
-    "AuthorsNew": "179214622"
-  },
-  "SkyHigh": {
-    "Authors": "box",
-    "Name": "sky high",
-    "AlbumCover": "rbxassetid://18778874175",
-    "Genre": "Lobby",
-    "AuthorsNew": "495086628"
-  },
-  "crashout (SWOON mix)": {
-    "Authors": "sunner",
-    "Name": "crashout (SWOON mix)",
-    "AlbumCover": "rbxassetid://137763172935808",
-    "Genre": "Round",
-    "AuthorsNew": "317192900"
-  },
-  "SturdyV2": {
-    "Authors": "kupiofficial",
-    "Name": "Sturdy",
-    "AlbumCover": "rbxassetid://115872184505662",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "crashworld": {
-    "Authors": "sunner",
-    "Name": "crashworld",
-    "AlbumCover": "rbxassetid://89586239023208",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "317192900"
-  },
-  "BetterOffAloneIntermission": {
-    "Authors": "Eef_X3",
-    "Name": "Better Off Alone (Intermission Remix)",
-    "AlbumCover": "rbxassetid://126111536368506",
-    "Genre": "Lobby",
-    "AuthorsNew": "177714903"
-  },
-  "Hunt": {
-    "Authors": "kupiofficial",
-    "Name": "Hunt",
-    "AlbumCover": "rbxassetid://81792629324758",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "CUL8trAlligator": {
-    "Authors": "fearless",
-    "Name": "c u l8tr alligator",
-    "AlbumCover": "rbxassetid://89700166843283",
-    "Genre": "Lobby",
-    "AuthorsNew": "1564833768"
-  },
-  "Hypercharge": {
-    "Authors": "hazerred",
-    "Name": "Hypercharge",
-    "AlbumCover": "rbxassetid://98622773604420",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "Again": {
-    "Authors": "radon",
-    "Name": "Again",
-    "AlbumCover": "rbxassetid://123783121795321",
-    "Genre": "Round",
-    "AuthorsNew": "536636074"
-  },
-  "pay dial": {
-    "Authors": "Funki_",
-    "Name": "pay dial",
-    "AlbumCover": "rbxassetid://114933146954564",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "crashout (savage mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (savage mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "WindsOfFjords": {
-    "Authors": "Soft Knees",
-    "AlbumCover": "rbxassetid://15799146744",
-    "Name": "Winds Of Fjords (minomus 2022 remaster)",
-    "Genre": "Infected"
-  },
-  "Chill": {
-    "Authors": "1nicopatty",
-    "Name": "crash out",
-    "AlbumCover": "rbxassetid://17771116085",
-    "Genre": "Lobby",
-    "AuthorsNew": "51326527"
-  },
-  "Meanwhilev2": {
-    "Authors": "shaddinaround",
-    "Name": "Meanwhile",
-    "AlbumCover": "rbxassetid://101596972076066",
-    "Genre": "Lobby",
-    "AuthorsNew": "179214622"
-  },
-  "core": {
-    "Authors": "hazerred",
-    "Name": "core",
-    "AlbumCover": "rbxassetid://101836868108815",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "keyboard demo": {
-    "Authors": "fss",
-    "Name": "keyboard demo",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Genre": "Lobby",
-    "AuthorsNew": "1709334968"
-  },
-  "TheAmazingBossaNova": {
-    "Authors": "Anthony Mawer",
-    "AlbumCover": "rbxassetid://15742281872",
-    "Name": "Prima Bossa Nova",
-    "Genre": "LobbyAprilFools"
-  },
-  "NoMore": {
-    "Authors": "Dave Rosenholz",
-    "AlbumCover": "rbxassetid://15742226658",
-    "Name": "No More",
-    "Genre": "Lobby"
-  },
-  "invernal": {
-    "Authors": "KateBuck",
-    "Name": "invernal",
-    "AlbumCover": "rbxassetid://96856305545636",
-    "Genre": "Round",
-    "AuthorsNew": "1611008632"
-  },
-  "Booming": {
-    "Authors": "O9o",
-    "Name": "Booming",
-    "AlbumCover": "rbxassetid://71569589498801",
-    "Genre": "Lobby",
-    "AuthorsNew": "157610283"
-  },
-  "Pandemic": {
-    "Authors": "hazerred",
-    "Name": "Pandemic",
-    "AlbumCover": "rbxassetid://112786844355202",
-    "Genre": "Infected",
-    "AuthorsNew": "169975062"
-  },
-  "Samplefunk": {
-    "Authors": "hazerred",
-    "Name": "samplefunk",
-    "AlbumCover": "rbxassetid://94511597124702",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "infecti ogg": {
-    "Authors": "sprites",
-    "Name": "infecti",
-    "AlbumCover": "rbxassetid://78047943739521",
-    "Genre": "Infected",
-    "AuthorsNew": "3170239406"
-  },
-  "Houce": {
-    "Authors": "chuuisinsane",
-    "Name": "haus",
-    "AlbumCover": "rbxassetid://18802506931",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "143173701"
-  },
-  "IDWFTD": {
-    "Authors": "glunic",
-    "Name": "IDWFTD",
-    "AlbumCover": "rbxassetid://131009573086907",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "Starstruck Supernova": {
-    "Authors": "glunic",
-    "Name": "Starstruck Supernova",
-    "AlbumCover": "rbxassetid://123596933554072",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "Fire Emblem": {
-    "Authors": "maplazalea",
-    "Name": "fire emblem",
-    "AlbumCover": "rbxassetid://81237784788515",
-    "Genre": "Round",
-    "AuthorsNew": "195818320"
-  },
-  "crashout (geometry mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (geometry mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "crashout (piggie mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (piggie mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Unfair Tagging Methods": {
-    "Authors": "kyoko",
-    "Name": "Unfair Tagging Methods",
-    "AlbumCover": "rbxassetid://107065725867527",
-    "Genre": "Round",
-    "AuthorsNew": "80395240"
-  },
-  "blockrush": {
-    "Authors": "Isyn_e",
-    "AlbumCover": "rbxassetid://91807742125260",
-    "Name": "blockrush",
-    "Genre": "Round"
-  },
-  "Boomerang": {
-    "Authors": "Michael Kohler",
-    "AlbumCover": "rbxassetid://17004269231",
-    "Name": "Boomerang Generic",
-    "Genre": "Lobby"
-  },
-  "Subspace Subatomic": {
-    "Authors": "one80",
-    "Name": "Subspace Subatomic",
-    "AlbumCover": "rbxassetid://74330184891805",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "jazzbounce": {
-    "Authors": "hazerred",
-    "Name": "jazzbounce",
-    "AlbumCover": "rbxassetid://85689461307907",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "GothicDB": {
-    "Authors": "Daniel Bautista",
-    "AlbumCover": "rbxassetid://16738454738",
-    "Name": "Gothic",
-    "Genre": "Infected"
-  },
-  "please hold": {
-    "Authors": "Epik",
-    "Name": "please hold",
-    "AlbumCover": "rbxassetid://100849289898237",
-    "Genre": "Lobby",
-    "AuthorsNew": "74550714"
-  },
-  "SUNSET BREEZE": {
-    "Authors": "AxoWave",
-    "Name": "SUNSET BREEZE",
-    "AlbumCover": "rbxassetid://108330252915030",
-    "Genre": "Lobby",
-    "AuthorsNew": "1134537345"
-  },
-  "LongTimeUTG": {
-    "Authors": [
-      "Astraxlite",
-      "Tophat master"
-    ],
-    "Name": "Long Time",
-    "AlbumCover": "rbxassetid://97587498441172",
-    "Genre": "Vault",
-    "AuthorsNew": [
-      "2642162006",
-      "1212016666"
-    ]
-  },
-  "Apparition": {
-    "Authors": "SpringyGN",
-    "Name": "Apparition",
-    "AlbumCover": "rbxassetid://18756524454",
-    "Genre": "Infected",
-    "AuthorsNew": "387744247"
-  },
-  "Horrifix": {
-    "Authors": "MysticNuggets",
-    "Name": "Horrifix",
-    "AlbumCover": "rbxassetid://17084477076",
-    "Genre": "Infected",
-    "AuthorsNew": "2784167672"
-  },
-  "what could you w6nt from me v2": {
-    "Authors": "vict6rrrr",
-    "Name": "what could you w6nt from me",
-    "AlbumCover": "rbxassetid://81627811461934",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "CrashOutRedRemix": {
-    "Authors": "RedPlayzYT20",
-    "Name": "CRASHOUT REMIX",
-    "AlbumCover": "rbxassetid://136407664473191",
-    "Genre": "Vault",
-    "AuthorsNew": "1121194791"
-  },
-  "HereWeGo": {
-    "Authors": "Giants of Industry",
-    "AlbumCover": "rbxassetid://16717284183",
-    "Name": "Here We Go",
-    "Genre": "Round"
-  },
-  "Noon": {
-    "Authors": "hazerred",
-    "Name": "Noon",
-    "AlbumCover": "rbxassetid://83025856953804",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "They're coming": {
-    "Authors": "Quagorto",
-    "Name": "They're coming",
-    "AlbumCover": "rbxassetid://94070610985566",
-    "Genre": "Infected",
-    "AuthorsNew": "1155010745"
-  },
-  "HorridHenryJoke": {
-    "Authors": "uglyburger0",
-    "Name": "Horrid Henry",
-    "AlbumCover": "rbxassetid://16746295491",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "22718068"
-  },
-  "Roselita": {
-    "Authors": "Pierre Arvay",
-    "AlbumCover": "rbxassetid://15742173716",
-    "Name": "Roselita",
-    "Genre": "Lobby"
-  },
-  "Run": {
-    "Authors": "MysticNuggets",
-    "Name": "RUN!",
-    "AlbumCover": "rbxassetid://104106902250649",
-    "Genre": "Round",
-    "AuthorsNew": "2784167672"
-  },
-  "Chill_Vote": {
-    "Authors": "kupiofficial",
-    "Name": "Chill_Vote",
-    "AlbumCover": "rbxassetid://97862207974786",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "TAGDOWN": {
-    "Authors": "shaddinaround",
-    "Name": "TAGDOWN",
-    "AlbumCover": "rbxassetid://136905124517184",
-    "Genre": "Round",
-    "AuthorsNew": "179214622"
-  },
-  "Doodlegrounds": {
-    "Authors": "MysticNuggets",
-    "Name": "Doodlegrounds",
-    "AlbumCover": "rbxassetid://17059672245",
-    "Genre": "Lobby",
-    "AuthorsNew": "2784167672"
-  },
-  "RadicalShift": {
-    "Authors": "Alberto Domínguez",
-    "AlbumCover": "rbxassetid://15742897405",
-    "Name": "Radical Shift",
-    "Genre": "Round"
-  },
-  "Paused (hazerred remix)": {
-    "Authors": "hazerred",
-    "Name": "Paused (hazerred remix)",
-    "AlbumCover": "rbxassetid://97212867874296",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "UntitledGuli": {
-    "Authors": "kupi",
-    "Name": "untitled",
-    "AlbumCover": "rbxassetid://128322348325969",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "5815261033"
-  },
-  "BossaLulluby": {
-    "Authors": "lavaa2109",
-    "Name": "Bossa Lullaby",
-    "AlbumCover": "rbxassetid://110006066529945",
-    "Genre": "Lobby",
-    "AuthorsNew": "1637199718"
-  },
-  "crash capital": {
-    "Authors": "1nicopatty",
-    "Name": "CRASH CAPITAL",
-    "AlbumCover": "rbxassetid://94752706610851",
-    "Genre": "Round",
-    "AuthorsNew": "51326527"
-  },
-  "BLOCKBUSTER": {
-    "Authors": "KONNOR",
-    "Name": "BLOCKBUSTER",
-    "AlbumCover": "rbxassetid://139588262325485",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "DrumFreak": {
-    "Authors": "VAVS",
-    "Name": "Drum Freak",
-    "AlbumCover": "rbxassetid://121426053123012",
-    "Genre": "Vault",
-    "AuthorsNew": "1468712548"
-  },
-  "PWNED": {
-    "Authors": "shaddinaround",
-    "Name": "PWNED",
-    "AlbumCover": "rbxassetid://108370511670335",
-    "Genre": "Round",
-    "AuthorsNew": "179214622"
-  },
-  "Escapists": {
-    "Authors": "Albeit",
-    "Name": "Escapists",
-    "AlbumCover": "rbxassetid://15464090883",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "KnockKnock": {
-    "Authors": "nicopatty",
-    "Name": "knock, knock!",
-    "AlbumCover": "rbxassetid://102713179539662",
-    "Genre": "Lobby",
-    "AuthorsNew": "51326527"
-  },
-  "Soon2be": {
-    "Authors": "Albeit",
-    "Name": "Soon2be.wav",
-    "AlbumCover": "rbxassetid://15464090883",
-    "Genre": "Lobby",
-    "AuthorsNew": "1984466109"
-  },
-  "cloud9": {
-    "Authors": "eyevi",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "cloud9",
-    "Genre": "Lobby"
-  },
-  "MACH": {
-    "Authors": "eyevi",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "MACH",
-    "Genre": "Round"
-  },
-  "Slashout": {
-    "Authors": [
-      "Astraxlite",
-      "O9o"
-    ],
-    "Name": "Slashout",
-    "AlbumCover": "rbxassetid://127512193379716",
-    "Genre": "HorrorAprilFools",
-    "AuthorsNew": [
-      "2642162006",
-      "157610283"
-    ]
-  },
-  "Sweat_Time_V4": {
-    "Authors": "FORSE54",
-    "Name": "Sweat Time",
-    "AlbumCover": "rbxassetid://83175107875375",
-    "Genre": "Round",
-    "AuthorsNew": "1107765527"
-  },
-  "gnosis": {
-    "Authors": "eyevi",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "gnosis",
-    "Genre": "Lobby"
-  },
-  "CRASHOUT BUT FUNKY": {
-    "Authors": "KONNOR",
-    "Name": "CRASHOUT BUT FUNKY",
-    "AlbumCover": "rbxassetid://116105270717565",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "Neutron": {
-    "Authors": [
-      "nyr",
-      "one80"
-    ],
-    "Name": "Neutron",
-    "AlbumCover": "rbxassetid://82466120620727",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "536636074",
-      "3172119464"
-    ]
-  },
-  "HorridHenry": {
-    "Authors": "uglyburger0",
-    "Name": "Horrid Henry",
-    "AlbumCover": "rbxassetid://16746295491",
-    "Genre": "Round",
-    "AuthorsNew": "22718068"
-  },
-  "HorrifixRemix": {
-    "Authors": [
-      "MysticNuggets",
-      "Combat Initiation"
-    ],
-    "Name": "Horrifix (remix)",
-    "AlbumCover": "rbxassetid://18631039265",
-    "Genre": "CombatInitiation",
-    "AuthorsNew": "2784167672"
-  },
-  "QWERTYhousemix": {
-    "Authors": "chuuisinsane",
-    "Name": "QWERTY house mix",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Lobby",
-    "AuthorsNew": "143173701"
-  },
-  "necradia": {
-    "Authors": "KateBuck",
-    "Name": "necradia",
-    "AlbumCover": "rbxassetid://100230644187036",
-    "Genre": "Infected",
-    "AuthorsNew": "1611008632"
-  },
-  "crashout kompa mix": {
-    "Authors": "thediskyremixer",
-    "Name": "crashout kompa mix",
-    "AlbumCover": "rbxassetid://85500590911015",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Milky Ways": {
-    "Authors": "sunner",
-    "Name": "Milky Ways",
-    "AlbumCover": "rbxassetid://77867219892249",
-    "Genre": "Round",
-    "AuthorsNew": "317192900"
-  },
-  "Fl6xOnYa": {
-    "Authors": "vict6rrrr",
-    "Name": "fl6x on ya",
-    "AlbumCover": "rbxassetid://127282641398779",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "crush!": {
-    "Authors": "azalea",
-    "Name": "crush!",
-    "AlbumCover": "rbxassetid://102931897711245",
-    "Genre": "Lobby",
-    "AuthorsNew": "45096074"
-  },
-  "Selection (Albeit Remix)": {
-    "Authors": "Albeit",
-    "Name": "Selection (Albeit Remix)",
-    "AlbumCover": "rbxassetid://99963326832826",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "skip-hop": {
-    "Authors": [
-      "shaddinaround",
-      "maplazalea"
-    ],
-    "Name": "skip-hop",
-    "AlbumCover": "rbxassetid://100362377897283",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "179214622",
-      "195818320"
-    ]
-  },
-  "KEEP UP": {
-    "Authors": "KONNOR",
-    "Name": "KEEP UP",
-    "AlbumCover": "rbxassetid://71789071881011",
-    "Genre": "Round",
-    "AuthorsNew": "1392848615"
-  },
-  "g6in_down": {
-    "Authors": "vict6rrrr",
-    "Name": "g6in down",
-    "AlbumCover": "rbxassetid://78373434867282",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "Intervention": {
-    "Authors": "Albeit",
-    "Name": "Intervention",
-    "AlbumCover": "rbxassetid://128139382936522",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "First Date": {
-    "Authors": "KONNOR",
-    "Name": "First Date",
-    "AlbumCover": "rbxassetid://134397682197963",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "Blossom": {
-    "Authors": "hazerred",
-    "Name": "Blossom",
-    "AlbumCover": "rbxassetid://75359698175123",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "Pluhlifluous": {
-    "Authors": "JJLev",
-    "Name": "Mellifluous",
-    "AlbumCover": "rbxassetid://125552569698273",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "1559754132"
-  },
-  "ChillEndless": {
-    "Authors": "1nicopatty",
-    "Name": "crash out",
-    "AlbumCover": "rbxassetid://17771116085",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "51326527"
-  },
-  "one last route": {
-    "Authors": "hunnmag",
-    "Name": "one last route",
-    "AlbumCover": "rbxassetid://125763041516391",
-    "Genre": "Round",
-    "AuthorsNew": "7544241793"
-  },
-  "crashout tag mix": {
-    "Authors": "SiIvaGunner",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "crashout tag mix",
-    "Genre": "Round"
-  },
-  "her p6rents hate me": {
-    "Authors": "vict6rrrr",
-    "Name": "her p6rents hate me",
-    "AlbumCover": "rbxassetid://81627811461934",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "i just wanna know": {
-    "Authors": "jeko",
-    "Name": "i just wanna know",
-    "AlbumCover": "rbxassetid://76961564855559",
-    "Genre": "Round",
-    "AuthorsNew": "65593539"
-  },
-  "Trendy In 2025": {
-    "Authors": "KONNOR",
-    "Name": "Trendy In 2025",
-    "AlbumCover": "rbxassetid://99461988961613",
-    "Genre": "Lobby",
-    "AuthorsNew": "1392848615"
-  },
-  "CoffeeBreak": {
-    "Authors": [
-      "Irving Marin",
-      "Brian Dee"
-    ],
-    "Name": "Coffee Break",
-    "Genre": "Lobby",
-    "AlbumCover": "rbxassetid://15742261786"
-  },
-  "crashout (utg mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (utg mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Worlds richest honey": {
-    "Authors": "eyevi",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "Worlds richest honey",
-    "Genre": "Round"
-  },
-  "MULE": {
-    "Authors": "Roy Glover",
-    "AlbumCover": "rbxassetid://15742898613",
-    "Name": "M.U.L.E. (Bitblaster Mix)",
-    "Genre": "Round"
-  },
-  "Changes": {
-    "Authors": [
-      "jammed",
-      "hazerred"
-    ],
-    "Name": "Changes",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "1676291579",
-      "169975062"
-    ]
-  },
-  "RAGTIME BADTIME": {
-    "Authors": "coμl",
-    "Name": "RAGTIME BADTIME",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Genre": "Round",
-    "AuthorsNew": "164048268"
-  },
-  "firepower": {
-    "Authors": "one80",
-    "Name": "firepower",
-    "AlbumCover": "rbxassetid://84974468189014",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "Reconstruct": {
-    "Authors": "uglyburger0",
-    "Name": "Reconstruct",
-    "AlbumCover": "rbxassetid://16746295491",
-    "Genre": "Lobby",
-    "AuthorsNew": "22718068"
-  },
-  "Show Time!": {
-    "Authors": "PCX",
-    "Name": "Show Time!",
-    "AlbumCover": "rbxassetid://132086003520230",
-    "Genre": "Round",
-    "AuthorsNew": "1577590502"
-  },
-  "crashout (sus mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (sus mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "SpookyOut": {
-    "Authors": "kupi",
-    "Name": "spooky out",
-    "AlbumCover": "rbxassetid://97233756951502",
-    "Genre": "Hallows2024",
-    "AuthorsNew": "5815261033"
-  },
-  "voxel": {
-    "Authors": "kupiofficial",
-    "Name": "voxel",
-    "AlbumCover": "rbxassetid://101452785967635",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "First We Run": {
-    "Authors": "KONNOR",
-    "Name": "First We Run",
-    "AlbumCover": "rbxassetid://107894813707862",
-    "Genre": "Round",
-    "AuthorsNew": "1392848615"
-  },
-  "as of cyclones": {
-    "Authors": "rockblade_e",
-    "Name": "as of cyclones",
-    "AlbumCover": "rbxassetid://71811907137177",
-    "Genre": "Round",
-    "AuthorsNew": "54064525"
-  },
-  "past that": {
-    "Authors": "deet",
-    "AlbumCover": "rbxassetid://16851321113",
-    "Name": "past that",
-    "Genre": "Lobby"
-  },
-  "crashout (kevin mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (kevin mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Budget Crash": {
-    "Authors": "O9o",
-    "Name": "Budget Crash",
-    "AlbumCover": "rbxassetid://82175046036967",
-    "Genre": "Vault",
-    "AuthorsNew": "157610283"
-  },
-  "LURKING": {
-    "Authors": "foamzers",
-    "Name": "Lurking",
-    "AlbumCover": "rbxassetid://100396478971290",
-    "Genre": "Round",
-    "AuthorsNew": "467581381"
-  },
-  "ROFL": {
-    "Authors": "MysticNuggets",
-    "Name": "ROFL",
-    "AlbumCover": "rbxassetid://119871120891051",
-    "Genre": "Round",
-    "AuthorsNew": "2784167672"
-  },
-  "Juggernaut": {
-    "Authors": "MysticNuggets",
-    "Name": "Juggernaut",
-    "AlbumCover": "rbxassetid://17059694215",
-    "Genre": "Round",
-    "AuthorsNew": "2784167672"
-  },
-  "PIZZA": {
-    "Authors": "FORSE54",
-    "Name": "PIZZA",
-    "AlbumCover": "rbxassetid://77520115529135",
-    "Genre": "Round",
-    "AuthorsNew": "1107765527"
-  },
-  "hard candy": {
-    "Authors": "peuku",
-    "Name": "hard candy",
-    "AlbumCover": "rbxassetid://92423433724697",
-    "Genre": "Round",
-    "AuthorsNew": "1088504201"
-  },
-  "Looping_Lights": {
-    "Authors": "Funki_",
-    "Name": "Looping Lights",
-    "AlbumCover": "rbxassetid://103739413615476",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "3UPHORIA.": {
-    "Authors": "dxstrxcted",
-    "Name": "3UPHORIA.",
-    "AlbumCover": "rbxassetid://73913616469946",
-    "Genre": "Lobby",
-    "AuthorsNew": "2700956452"
-  },
-  "rosani": {
-    "Authors": "FORSE54",
-    "Name": "rosani",
-    "AlbumCover": "rbxassetid://102102546205828",
-    "Genre": "Lobby",
-    "AuthorsNew": "1107765527"
-  },
-  "Woodblocks": {
-    "Authors": "kupiofficial",
-    "Name": "Woodblocks",
-    "AlbumCover": "rbxassetid://107651563981754",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "flurry": {
-    "Authors": "shaddinaround",
-    "Name": "Flurry",
-    "AlbumCover": "rbxassetid://79391272116641",
-    "Genre": "Round",
-    "AuthorsNew": "179214622"
-  },
-  "TOTEHMOON": {
-    "Authors": "Funki_",
-    "Name": "TO TEH MOON",
-    "AlbumCover": "rbxassetid://116287624322315",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "stardust": {
-    "Authors": "hazerred",
-    "Name": "stardust",
-    "AlbumCover": "rbxassetid://99393386190879",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "Crash Capital (hazerred remix)": {
-    "Authors": "hazerred",
-    "Name": "Crash Capital (hazerred remix)",
-    "AlbumCover": "rbxassetid://94752706610851",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "KingsNightmare": {
-    "Authors": "ElSuperDuperTails",
-    "AlbumCover": "rbxassetid://18756524242",
-    "Name": "King's Nightmare",
-    "Genre": "Round"
-  },
-  "Tumble Crumble": {
-    "Authors": "Funki_",
-    "Name": "Tumble Crumble",
-    "AlbumCover": "rbxassetid://107737925579759",
-    "Genre": "Round",
-    "AuthorsNew": "3343558201"
-  },
-  "silly": {
-    "Authors": "sally",
-    "Name": "silly",
-    "AlbumCover": "rbxassetid://86636522023302",
-    "Genre": "Lobby",
-    "AuthorsNew": "6203839944"
-  },
-  "Chezburber": {
-    "Authors": "Sticky",
-    "Name": "Chezburger",
-    "AlbumCover": "rbxassetid://121747312140327",
-    "Genre": "Round",
-    "AuthorsNew": "3032952511"
-  },
-  "runaway2": {
-    "Authors": "Astraxlite",
-    "Name": "runaway (Astraxlite mix)",
-    "AlbumCover": "rbxassetid://81540265258736",
-    "Genre": "Vault",
-    "AuthorsNew": "2642162006"
-  },
-  "knick-knackin": {
-    "Authors": "bukket",
-    "Name": "knick-knackin",
-    "AlbumCover": "rbxassetid://72246386919329",
-    "Genre": "Round",
-    "AuthorsNew": "4270661611"
-  },
-  "TownTalk": {
-    "Authors": "Gerhard Narholz",
-    "AlbumCover": "rbxassetid://15785396907",
-    "Name": "Town Talk",
-    "Genre": "Lobby"
-  },
-  "lov": {
-    "Authors": "KateBuck",
-    "Name": "lov",
-    "AlbumCover": "rbxassetid://71890362281315",
-    "Genre": "Lobby",
-    "AuthorsNew": "1611008632"
-  },
-  "Takeover": {
-    "Authors": "kupi",
-    "Name": "takeover",
-    "AlbumCover": "rbxassetid://79584643607592",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "Diamonds": {
-    "Authors": "Friedrich Kruntorad",
-    "AlbumCover": "rbxassetid://15742216161",
-    "Name": "Diamonds",
-    "Genre": "Lobby"
-  },
-  "Python": {
-    "Authors": "chuuisinsane",
-    "Name": "python",
-    "AlbumCover": "rbxassetid://93951782693737",
-    "Genre": "Lobby",
-    "AuthorsNew": "143173701"
-  },
-  "Gothic": {
-    "Authors": "zero-project",
-    "AlbumCover": "rbxassetid://15799197690",
-    "Name": "Gothic",
-    "Genre": "Infected"
-  },
-  "WiiOut": {
-    "Authors": "Funki_",
-    "Name": "wii out",
-    "AlbumCover": "rbxassetid://93336445304452",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "UTGAprilFools": {
-    "Authors": "toastywav",
-    "Name": "you're it",
-    "AlbumCover": "rbxassetid://128814535178280",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "78064073"
-  },
-  "Vivid": {
-    "Authors": [
-      "edyn",
-      "chuuisinsane"
-    ],
-    "AuthoursNew": [
-      "207198895",
-      "143173701"
-    ],
-    "Name": "vivid",
-    "Genre": "Lobby",
-    "AlbumCover": "rbxassetid://15464090883"
-  },
-  "SillyPop": {
-    "Authors": "TanielCoolGuy",
-    "Name": "Silly Pop",
-    "AlbumCover": "rbxassetid://15753383894",
-    "Genre": "Lobby",
-    "AuthorsNew": "83745151"
-  },
-  "wowzers!": {
-    "Authors": "retro",
-    "Name": "wowzers!",
-    "AlbumCover": "rbxassetid://97190940453660",
-    "Genre": "Lobby",
-    "AuthorsNew": "2252892795"
-  },
-  "Projection": {
-    "Authors": "SpringyGN",
-    "Name": "Projection",
-    "AlbumCover": "rbxassetid://95484803908874",
-    "Genre": "Vault",
-    "AuthorsNew": "387744247"
-  },
-  "daydream": {
-    "Authors": "Green",
-    "Name": "daydream",
-    "AlbumCover": "rbxassetid://130332944582262",
-    "Genre": "Lobby",
-    "AuthorsNew": "833796198"
-  },
-  "crashout plugg mixxxing": {
-    "Authors": "keybomber",
-    "Name": "crashout (plugg mix) ",
-    "AlbumCover": "rbxassetid://78250316178763",
-    "Genre": "Lobby",
-    "AuthorsNew": "595506148"
-  },
-  "TaggedNight": {
-    "Authors": "Turbotical",
-    "Name": "Tagged Night",
-    "AlbumCover": "rbxassetid://17590193804",
-    "Genre": "Lobby",
-    "AuthorsNew": "1972865114"
-  },
-  "bossa blues": {
-    "Authors": "hazerred",
-    "Name": "bossa blues",
-    "AlbumCover": "rbxassetid://104568293744685",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "borin'": {
-    "Authors": "KateBuck",
-    "Name": "borin'",
-    "AlbumCover": "rbxassetid://137526944120429",
-    "Genre": "Lobby",
-    "AuthorsNew": "1611008632"
-  },
-  "blue n6tes": {
-    "Authors": "vict6rrrr",
-    "Name": "blue n6tes",
-    "AlbumCover": "rbxassetid://81627811461934",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "bloxycola theme": {
-    "Authors": "sally",
-    "Name": "bloxycola theme",
-    "AlbumCover": "rbxassetid://96369802847033",
-    "Genre": "Vault",
-    "AuthorsNew": "6203839944"
-  },
-  "at your convenience updated": {
-    "Authors": "vict6rrrr",
-    "Name": "at your c6nvenience",
-    "AlbumCover": "rbxassetid://81627811461934",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "Sussy Seconds": {
-    "Authors": "Quagorto",
-    "Name": "Final Seconds",
-    "AlbumCover": "rbxassetid://135130137941475",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "1155010745"
-  },
-  "crashout (rainbow mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (rainbow mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Worse when Together": {
-    "Authors": "O9o",
-    "Name": "Worse when Together",
-    "AlbumCover": "rbxassetid://134571206658058",
-    "Genre": "Round",
-    "AuthorsNew": "157610283"
-  },
-  "Wait a Little V2": {
-    "Authors": "SpringyGN",
-    "Name": "Wait a Little",
-    "AlbumCover": "rbxassetid://71360532368370",
-    "Genre": "Lobby",
-    "AuthorsNew": "387744247"
-  },
-  "walk in the park": {
-    "Authors": "Green",
-    "Name": "walk in the park",
-    "AlbumCover": "rbxassetid://95903451375349",
-    "Genre": "Lobby",
-    "AuthorsNew": "833796198"
-  },
-  "Clouds": {
-    "Authors": "nyr",
-    "Name": "Clouds",
-    "AlbumCover": "rbxassetid://123229997323564",
-    "Genre": "Round",
-    "AuthorsNew": "536636074"
-  },
-  "SnakesNTaggersAprilFools": {
-    "Authors": "maplazalea",
-    "Name": "snakes n' taggers",
-    "AlbumCover": "rbxassetid://91210801515209",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "195818320"
-  },
-  "COLA": {
-    "Authors": "jayy",
-    "Name": "COLA",
-    "AlbumCover": "rbxassetid://85889308048785",
-    "Genre": "Round",
-    "AuthorsNew": "6053337118"
-  },
-  "Sweat time quagmix": {
-    "Authors": "Quagorto",
-    "Name": "Sweat Time Quagmix",
-    "AlbumCover": "rbxassetid://72248945625692",
-    "Genre": "Round",
-    "AuthorsNew": "1155010745"
-  },
-  "szn": {
-    "Authors": "one80",
-    "Name": "chromatic",
-    "AlbumCover": "rbxassetid://140434889691045",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "SurvivalV2": {
-    "Authors": "FORSE54",
-    "Name": "Survival",
-    "AlbumCover": "rbxassetid://107824805936332",
-    "Genre": "Round",
-    "AuthorsNew": "1107765527"
-  },
-  "Thursday": {
-    "Authors": [
-      "killmiri",
-      "nicopatty"
-    ],
-    "Name": "thursday",
-    "AlbumCover": "rbxassetid://18802471575",
-    "Genre": "Lobby",
-    "AuthorsNew": [
-      "145889330",
-      "51326527"
-    ]
-  },
-  "Simple Enough.": {
-    "Authors": "Funki_",
-    "Name": "Simple Enough.",
-    "AlbumCover": "rbxassetid://104173955156830",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "wait": {
-    "Authors": "lavaa2109",
-    "Name": "wait",
-    "AlbumCover": "rbxassetid://122181838883250",
-    "Genre": "Lobby",
-    "AuthorsNew": "1637199718"
-  },
-  "PWNEDHallowsMix": {
-    "Authors": [
-      "maplazalea",
-      "shaddinaround"
-    ],
-    "Name": "PWNED (hallows mix)",
-    "AlbumCover": "rbxassetid://103997827922228",
-    "Genre": "Hallows2024",
-    "AuthorsNew": [
-      "195818320",
-      "179214622"
-    ]
-  },
-  "Recurrence": {
-    "Authors": "JJlev",
-    "Name": "Recurrence",
-    "AlbumCover": "rbxassetid://132356390705391",
-    "Genre": "Vault",
-    "AuthorsNew": "1559754132"
-  },
-  "ignition": {
-    "Authors": "shaddinaround",
-    "Name": "ignition",
-    "AlbumCover": "rbxassetid://76967806187653",
-    "Genre": "Vault",
-    "AuthorsNew": "179214622"
-  },
-  "Above the wonders": {
-    "Authors": "reverse_incident2",
-    "Name": "Above the wonders",
-    "AlbumCover": "rbxassetid://117848911761806",
-    "Genre": "Lobby",
-    "AuthorsNew": "3701309361"
-  },
-  "Just a minute": {
-    "Authors": "impersonatum",
-    "Name": "Just a minute",
-    "AlbumCover": "rbxassetid://111774695866670",
-    "Genre": "Lobby",
-    "AuthorsNew": "2483721873"
-  },
-  "Investigation": {
-    "Authors": "kupiofficial",
-    "Name": "Investigation",
-    "AlbumCover": "rbxassetid://126728646183966",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "TagBeat": {
-    "Authors": "shaddinaround",
-    "Name": "tag beat",
-    "AlbumCover": "rbxassetid://134559972012196",
-    "Genre": "Lobby",
-    "AuthorsNew": "179214622"
-  },
-  "Humbly Bumbly Night": {
-    "Authors": "Funki_",
-    "Name": "Humbly Bumbly Night",
-    "AlbumCover": "rbxassetid://132441307028789",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "EPIK!!!": {
-    "Authors": "bukket",
-    "Name": "EPIK!!!",
-    "AlbumCover": "rbxassetid://75521693392395",
-    "Genre": "Round",
-    "AuthorsNew": "4270661611"
-  },
-  "phonkout": {
-    "Authors": "O9o",
-    "AlbumCover": "rbxassetid://88500724940584",
-    "Name": "phonk out",
-    "Genre": "RoundAprilFools"
-  },
-  "DialTrialV2": {
-    "Authors": "Funki_",
-    "Name": "Dial Trial",
-    "AlbumCover": "rbxassetid://95838127516369",
-    "Genre": "Round",
-    "AuthorsNew": "3343558201"
-  },
-  "Cute": {
-    "Authors": "kupiofficial",
-    "Name": "Cute",
-    "AlbumCover": "rbxassetid://91664346999813",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "Crown of the Sunset": {
-    "Authors": "JJlev",
-    "Name": "Crown of the Sunset",
-    "AlbumCover": "rbxassetid://122575937677866",
-    "Genre": "Lobby",
-    "AuthorsNew": "1559754132"
-  },
-  "Core Quagmix": {
-    "Authors": "Quagorto",
-    "Name": "Core Quagmix",
-    "AlbumCover": "rbxassetid://101691567434276",
-    "Genre": "Round",
-    "AuthorsNew": "1155010745"
-  },
-  "Cautious! (hazerred remix)": {
-    "Authors": "hazerred",
-    "Name": "Cautious! (hazerred remix)",
-    "AlbumCover": "rbxassetid://71876351808857",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "tagemall41": {
-    "Authors": "glunic",
-    "Name": "tag em all",
-    "AlbumCover": "rbxassetid://140687333240323",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "1242576398"
-  },
-  "Unpaused love": {
-    "Authors": "O9o",
-    "Name": "Unpaused love",
-    "AlbumCover": "rbxassetid://133125328720496",
-    "Genre": "Lobby",
-    "AuthorsNew": "157610283"
-  },
-  "Boombox": {
-    "Authors": "Quagorto",
-    "Name": "Boombox",
-    "AlbumCover": "rbxassetid://89042705123014",
-    "Genre": "Lobby",
-    "AuthorsNew": "1155010745"
-  },
-  "B0MBExtended": {
-    "Authors": "RedPlayzYT20",
-    "Name": "B0MB!!",
-    "AlbumCover": "rbxassetid://18756523157",
-    "Genre": "Round",
-    "AuthorsNew": "1121194791"
-  },
-  "TheGreatCatastrophe": {
-    "Authors": "Funki_",
-    "Name": "the great catastrophe",
-    "AlbumCover": "rbxassetid://139482492929063",
-    "Genre": "Hallows2024",
-    "AuthorsNew": "3343558201"
-  },
-  "LifeInAnElevator": {
-    "Authors": "KPM Main",
-    "AlbumCover": "rbxassetid://18868734840",
-    "Name": "Life in an Elevator",
-    "Genre": "Lobby"
-  },
-  "DialTrial": {
-    "Authors": "Funki_",
-    "Name": "Dial Trial",
-    "AlbumCover": "rbxassetid://115850344625106",
-    "Genre": "Vault",
-    "AuthorsNew": "3343558201"
-  },
-  "farg yeah ghee": {
-    "Authors": "6TARLUVA",
-    "Name": "farg yeah ghee",
-    "AlbumCover": "rbxassetid://86573311195066",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "1251173660"
-  },
-  "CrownChaser": {
-    "Authors": "Xmanta3",
-    "Name": "Crown Chaser",
-    "AlbumCover": "rbxassetid://112395881149636",
-    "Genre": "Vault",
-    "AuthorsNew": "605153401"
-  },
-  "MAXVELOCITY": {
-    "Authors": "glunic",
-    "Name": "MAXVELOCITY",
-    "AlbumCover": "rbxassetid://87000989469213",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "WATCH OUT": {
-    "Authors": "VAVS",
-    "Name": "WATCH OUT",
-    "AlbumCover": "rbxassetid://127494161891502",
-    "Genre": "Vault",
-    "AuthorsNew": "1468712548"
-  },
-  "PacketPower": {
-    "Authors": "Solaris",
-    "AlbumCover": "rbxassetid://15742951891",
-    "Name": "Packet Power",
-    "Genre": "Round"
-  },
-  "crashout (miku mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (miku mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "crashout overdose": {
-    "Authors": "'Funki_, The Untitled Musicians",
-    "Name": "crashout overdose",
-    "AlbumCover": "rbxassetid://115849716451720",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "King": {
-    "Authors": "Green",
-    "Name": "king",
-    "AlbumCover": "rbxassetid://130332944582262",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "833796198"
-  },
-  "OnBoard": {
-    "Authors": "Funki_",
-    "Name": "On Board",
-    "AlbumCover": "rbxassetid://92976486671158",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "CRASHPARTY": {
-    "Authors": "maplazalea",
-    "Name": "CRASHPARTY",
-    "AlbumCover": "rbxassetid://84271450608596",
-    "Genre": "Round",
-    "AuthorsNew": "195818320"
-  },
-  "Another Planet": {
-    "Authors": "Funki_",
-    "Name": "Another Planet",
-    "AlbumCover": "rbxassetid://120376589804539",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Dominator": {
-    "Authors": [
-      "FORSE54",
-      "kupiofficial"
-    ],
-    "Name": "Dominator",
-    "AlbumCover": "rbxassetid://92299888857899",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "1107765527",
-      "5815261033"
-    ]
-  },
-  "Bloxiade41": {
-    "Authors": "O9o",
-    "Name": "Bloxiade",
-    "AlbumCover": "rbxassetid://76094541493890",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "157610283"
-  },
-  "Sweat_Time_41": {
-    "Authors": "FORSE54",
-    "Name": "Sweat Time V4",
-    "AlbumCover": "rbxassetid://83175107875375",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "1107765527"
-  },
-  "picnic": {
-    "Authors": "kupiofficial",
-    "Name": "picnic",
-    "AlbumCover": "rbxassetid://113851067404841",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "Cautious": {
-    "Authors": "FORSE54",
-    "Name": "Cautious",
-    "AlbumCover": "rbxassetid://71122058685290",
-    "Genre": "Round",
-    "AuthorsNew": "1107765527"
-  },
-  "Projection41": {
-    "Authors": "SpringyGN",
-    "Name": "Projection",
-    "AlbumCover": "rbxassetid://95484803908874",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "387744247"
-  },
-  "Love Forecaster": {
-    "Authors": "box",
-    "Name": "Love Forecaster",
-    "AlbumCover": "rbxassetid://139148024441870",
-    "Genre": "Lobby",
-    "AuthorsNew": "495086628"
-  },
-  "speedy coil": {
-    "Authors": "KeihBuck",
-    "Name": "speedy coil",
-    "AlbumCover": "rbxassetid://107606113278116",
-    "Genre": "Round",
-    "AuthorsNew": "1611008632"
-  },
-  "Drum N' Bazz N' Bass": {
-    "Authors": "Funki_",
-    "Name": "Drum N' Bazz N' Bass",
-    "AlbumCover": "rbxassetid://102496586708657",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "PWNEDGT": {
-    "Authors": "shaddinaround",
-    "Name": "PWNED",
-    "AlbumCover": "rbxassetid://137169406095533",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "179214622"
-  },
-  "Subspace Subvert": {
-    "Authors": "one80",
-    "Name": "Subspace Subvert",
-    "AlbumCover": "rbxassetid://83953386000082",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "Mlem": {
-    "Authors": "MysticNuggets",
-    "Name": "Mlem",
-    "AlbumCover": "rbxassetid://71963777191884",
-    "Genre": "Round",
-    "AuthorsNew": "2784167672"
-  },
-  "crashout (happy mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (happy mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "crashout (doodle mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (doodle mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "BreakLoose": {
-    "Authors": "Albeit",
-    "Name": "Break Loose",
-    "AlbumCover": "rbxassetid://123577011355452",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "Midnight": {
-    "Authors": "chuuisinsane",
-    "Name": "midnight",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "Selection": {
-    "Authors": "O9o",
-    "Name": "Selection",
-    "AlbumCover": "rbxassetid://89824472164798",
-    "Genre": "Lobby",
-    "AuthorsNew": "157610283"
-  },
-  "Intro": {
-    "Authors": "Daniel Bautista",
-    "AlbumCover": "rbxassetid://16738454738",
-    "Name": "Intro",
-    "Genre": "Lobby"
-  },
-  "clock in april fools": {
-    "Authors": "JJlev",
-    "Name": "clock in",
-    "AlbumCover": "rbxassetid://86573311195066",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "1559754132"
-  },
-  "AprilFoolsNoon": {
-    "Authors": "hazerred",
-    "Name": "Noon",
-    "AlbumCover": "rbxassetid://83025856953804",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "169975062"
-  },
-  "robloxjersey": {
-    "Authors": "nicopatty",
-    "Name": "roblox jersey",
-    "AlbumCover": "rbxassetid://102439783808016",
-    "Genre": "Lobby",
-    "AuthorsNew": "51326527"
-  },
-  "crashout r&b master": {
-    "Authors": "chuuisinsane",
-    "Name": "crashout r&b",
-    "AlbumCover": "rbxassetid://106745151540510",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "toylandia": {
-    "Authors": "vict6rrrr",
-    "Name": "t6ylandia",
-    "AlbumCover": "rbxassetid://138408927399297",
-    "Genre": "Lobby",
-    "AuthorsNew": "190520519"
-  },
-  "timebomb express yahhhhh": {
-    "Authors": "Epik",
-    "Name": "timebomb express",
-    "AlbumCover": "rbxassetid://129749166211171",
-    "Genre": "Vault",
-    "AuthorsNew": "74550714"
-  },
-  "HorrorOg": {
-    "Authors": "????",
-    "AlbumCover": "rbxassetid://113252732",
-    "Name": "????",
-    "Genre": "Horror"
-  },
-  "caffeine rush": {
-    "Authors": "box",
-    "Name": "caffeine rush",
-    "AlbumCover": "rbxassetid://86707889030331",
-    "Genre": "Round",
-    "AuthorsNew": "495086628"
-  },
-  "haus master": {
-    "Authors": "chuuisinsane",
-    "Name": "haus",
-    "AlbumCover": "rbxassetid://99237688991611",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "Nova": {
-    "Authors": "O9o",
-    "Name": "Nova",
-    "AlbumCover": "rbxassetid://93309564969087",
-    "Genre": "Lobby",
-    "AuthorsNew": "157610283"
-  },
-  "clock in": {
-    "Authors": "JJlev",
-    "Name": "clock in",
-    "AlbumCover": "rbxassetid://86573311195066",
-    "Genre": "Lobby",
-    "AuthorsNew": "1559754132"
-  },
-  "PICK A CARD": {
-    "Authors": "VAVS",
-    "Name": "PICK A CARD",
-    "AlbumCover": "rbxassetid://71664437394996",
-    "Genre": "Lobby",
-    "AuthorsNew": "1468712548"
-  },
-  "PlaygroundOfTheStars": {
-    "Authors": "Richard Walter",
-    "AlbumCover": "rbxassetid://15742242901",
-    "Name": "Playground of the Stars",
-    "Genre": "Lobby"
-  },
-  "OG": {
-    "Authors": "kupiofficial",
-    "Name": "OG",
-    "AlbumCover": "rbxassetid://74015625341265",
-    "Genre": "Vault",
-    "AuthorsNew": "5815261033"
-  },
-  "After Hours": {
-    "Authors": [
-      "Conveild",
-      "Quagorto"
-    ],
-    "Name": "After Hours",
-    "AlbumCover": "rbxassetid://71068485436792",
-    "Genre": "Lobby",
-    "AuthorsNew": [
-      "103573509",
-      "1155010745"
-    ]
-  },
-  "Lunar Transfuge": {
-    "Authors": "Albeit",
-    "Name": "Lunar Transfuge",
-    "AlbumCover": "rbxassetid://111287780367491",
-    "Genre": "Round",
-    "AuthorsNew": "1984466109"
-  },
-  "Tag Shift": {
-    "Authors": "MysticNuggets",
-    "Name": "Tag Shift",
-    "AlbumCover": "rbxassetid://87752736623855",
-    "Genre": "Vault",
-    "AuthorsNew": "2784167672"
-  },
-  "Keep it simple": {
-    "Authors": "O9o",
-    "Name": "Keep it simple",
-    "AlbumCover": "rbxassetid://83946241213192",
-    "Genre": "Lobby",
-    "AuthorsNew": "157610283"
-  },
-  "crashout yokai mix": {
-    "Authors": "simlirity",
-    "Name": "crashout yokai mix",
-    "AlbumCover": "rbxassetid://86573311195066",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "317192900"
-  },
-  "runners theme": {
-    "Authors": "Esbee",
-    "Name": "runners theme",
-    "AlbumCover": "rbxassetid://128006967338289",
-    "Genre": "Lobby",
-    "AuthorsNew": "4463828749"
-  },
-  "Bloxiade": {
-    "Authors": "O9o",
-    "Name": "Bloxiade",
-    "AlbumCover": "rbxassetid://76094541493890",
-    "Genre": "Round",
-    "AuthorsNew": "157610283"
-  },
-  "training day rmx": {
-    "Authors": "maplazalea",
-    "Name": "Training Day (UTG Remix)",
-    "AlbumCover": "rbxassetid://92667498467934",
-    "Genre": "Lobby",
-    "AuthorsNew": "195818320"
-  },
-  "tagemall": {
-    "Authors": "glunic",
-    "Name": "tag em all",
-    "AlbumCover": "rbxassetid://140687333240323",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "noob_alert_utg_mix": {
-    "Authors": "shaddinaround",
-    "Name": "noob alert utg mix",
-    "AlbumCover": "rbxassetid://96361275498074",
-    "Genre": "Vault",
-    "AuthorsNew": "179214622"
-  },
-  "alert": {
-    "Authors": "kupiofficial",
-    "Name": "alert",
-    "AlbumCover": "rbxassetid://119430515010462",
-    "Genre": "Lobby",
-    "AuthorsNew": "5815261033"
-  },
-  "telecaster": {
-    "Authors": [
-      "hazerred",
-      "palm"
-    ],
-    "Name": "telecaster",
-    "AlbumCover": "rbxassetid://74656728206905",
-    "Genre": "Round",
-    "AuthorsNew": [
-      "169975062",
-      "606227137"
-    ]
-  },
-  "MuleBloxblaster": {
-    "Authors": "maplazalea",
-    "Name": "M.U.L.E. (Bloxblaster Remix)",
-    "AlbumCover": "rbxassetid://95783381800797",
-    "Genre": "Round",
-    "AuthorsNew": "195818320"
-  },
-  "Slide": {
-    "Authors": "chuuisinsane",
-    "Name": "slide",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "crashout (Running Mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (Running Mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "UnfinishedBusiness": {
-    "Authors": "mateotrox",
-    "Name": "Unfinished Business",
-    "AlbumCover": "rbxassetid://96916695342837",
-    "Genre": "Hallows2024",
-    "AuthorsNew": "81884324"
-  },
-  "Bossa": {
-    "Authors": "chuuisinsane",
-    "Name": "bossa",
-    "AlbumCover": "rbxassetid://94718734202944",
-    "Genre": "Round",
-    "AuthorsNew": "143173701"
-  },
-  "GoLong": {
-    "Authors": "hazerred",
-    "Name": "go long",
-    "AlbumCover": "rbxassetid://129329324236067",
-    "Genre": "Round",
-    "AuthorsNew": "169975062"
-  },
-  "Bubbles": {
-    "Authors": "hazerred",
-    "Name": "bubbles",
-    "AlbumCover": "rbxassetid://139269218476222",
-    "Genre": "Lobby",
-    "AuthorsNew": "169975062"
-  },
-  "Survival": {
-    "Authors": "FORSE54",
-    "Name": "Survival",
-    "AlbumCover": "rbxassetid://70401847140178",
-    "Genre": "Vault",
-    "AuthorsNew": "1107765527"
-  },
-  "Lobombtomy": {
-    "Authors": "RedPlayzYT20",
-    "Name": "B0MB!!",
-    "AlbumCover": "rbxassetid://131259117354312",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "1121194791"
-  },
-  "SaturdaySerenade": {
-    "Authors": [
-      "ntcynn",
-      "Gemtin"
-    ],
-    "Name": "Saturday Swinging Serenade",
-    "Genre": "Lobby",
-    "AlbumCover": "rbxassetid://17590208521"
-  },
-  "Hazard": {
-    "Authors": [
-      "FORSE54",
-      "kupiofficial"
-    ],
-    "Name": "Hazard",
-    "AlbumCover": "rbxassetid://121148677955516",
-    "Genre": "Infected",
-    "AuthorsNew": [
-      "1107765527",
-      "5815261033"
-    ]
-  },
-  "HumbleBumble": {
-    "Authors": "Funki_",
-    "Name": "Humble Bumble",
-    "AlbumCover": "rbxassetid://72828812368944",
-    "Genre": "Lobby",
-    "AuthorsNew": "3343558201"
-  },
-  "SmoothNylons": {
-    "Authors": "Kenny Salmon",
-    "AlbumCover": "rbxassetid://15742296019",
-    "Name": "Smooth Nylons",
-    "Genre": "Lobby"
-  },
-  "Final Seconds": {
-    "Authors": "Quagorto",
-    "Name": "Final Seconds",
-    "AlbumCover": "rbxassetid://135130137941475",
-    "Genre": "Round",
-    "AuthorsNew": "1155010745"
-  },
-  "Contaminate": {
-    "Authors": "silhouette_mann",
-    "Name": "Contaminate",
-    "AlbumCover": "rbxassetid://72100028520023",
-    "Genre": "Vault",
-    "AuthorsNew": "3495973685"
-  },
-  "YouWinAgain": {
-    "Authors": "Vehiculer sSpamton",
-    "AlbumCover": "rbxassetid://106083726512993",
-    "Name": "you win again",
-    "Genre": "Lobby"
-  },
-  "crashout (Whats Mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (Whats Mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "LobbyAprilFools",
-    "AuthorsNew": "3343558201"
-  },
-  "Askewed": {
-    "Authors": "ButIneedkarma",
-    "Name": "Askewed",
-    "AlbumCover": "rbxassetid://77346734352129",
-    "Genre": "Round",
-    "AuthorsNew": "916239194"
-  },
-  "RelaxationChill": {
-    "Authors": "FORSE54",
-    "Name": "Chill",
-    "AlbumCover": "rbxassetid://131107407574432",
-    "Genre": "Lobby",
-    "AuthorsNew": "1107765527"
-  },
-  "iridescent": {
-    "Authors": "one80",
-    "Name": "iridescent",
-    "AlbumCover": "rbxassetid://90930428033316",
-    "Genre": "Round",
-    "AuthorsNew": "3172119464"
-  },
-  "Horde": {
-    "Authors": "chuuisinsane",
-    "Name": "horde",
-    "AlbumCover": "rbxassetid://93951782693737",
-    "Genre": "Infected",
-    "AuthorsNew": "143173701"
-  },
-  "IMPENDING DOOM": {
-    "Authors": "Funki_",
-    "Name": "IMPENDING_DOOM",
-    "AlbumCover": "rbxassetid://123278797417758",
-    "Genre": "Infected",
-    "AuthorsNew": "3343558201"
-  },
-  "RelaxedScene": {
-    "Authors": "James Clarke",
-    "AlbumCover": "rbxassetid://137135890719180",
-    "Name": "Relaxed Scene",
-    "Genre": "LobbyAprilFools"
-  },
-  "80sIntermission": {
-    "Authors": "chuuisinsane",
-    "Name": "80s intermission",
-    "AlbumCover": "rbxassetid://109699171485507",
-    "Genre": "Lobby",
-    "AuthorsNew": "143173701"
-  },
-  "Bloxy Blox (Remix)": {
-    "Authors": "glunic",
-    "Name": "Bloxy Blox (Remix)",
-    "AlbumCover": "rbxassetid://107239306516239",
-    "Genre": "Round",
-    "AuthorsNew": "1242576398"
-  },
-  "Mellifluous": {
-    "Authors": "JJLev",
-    "Name": "Mellifluous",
-    "AlbumCover": "rbxassetid://129116417161962",
-    "Genre": "Lobby",
-    "AuthorsNew": "1559754132"
-  },
-  "crashout (teto mix)": {
-    "Authors": "Funki_",
-    "Name": "crashout (teto mix)",
-    "AlbumCover": "rbxassetid://91730136354683",
-    "Genre": "RoundAprilFools",
-    "AuthorsNew": "3343558201"
-  }
+  "Data": {
+    "3UPHORIA.": {
+      "AlbumCover": "rbxassetid://73913616469946",
+      "Authors": "dxstrxcted",
+      "AuthorsNew": "2700956452",
+      "Genre": "Lobby",
+      "Name": "3UPHORIA."
+    },
+    "80sIntermission": {
+      "AlbumCover": "rbxassetid://109699171485507",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Lobby",
+      "Name": "80s intermission"
+    },
+    "ALL I NEED IS YOU": {
+      "AlbumCover": "rbxassetid://80116141226920",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Round",
+      "Name": "ALL I NEED IS YOU"
+    },
+    "Above the wonders": {
+      "AlbumCover": "rbxassetid://117848911761806",
+      "Authors": "reverse_incident2",
+      "AuthorsNew": "3701309361",
+      "Genre": "Lobby",
+      "Name": "Above the wonders"
+    },
+    "Adrenaline": {
+      "AlbumCover": "rbxassetid://76814632922647",
+      "Authors": "VAVS",
+      "AuthorsNew": "1468712548",
+      "Genre": "Round",
+      "Name": "Adrenaline"
+    },
+    "After Hours": {
+      "AlbumCover": "rbxassetid://71068485436792",
+      "Authors": [
+        "Conveild",
+        "Quagorto"
+      ],
+      "AuthorsNew": [
+        "103573509",
+        "1155010745"
+      ],
+      "Genre": "Lobby",
+      "Name": "After Hours"
+    },
+    "Again": {
+      "AlbumCover": "rbxassetid://123783121795321",
+      "Authors": "radon",
+      "AuthorsNew": "536636074",
+      "Genre": "Round",
+      "Name": "Again"
+    },
+    "Another Planet": {
+      "AlbumCover": "rbxassetid://120376589804539",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "Another Planet"
+    },
+    "Apparition": {
+      "AlbumCover": "rbxassetid://18756524454",
+      "Authors": "SpringyGN",
+      "AuthorsNew": "387744247",
+      "Genre": "Infected",
+      "Name": "Apparition"
+    },
+    "AprilFoolsNoon": {
+      "AlbumCover": "rbxassetid://83025856953804",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "LobbyAprilFools",
+      "Name": "Noon"
+    },
+    "Askewed": {
+      "AlbumCover": "rbxassetid://77346734352129",
+      "Authors": "ButIneedkarma",
+      "AuthorsNew": "916239194",
+      "Genre": "Round",
+      "Name": "Askewed"
+    },
+    "B!0xxer": {
+      "AlbumCover": "rbxassetid://120375464076260",
+      "Authors": "JUSTdev",
+      "AuthorsNew": "2851971504",
+      "Genre": "Lobby",
+      "Name": "B!0xxer"
+    },
+    "B0MBExtended": {
+      "AlbumCover": "rbxassetid://18756523157",
+      "Authors": "RedPlayzYT20",
+      "AuthorsNew": "1121194791",
+      "Genre": "Round",
+      "Name": "B0MB!!"
+    },
+    "B4 U Go": {
+      "AlbumCover": "rbxassetid://128022324784818",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "B4 U Go"
+    },
+    "BLOCKBUSTER": {
+      "AlbumCover": "rbxassetid://139588262325485",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "BLOCKBUSTER"
+    },
+    "BetterOffAloneIntermission": {
+      "AlbumCover": "rbxassetid://126111536368506",
+      "Authors": "Eef_X3",
+      "AuthorsNew": "177714903",
+      "Genre": "Lobby",
+      "Name": "Better Off Alone (Intermission Remix)"
+    },
+    "Blossom": {
+      "AlbumCover": "rbxassetid://75359698175123",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "Blossom"
+    },
+    "BloxiSwing!": {
+      "AlbumCover": "rbxassetid://111966494354746",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Lobby",
+      "Name": "BloxiSwing!"
+    },
+    "Bloxiade": {
+      "AlbumCover": "rbxassetid://76094541493890",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Round",
+      "Name": "Bloxiade"
+    },
+    "Bloxiade41": {
+      "AlbumCover": "rbxassetid://76094541493890",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "RoundAprilFools",
+      "Name": "Bloxiade"
+    },
+    "Bloxy": {
+      "AlbumCover": "rbxassetid://105835335739901",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Vault",
+      "Name": "bloxy blox"
+    },
+    "Bloxy Blox (Remix)": {
+      "AlbumCover": "rbxassetid://107239306516239",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "Bloxy Blox (Remix)"
+    },
+    "Bomb": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "sulflix",
+      "AuthorsNew": "215699399",
+      "Genre": "Round",
+      "Name": "rainbow remix"
+    },
+    "Boombox": {
+      "AlbumCover": "rbxassetid://89042705123014",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Lobby",
+      "Name": "Boombox"
+    },
+    "Boomerang": {
+      "AlbumCover": "rbxassetid://17004269231",
+      "Authors": "Michael Kohler",
+      "Genre": "Lobby",
+      "Name": "Boomerang Generic"
+    },
+    "Booming": {
+      "AlbumCover": "rbxassetid://71569589498801",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Lobby",
+      "Name": "Booming"
+    },
+    "Bossa": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "bossa"
+    },
+    "BossaLulluby": {
+      "AlbumCover": "rbxassetid://110006066529945",
+      "Authors": "lavaa2109",
+      "AuthorsNew": "1637199718",
+      "Genre": "Lobby",
+      "Name": "Bossa Lullaby"
+    },
+    "BreakLoose": {
+      "AlbumCover": "rbxassetid://123577011355452",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "Break Loose"
+    },
+    "Bubblegum": {
+      "AlbumCover": "rbxassetid://92211040050219",
+      "Authors": "HazeEclipse",
+      "AuthorsNew": "7444068889",
+      "Genre": "Lobby",
+      "Name": "Bubblegum"
+    },
+    "Bubbles": {
+      "AlbumCover": "rbxassetid://139269218476222",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "bubbles"
+    },
+    "Budget Crash": {
+      "AlbumCover": "rbxassetid://82175046036967",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Vault",
+      "Name": "Budget Crash"
+    },
+    "COLA": {
+      "AlbumCover": "rbxassetid://85889308048785",
+      "Authors": "jayy",
+      "AuthorsNew": "6053337118",
+      "Genre": "Round",
+      "Name": "COLA"
+    },
+    "CRASHOUT BUT FUNKY": {
+      "AlbumCover": "rbxassetid://116105270717565",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "CRASHOUT BUT FUNKY"
+    },
+    "CRASHPARTY": {
+      "AlbumCover": "rbxassetid://84271450608596",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Round",
+      "Name": "CRASHPARTY"
+    },
+    "CUL8trAlligator": {
+      "AlbumCover": "rbxassetid://89700166843283",
+      "Authors": "fearless",
+      "AuthorsNew": "1564833768",
+      "Genre": "Lobby",
+      "Name": "c u l8tr alligator"
+    },
+    "CalmTag": {
+      "AlbumCover": "rbxassetid://77558059681622",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Calm Tag"
+    },
+    "Cataclysm": {
+      "AlbumCover": "rbxassetid://113844191867349",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "Cataclysm"
+    },
+    "Cautious": {
+      "AlbumCover": "rbxassetid://71122058685290",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Round",
+      "Name": "Cautious"
+    },
+    "Cautious! (hazerred remix)": {
+      "AlbumCover": "rbxassetid://71876351808857",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "Cautious! (hazerred remix)"
+    },
+    "Changes": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": [
+        "jammed",
+        "hazerred"
+      ],
+      "AuthorsNew": [
+        "1676291579",
+        "169975062"
+      ],
+      "Genre": "Round",
+      "Name": "Changes"
+    },
+    "Chezburber": {
+      "AlbumCover": "rbxassetid://121747312140327",
+      "Authors": "Sticky",
+      "AuthorsNew": "3032952511",
+      "Genre": "Round",
+      "Name": "Chezburger"
+    },
+    "Chill": {
+      "AlbumCover": "rbxassetid://17771116085",
+      "Authors": "1nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Lobby",
+      "Name": "crash out"
+    },
+    "ChillEndless": {
+      "AlbumCover": "rbxassetid://17771116085",
+      "Authors": "1nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "LobbyAprilFools",
+      "Name": "crash out"
+    },
+    "ChillOut": {
+      "AlbumCover": "rbxassetid://118546739937212",
+      "Authors": "xanjwarhdalt",
+      "AuthorsNew": "3170239406",
+      "Genre": "Lobby",
+      "Name": "chill out"
+    },
+    "Chill_Vote": {
+      "AlbumCover": "rbxassetid://97862207974786",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Chill_Vote"
+    },
+    "ClassicalConundrum": {
+      "AlbumCover": "rbxassetid://99591334407403",
+      "Authors": "myralune",
+      "AuthorsNew": "104611072",
+      "Genre": "RoundAprilFools",
+      "Name": "Classical Conundrum"
+    },
+    "Clouds": {
+      "AlbumCover": "rbxassetid://123229997323564",
+      "Authors": "nyr",
+      "AuthorsNew": "536636074",
+      "Genre": "Round",
+      "Name": "Clouds"
+    },
+    "CoffeeBreak": {
+      "AlbumCover": "rbxassetid://15742261786",
+      "Authors": [
+        "Irving Marin",
+        "Brian Dee"
+      ],
+      "Genre": "Lobby",
+      "Name": "Coffee Break"
+    },
+    "CombustionConundrum": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "myralune",
+      "AuthorsNew": "104611072",
+      "Genre": "Round",
+      "Name": "Combustion Conundrum"
+    },
+    "Contaminate": {
+      "AlbumCover": "rbxassetid://72100028520023",
+      "Authors": "silhouette_mann",
+      "AuthorsNew": "3495973685",
+      "Genre": "Vault",
+      "Name": "Contaminate"
+    },
+    "CoolTag": {
+      "AlbumCover": "rbxassetid://98992566993893",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "cool tag"
+    },
+    "Core Quagmix": {
+      "AlbumCover": "rbxassetid://101691567434276",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Round",
+      "Name": "Core Quagmix"
+    },
+    "Crash Capital (hazerred remix)": {
+      "AlbumCover": "rbxassetid://94752706610851",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "Crash Capital (hazerred remix)"
+    },
+    "CrashOutRedRemix": {
+      "AlbumCover": "rbxassetid://136407664473191",
+      "Authors": "RedPlayzYT20",
+      "AuthorsNew": "1121194791",
+      "Genre": "Vault",
+      "Name": "CRASHOUT REMIX"
+    },
+    "CrashStep": {
+      "AlbumCover": "rbxassetid://107688793479820",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "LobbyAprilFools",
+      "Name": "crash step"
+    },
+    "Crashout": {
+      "AlbumCover": "rbxassetid://17771116085",
+      "Authors": "1nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Round",
+      "Name": "crash out [tag mix]"
+    },
+    "Crashsyrup": {
+      "AlbumCover": "rbxassetid://87155970907600",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "LobbyAprilFools",
+      "Name": "maplesyrup"
+    },
+    "Crown of the Sunset": {
+      "AlbumCover": "rbxassetid://122575937677866",
+      "Authors": "JJlev",
+      "AuthorsNew": "1559754132",
+      "Genre": "Lobby",
+      "Name": "Crown of the Sunset"
+    },
+    "CrownChaser": {
+      "AlbumCover": "rbxassetid://112395881149636",
+      "Authors": "Xmanta3",
+      "AuthorsNew": "605153401",
+      "Genre": "Vault",
+      "Name": "Crown Chaser"
+    },
+    "Cute": {
+      "AlbumCover": "rbxassetid://91664346999813",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Cute"
+    },
+    "Delirium": {
+      "AlbumCover": "rbxassetid://17886929783",
+      "Authors": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Genre": "Infected",
+      "Name": "Delirium"
+    },
+    "Delivery": {
+      "AlbumCover": "rbxassetid://112524156433419",
+      "Authors": "kupiofficial ",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Delivery"
+    },
+    "DialTrial": {
+      "AlbumCover": "rbxassetid://115850344625106",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Vault",
+      "Name": "Dial Trial"
+    },
+    "DialTrialV2": {
+      "AlbumCover": "rbxassetid://95838127516369",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Round",
+      "Name": "Dial Trial"
+    },
+    "Diamonds": {
+      "AlbumCover": "rbxassetid://15742216161",
+      "Authors": "Friedrich Kruntorad",
+      "Genre": "Lobby",
+      "Name": "Diamonds"
+    },
+    "Disco": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": [
+        "chuuisinsane",
+        "ethanfiskeofficial"
+      ],
+      "AuthorsNew": [
+        "143173701",
+        "ethanfiskeofficial"
+      ],
+      "Genre": "Lobby",
+      "Name": "disco"
+    },
+    "Dominator": {
+      "AlbumCover": "rbxassetid://92299888857899",
+      "Authors": [
+        "FORSE54",
+        "kupiofficial"
+      ],
+      "AuthorsNew": [
+        "1107765527",
+        "5815261033"
+      ],
+      "Genre": "Round",
+      "Name": "Dominator"
+    },
+    "Doodlegrounds": {
+      "AlbumCover": "rbxassetid://17059672245",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Lobby",
+      "Name": "Doodlegrounds"
+    },
+    "Drum N' Bazz N' Bass": {
+      "AlbumCover": "rbxassetid://102496586708657",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Drum N' Bazz N' Bass"
+    },
+    "DrumFreak": {
+      "AlbumCover": "rbxassetid://121426053123012",
+      "Authors": "VAVS",
+      "AuthorsNew": "1468712548",
+      "Genre": "Vault",
+      "Name": "Drum Freak"
+    },
+    "EPIK!!!": {
+      "AlbumCover": "rbxassetid://75521693392395",
+      "Authors": "bukket",
+      "AuthorsNew": "4270661611",
+      "Genre": "Round",
+      "Name": "EPIK!!!"
+    },
+    "Escapists": {
+      "AlbumCover": "rbxassetid://15464090883",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "Escapists"
+    },
+    "Extra": {
+      "AlbumCover": "rbxassetid://117145503608204",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Round",
+      "Name": "Extra"
+    },
+    "F0RC3 BR34CH": {
+      "AlbumCover": "rbxassetid://77660745271816",
+      "Authors": [
+        "Astraxlite",
+        "FORSE54"
+      ],
+      "AuthorsNew": [
+        "2642162006",
+        "1107765527"
+      ],
+      "Genre": "Round",
+      "Name": "F0RC3 BR34CH"
+    },
+    "Final Seconds": {
+      "AlbumCover": "rbxassetid://135130137941475",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Round",
+      "Name": "Final Seconds"
+    },
+    "Fire Emblem": {
+      "AlbumCover": "rbxassetid://81237784788515",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Round",
+      "Name": "fire emblem"
+    },
+    "First Date": {
+      "AlbumCover": "rbxassetid://134397682197963",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "First Date"
+    },
+    "First We Run": {
+      "AlbumCover": "rbxassetid://107894813707862",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Round",
+      "Name": "First We Run"
+    },
+    "Fl6xOnYa": {
+      "AlbumCover": "rbxassetid://127282641398779",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "fl6x on ya"
+    },
+    "Flori": {
+      "AlbumCover": "rbxassetid://75359698175123",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "Flori"
+    },
+    "GET BACK HERE!!": {
+      "AlbumCover": "rbxassetid://82967304586167",
+      "Authors": "SalPotGuyy",
+      "AuthorsNew": "739962543",
+      "Genre": "Round",
+      "Name": "GET BACK HERE!!"
+    },
+    "GoLong": {
+      "AlbumCover": "rbxassetid://129329324236067",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "go long"
+    },
+    "Gothic": {
+      "AlbumCover": "rbxassetid://15799197690",
+      "Authors": "zero-project",
+      "Genre": "Infected",
+      "Name": "Gothic"
+    },
+    "GothicDB": {
+      "AlbumCover": "rbxassetid://16738454738",
+      "Authors": "Daniel Bautista",
+      "Genre": "Infected",
+      "Name": "Gothic"
+    },
+    "GroundBeef": {
+      "AlbumCover": "rbxassetid://17551134267",
+      "Authors": "TanielCoolGuy",
+      "AuthorsNew": "83745151",
+      "Genre": "Lobby",
+      "Name": "Ground Beef"
+    },
+    "HAZE": {
+      "AlbumCover": "rbxassetid://134063403010016",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "HAZE"
+    },
+    "HIGH UP": {
+      "AlbumCover": "rbxassetid://121596810078917",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Round",
+      "Name": "HIGH_UP"
+    },
+    "HappyDayInRobloxia": {
+      "AlbumCover": "rbxassetid://15753400766",
+      "Authors": "ScorpioPilot",
+      "Genre": "Lobby",
+      "Name": "Happy Day In ROBLOXia"
+    },
+    "Hazard": {
+      "AlbumCover": "rbxassetid://121148677955516",
+      "Authors": [
+        "FORSE54",
+        "kupiofficial"
+      ],
+      "AuthorsNew": [
+        "1107765527",
+        "5815261033"
+      ],
+      "Genre": "Infected",
+      "Name": "Hazard"
+    },
+    "HereWeGo": {
+      "AlbumCover": "rbxassetid://16717284183",
+      "Authors": "Giants of Industry",
+      "Genre": "Round",
+      "Name": "Here We Go"
+    },
+    "HereWeGoInst": {
+      "AlbumCover": "rbxassetid://16717284183",
+      "Authors": "Giants of Industry",
+      "Genre": "Round",
+      "Name": "Here We Go(Instrumental)"
+    },
+    "HipHopRemix": {
+      "AlbumCover": "rbxassetid://85345443239434",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Lobby",
+      "Name": "Hip Hop (UTG Remix)"
+    },
+    "Horde": {
+      "AlbumCover": "rbxassetid://93951782693737",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Infected",
+      "Name": "horde"
+    },
+    "HorridHenry": {
+      "AlbumCover": "rbxassetid://16746295491",
+      "Authors": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Genre": "Round",
+      "Name": "Horrid Henry"
+    },
+    "HorridHenryJoke": {
+      "AlbumCover": "rbxassetid://16746295491",
+      "Authors": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Genre": "RoundAprilFools",
+      "Name": "Horrid Henry"
+    },
+    "Horrifix": {
+      "AlbumCover": "rbxassetid://17084477076",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Infected",
+      "Name": "Horrifix"
+    },
+    "HorrifixRemix": {
+      "AlbumCover": "rbxassetid://18631039265",
+      "Authors": [
+        "MysticNuggets",
+        "Combat Initiation"
+      ],
+      "AuthorsNew": "2784167672",
+      "Genre": "CombatInitiation",
+      "Name": "Horrifix (remix)"
+    },
+    "HorrorOg": {
+      "AlbumCover": "rbxassetid://113252732",
+      "Authors": "????",
+      "Genre": "Horror",
+      "Name": "????"
+    },
+    "Houce": {
+      "AlbumCover": "rbxassetid://18802506931",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "RoundAprilFools",
+      "Name": "haus"
+    },
+    "HumbleBumble": {
+      "AlbumCover": "rbxassetid://72828812368944",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Humble Bumble"
+    },
+    "Humbly Bumbly Night": {
+      "AlbumCover": "rbxassetid://132441307028789",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Humbly Bumbly Night"
+    },
+    "Hunt": {
+      "AlbumCover": "rbxassetid://81792629324758",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Hunt"
+    },
+    "Hypercharge": {
+      "AlbumCover": "rbxassetid://98622773604420",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "Hypercharge"
+    },
+    "IDWFTD": {
+      "AlbumCover": "rbxassetid://131009573086907",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "IDWFTD"
+    },
+    "IMPENDING DOOM": {
+      "AlbumCover": "rbxassetid://123278797417758",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Infected",
+      "Name": "IMPENDING_DOOM"
+    },
+    "Intervention": {
+      "AlbumCover": "rbxassetid://128139382936522",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "Intervention"
+    },
+    "Intro": {
+      "AlbumCover": "rbxassetid://16738454738",
+      "Authors": "Daniel Bautista",
+      "Genre": "Lobby",
+      "Name": "Intro"
+    },
+    "Investigation": {
+      "AlbumCover": "rbxassetid://126728646183966",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Investigation"
+    },
+    "JugRemix": {
+      "AlbumCover": "rbxassetid://18631039265",
+      "Authors": [
+        "MysticNuggets",
+        "Combat Initiation"
+      ],
+      "AuthorsNew": "2784167672",
+      "Genre": "CombatInitiation",
+      "Name": "Juggernaut (remix)"
+    },
+    "Juggernaut": {
+      "AlbumCover": "rbxassetid://17059694215",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Round",
+      "Name": "Juggernaut"
+    },
+    "Just a minute": {
+      "AlbumCover": "rbxassetid://111774695866670",
+      "Authors": "impersonatum",
+      "AuthorsNew": "2483721873",
+      "Genre": "Lobby",
+      "Name": "Just a minute"
+    },
+    "KEEP UP": {
+      "AlbumCover": "rbxassetid://71789071881011",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Round",
+      "Name": "KEEP UP"
+    },
+    "Keep it simple": {
+      "AlbumCover": "rbxassetid://83946241213192",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Lobby",
+      "Name": "Keep it simple"
+    },
+    "King": {
+      "AlbumCover": "rbxassetid://130332944582262",
+      "Authors": "Green",
+      "AuthorsNew": "833796198",
+      "Genre": "LobbyAprilFools",
+      "Name": "king"
+    },
+    "KingsNightmare": {
+      "AlbumCover": "rbxassetid://18756524242",
+      "Authors": "ElSuperDuperTails",
+      "Genre": "Round",
+      "Name": "King's Nightmare"
+    },
+    "KnockKnock": {
+      "AlbumCover": "rbxassetid://102713179539662",
+      "Authors": "nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Lobby",
+      "Name": "knock, knock!"
+    },
+    "LURKING": {
+      "AlbumCover": "rbxassetid://100396478971290",
+      "Authors": "foamzers",
+      "AuthorsNew": "467581381",
+      "Genre": "Round",
+      "Name": "Lurking"
+    },
+    "LastManStanding": {
+      "AlbumCover": "rbxassetid://18801843678",
+      "Authors": "jusstomeone",
+      "AuthorsNew": "3297950866",
+      "Genre": "Round",
+      "Name": "Last Man Standing"
+    },
+    "LastRunnerStanding": {
+      "AlbumCover": "rbxassetid://85996221434164",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Infected",
+      "Name": "Last Runner Standing"
+    },
+    "LazySunday": {
+      "AlbumCover": "rbxassetid://15742181728",
+      "Authors": "Duncan Lamont",
+      "Genre": "Lobby",
+      "Name": "Lazy Sunday"
+    },
+    "LifeInAnElevator": {
+      "AlbumCover": "rbxassetid://18868734840",
+      "Authors": "KPM Main",
+      "Genre": "Lobby",
+      "Name": "Life in an Elevator"
+    },
+    "Lobombtomy": {
+      "AlbumCover": "rbxassetid://131259117354312",
+      "Authors": "RedPlayzYT20",
+      "AuthorsNew": "1121194791",
+      "Genre": "RoundAprilFools",
+      "Name": "B0MB!!"
+    },
+    "LongTimeUTG": {
+      "AlbumCover": "rbxassetid://97587498441172",
+      "Authors": [
+        "Astraxlite",
+        "Tophat master"
+      ],
+      "AuthorsNew": [
+        "2642162006",
+        "1212016666"
+      ],
+      "Genre": "Vault",
+      "Name": "Long Time"
+    },
+    "LongTimeV2": {
+      "AlbumCover": "rbxassetid://109434505376799",
+      "Authors": "Astraxlite",
+      "AuthorsNew": "2642162006",
+      "Genre": "Lobby",
+      "Name": "Long Time"
+    },
+    "Looping_Lights": {
+      "AlbumCover": "rbxassetid://103739413615476",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Looping Lights"
+    },
+    "Love 101": {
+      "AlbumCover": "rbxassetid://119200817209147",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "Love 101"
+    },
+    "Love Forecaster": {
+      "AlbumCover": "rbxassetid://139148024441870",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Lobby",
+      "Name": "Love Forecaster"
+    },
+    "Lunar Transfuge": {
+      "AlbumCover": "rbxassetid://111287780367491",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "Lunar Transfuge"
+    },
+    "MACH": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "eyevi",
+      "Genre": "Round",
+      "Name": "MACH"
+    },
+    "MAXVELOCITY": {
+      "AlbumCover": "rbxassetid://87000989469213",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "MAXVELOCITY"
+    },
+    "MULE": {
+      "AlbumCover": "rbxassetid://15742898613",
+      "Authors": "Roy Glover",
+      "Genre": "Round",
+      "Name": "M.U.L.E. (Bitblaster Mix)"
+    },
+    "MY HEART": {
+      "AlbumCover": "rbxassetid://83456497517383",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Round",
+      "Name": "MY HEART"
+    },
+    "Maplesyrup": {
+      "AlbumCover": "rbxassetid://87155970907600",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "maplesyrup"
+    },
+    "MatteTiles": {
+      "AlbumCover": "rbxassetid://72036102979261",
+      "Authors": "rockblade_e",
+      "AuthorsNew": "54064525",
+      "Genre": "Lobby",
+      "Name": "matte tiles"
+    },
+    "Meanwhile": {
+      "AlbumCover": "rbxassetid://18756523756",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Vault",
+      "Name": "Meanwhile"
+    },
+    "Meanwhilev2": {
+      "AlbumCover": "rbxassetid://101596972076066",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Lobby",
+      "Name": "Meanwhile"
+    },
+    "Mellifluous": {
+      "AlbumCover": "rbxassetid://129116417161962",
+      "Authors": "JJLev",
+      "AuthorsNew": "1559754132",
+      "Genre": "Lobby",
+      "Name": "Mellifluous"
+    },
+    "MiawMeow": {
+      "AlbumCover": "rbxassetid://104393619635863",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "miaw meow"
+    },
+    "Midnight": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "midnight"
+    },
+    "Milky Ways": {
+      "AlbumCover": "rbxassetid://77867219892249",
+      "Authors": "sunner",
+      "AuthorsNew": "317192900",
+      "Genre": "Round",
+      "Name": "Milky Ways"
+    },
+    "Mlem": {
+      "AlbumCover": "rbxassetid://71963777191884",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Round",
+      "Name": "Mlem"
+    },
+    "MuleBloxblaster": {
+      "AlbumCover": "rbxassetid://95783381800797",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Round",
+      "Name": "M.U.L.E. (Bloxblaster Remix)"
+    },
+    "MusicForAFilm": {
+      "AlbumCover": "rbxassetid://15765293250",
+      "Authors": "Daniel Bautista de Cabo",
+      "Genre": "Round",
+      "Name": "Opening Theme"
+    },
+    "Neutral Parti": {
+      "AlbumCover": "rbxassetid://70441356263406",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Neutral Parti"
+    },
+    "Neutron": {
+      "AlbumCover": "rbxassetid://82466120620727",
+      "Authors": [
+        "nyr",
+        "one80"
+      ],
+      "AuthorsNew": [
+        "536636074",
+        "3172119464"
+      ],
+      "Genre": "Round",
+      "Name": "Neutron"
+    },
+    "NoMore": {
+      "AlbumCover": "rbxassetid://15742226658",
+      "Authors": "Dave Rosenholz",
+      "Genre": "Lobby",
+      "Name": "No More"
+    },
+    "Noon": {
+      "AlbumCover": "rbxassetid://83025856953804",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "Noon"
+    },
+    "Nova": {
+      "AlbumCover": "rbxassetid://93309564969087",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Lobby",
+      "Name": "Nova"
+    },
+    "OG": {
+      "AlbumCover": "rbxassetid://74015625341265",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Vault",
+      "Name": "OG"
+    },
+    "OnBoard": {
+      "AlbumCover": "rbxassetid://92976486671158",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "On Board"
+    },
+    "One Last Chance": {
+      "AlbumCover": "rbxassetid://136050556946779",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Round",
+      "Name": "One Last Chance"
+    },
+    "PICK A CARD": {
+      "AlbumCover": "rbxassetid://71664437394996",
+      "Authors": "VAVS",
+      "AuthorsNew": "1468712548",
+      "Genre": "Lobby",
+      "Name": "PICK A CARD"
+    },
+    "PIZZA": {
+      "AlbumCover": "rbxassetid://77520115529135",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Round",
+      "Name": "PIZZA"
+    },
+    "PRESS PLAY": {
+      "AlbumCover": "rbxassetid://102964521264734",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "PRESS PLAY"
+    },
+    "PWNED": {
+      "AlbumCover": "rbxassetid://108370511670335",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Round",
+      "Name": "PWNED"
+    },
+    "PWNEDGT": {
+      "AlbumCover": "rbxassetid://137169406095533",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "RoundAprilFools",
+      "Name": "PWNED"
+    },
+    "PWNEDHallowsMix": {
+      "AlbumCover": "rbxassetid://103997827922228",
+      "Authors": [
+        "maplazalea",
+        "shaddinaround"
+      ],
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Genre": "Hallows2024",
+      "Name": "PWNED (hallows mix)"
+    },
+    "PacketPower": {
+      "AlbumCover": "rbxassetid://15742951891",
+      "Authors": "Solaris",
+      "Genre": "Round",
+      "Name": "Packet Power"
+    },
+    "Pandemic": {
+      "AlbumCover": "rbxassetid://112786844355202",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Infected",
+      "Name": "Pandemic"
+    },
+    "ParadiseFalls": {
+      "AlbumCover": "rbxassetid://82728799360273",
+      "Authors": "Craig McConnell",
+      "Genre": "LobbyAprilFools",
+      "Name": "Paradise Falls"
+    },
+    "Paused (hazerred remix)": {
+      "AlbumCover": "rbxassetid://97212867874296",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "Paused (hazerred remix)"
+    },
+    "PlatformSynthesis": {
+      "AlbumCover": "rbxassetid://18756522307",
+      "Authors": [
+        "GabeSipache",
+        "NtCyann"
+      ],
+      "AuthorsNew": [
+        "127354183",
+        "513022817"
+      ],
+      "Genre": "Lobby",
+      "Name": "Platform Synthesis"
+    },
+    "PlaygroundOfTheStars": {
+      "AlbumCover": "rbxassetid://15742242901",
+      "Authors": "Richard Walter",
+      "Genre": "Lobby",
+      "Name": "Playground of the Stars"
+    },
+    "Pluhlifluous": {
+      "AlbumCover": "rbxassetid://125552569698273",
+      "Authors": "JJLev",
+      "AuthorsNew": "1559754132",
+      "Genre": "LobbyAprilFools",
+      "Name": "Mellifluous"
+    },
+    "PocketPal 74": {
+      "AlbumCover": "rbxassetid://123439430613287",
+      "Authors": "Vesper",
+      "AuthorsNew": "265836565",
+      "Genre": "Lobby",
+      "Name": "Pocket Pal"
+    },
+    "PrimaBossaNova": {
+      "AlbumCover": "rbxassetid://15742281872",
+      "Authors": "Anthony Mawer",
+      "Genre": "Lobby",
+      "Name": "Prima Bossa Nova"
+    },
+    "Projection": {
+      "AlbumCover": "rbxassetid://95484803908874",
+      "Authors": "SpringyGN",
+      "AuthorsNew": "387744247",
+      "Genre": "Vault",
+      "Name": "Projection"
+    },
+    "Projection41": {
+      "AlbumCover": "rbxassetid://95484803908874",
+      "Authors": "SpringyGN",
+      "AuthorsNew": "387744247",
+      "Genre": "RoundAprilFools",
+      "Name": "Projection"
+    },
+    "Python": {
+      "AlbumCover": "rbxassetid://93951782693737",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Lobby",
+      "Name": "python"
+    },
+    "QWERTY": {
+      "AlbumCover": "rbxassetid://17016448294",
+      "Authors": "nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Round",
+      "Name": "QWERTY"
+    },
+    "QWERTYAprilFoolsMix": {
+      "AlbumCover": "rbxassetid://104969117031772",
+      "Authors": "ELPANARP",
+      "AuthorsNew": "2568180298",
+      "Genre": "RoundAprilFools",
+      "Name": "QWERTY April Fools Mix"
+    },
+    "QWERTYSuperCoolintheSchoolMix": {
+      "AlbumCover": "rbxassetid://82051832452453",
+      "Authors": "patoboi",
+      "AuthorsNew": "1290748475",
+      "Genre": "LobbyAprilFools",
+      "Name": "QWERTY Super Cool in the School Mix"
+    },
+    "QWERTYhousemix": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Lobby",
+      "Name": "QWERTY house mix"
+    },
+    "Quick Swim": {
+      "AlbumCover": "rbxassetid://114561196359104",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Quick Swim"
+    },
+    "RAGTIME BADTIME": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "coμl",
+      "AuthorsNew": "164048268",
+      "Genre": "Round",
+      "Name": "RAGTIME BADTIME"
+    },
+    "ROBLIXinstru": {
+      "AlbumCover": "rbxassetid://17404349800",
+      "Authors": "joei",
+      "Genre": "Lobby",
+      "Name": "ROBLIX (instrumental)"
+    },
+    "ROFL": {
+      "AlbumCover": "rbxassetid://119871120891051",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Round",
+      "Name": "ROFL"
+    },
+    "RadicalShift": {
+      "AlbumCover": "rbxassetid://15742897405",
+      "Authors": "Alberto Domínguez",
+      "Genre": "Round",
+      "Name": "Radical Shift"
+    },
+    "RainingTacos": {
+      "AlbumCover": "rbxassetid://129147628827205",
+      "Authors": "Parry Gripp",
+      "Genre": "LobbyAprilFools",
+      "Name": "Raining Tacos"
+    },
+    "Reconstruct": {
+      "AlbumCover": "rbxassetid://16746295491",
+      "Authors": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Genre": "Lobby",
+      "Name": "Reconstruct"
+    },
+    "Recurrence": {
+      "AlbumCover": "rbxassetid://132356390705391",
+      "Authors": "JJlev",
+      "AuthorsNew": "1559754132",
+      "Genre": "Vault",
+      "Name": "Recurrence"
+    },
+    "RecycledIntro": {
+      "AlbumCover": "rbxassetid://16738454738",
+      "Authors": "Daniel Bautista",
+      "Genre": "Round",
+      "Name": "Recycled Intro"
+    },
+    "RelaxationChill": {
+      "AlbumCover": "rbxassetid://131107407574432",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Lobby",
+      "Name": "Chill"
+    },
+    "RelaxedScene": {
+      "AlbumCover": "rbxassetid://137135890719180",
+      "Authors": "James Clarke",
+      "Genre": "LobbyAprilFools",
+      "Name": "Relaxed Scene"
+    },
+    "Respawned": {
+      "AlbumCover": "rbxassetid://120740577903489",
+      "Authors": "Funki_TehG00B3R",
+      "AuthorsNew": "3343558201",
+      "Genre": "Round",
+      "Name": "Respawned"
+    },
+    "Resting Time": {
+      "AlbumCover": "rbxassetid://92055675259008",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Resting Time"
+    },
+    "Roselita": {
+      "AlbumCover": "rbxassetid://15742173716",
+      "Authors": "Pierre Arvay",
+      "Genre": "Lobby",
+      "Name": "Roselita"
+    },
+    "Run": {
+      "AlbumCover": "rbxassetid://104106902250649",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Round",
+      "Name": "RUN!"
+    },
+    "RunChu": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "run"
+    },
+    "SUNSET BREEZE": {
+      "AlbumCover": "rbxassetid://108330252915030",
+      "Authors": "AxoWave",
+      "AuthorsNew": "1134537345",
+      "Genre": "Lobby",
+      "Name": "SUNSET BREEZE"
+    },
+    "Samplefunk": {
+      "AlbumCover": "rbxassetid://94511597124702",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "samplefunk"
+    },
+    "SaturdaySerenade": {
+      "AlbumCover": "rbxassetid://17590208521",
+      "Authors": [
+        "ntcynn",
+        "Gemtin"
+      ],
+      "Genre": "Lobby",
+      "Name": "Saturday Swinging Serenade"
+    },
+    "Selection": {
+      "AlbumCover": "rbxassetid://89824472164798",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Lobby",
+      "Name": "Selection"
+    },
+    "Selection (Albeit Remix)": {
+      "AlbumCover": "rbxassetid://99963326832826",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "Selection (Albeit Remix)"
+    },
+    "SeventhH6rn": {
+      "AlbumCover": "rbxassetid://82048646212350",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "seventh h6rn"
+    },
+    "Show Time!": {
+      "AlbumCover": "rbxassetid://132086003520230",
+      "Authors": "PCX",
+      "AuthorsNew": "1577590502",
+      "Genre": "Round",
+      "Name": "Show Time!"
+    },
+    "SillyPop": {
+      "AlbumCover": "rbxassetid://15753383894",
+      "Authors": "TanielCoolGuy",
+      "AuthorsNew": "83745151",
+      "Genre": "Lobby",
+      "Name": "Silly Pop"
+    },
+    "Simple Enough.": {
+      "AlbumCover": "rbxassetid://104173955156830",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "Simple Enough."
+    },
+    "SixtySecondSprint": {
+      "AlbumCover": "rbxassetid://114836581263621",
+      "Authors": "ryalbern",
+      "AuthorsNew": "3566181246",
+      "Genre": "Round",
+      "Name": "sixty second sprint"
+    },
+    "SkyHigh": {
+      "AlbumCover": "rbxassetid://18778874175",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Lobby",
+      "Name": "sky high"
+    },
+    "Slashout": {
+      "AlbumCover": "rbxassetid://127512193379716",
+      "Authors": [
+        "Astraxlite",
+        "O9o"
+      ],
+      "AuthorsNew": [
+        "2642162006",
+        "157610283"
+      ],
+      "Genre": "HorrorAprilFools",
+      "Name": "Slashout"
+    },
+    "Slide": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "slide"
+    },
+    "SmoothNylons": {
+      "AlbumCover": "rbxassetid://15742296019",
+      "Authors": "Kenny Salmon",
+      "Genre": "Lobby",
+      "Name": "Smooth Nylons"
+    },
+    "SnakesNTaggers": {
+      "AlbumCover": "rbxassetid://18756521762",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Round",
+      "Name": "snakes n' taggers"
+    },
+    "SnakesNTaggersAprilFools": {
+      "AlbumCover": "rbxassetid://91210801515209",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "RoundAprilFools",
+      "Name": "snakes n' taggers"
+    },
+    "Snooze": {
+      "AlbumCover": "rbxassetid://94718734202944",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Lobby",
+      "Name": "snooze"
+    },
+    "Solitaire": {
+      "AlbumCover": "rbxassetid://15785381707",
+      "Authors": "Gerd Kadenbach",
+      "Genre": "Lobby",
+      "Name": "Solitaire"
+    },
+    "Soon2be": {
+      "AlbumCover": "rbxassetid://15464090883",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Lobby",
+      "Name": "Soon2be.wav"
+    },
+    "SpeedAddict": {
+      "AlbumCover": "rbxassetid://16736085777",
+      "Authors": "Zdeněk Houb",
+      "Genre": "Round",
+      "Name": "Speed Addict (Remastered)"
+    },
+    "SpookyOut": {
+      "AlbumCover": "rbxassetid://97233756951502",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Hallows2024",
+      "Name": "spooky out"
+    },
+    "SpoopyHour": {
+      "AlbumCover": "rbxassetid://104623610810453",
+      "Authors": "RedPlayzYT20",
+      "AuthorsNew": "1121194791",
+      "Genre": "Hallows2024",
+      "Name": "spoopy hour"
+    },
+    "Starstruck Supernova": {
+      "AlbumCover": "rbxassetid://123596933554072",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "Starstruck Supernova"
+    },
+    "Strollin": {
+      "AlbumCover": "rbxassetid://18756523157",
+      "Authors": "HumidKeyboard07",
+      "AuthorsNew": "467822208",
+      "Genre": "Lobby",
+      "Name": "Strollin'"
+    },
+    "Sturdy": {
+      "AlbumCover": "rbxassetid://136228368394778",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Vault",
+      "Name": "sturdy"
+    },
+    "SturdyV2": {
+      "AlbumCover": "rbxassetid://115872184505662",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Sturdy"
+    },
+    "Subspace Subatomic": {
+      "AlbumCover": "rbxassetid://74330184891805",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "Subspace Subatomic"
+    },
+    "Subspace Subvert": {
+      "AlbumCover": "rbxassetid://83953386000082",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "Subspace Subvert"
+    },
+    "Survival": {
+      "AlbumCover": "rbxassetid://70401847140178",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Vault",
+      "Name": "Survival"
+    },
+    "SurvivalV2": {
+      "AlbumCover": "rbxassetid://107824805936332",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Round",
+      "Name": "Survival"
+    },
+    "Sussy Seconds": {
+      "AlbumCover": "rbxassetid://135130137941475",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "RoundAprilFools",
+      "Name": "Final Seconds"
+    },
+    "Sweat time quagmix": {
+      "AlbumCover": "rbxassetid://72248945625692",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Round",
+      "Name": "Sweat Time Quagmix"
+    },
+    "Sweat_Time_41": {
+      "AlbumCover": "rbxassetid://83175107875375",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "RoundAprilFools",
+      "Name": "Sweat Time V4"
+    },
+    "Sweat_Time_V4": {
+      "AlbumCover": "rbxassetid://83175107875375",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Round",
+      "Name": "Sweat Time"
+    },
+    "TAGDOWN": {
+      "AlbumCover": "rbxassetid://136905124517184",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Round",
+      "Name": "TAGDOWN"
+    },
+    "TOTEHMOON": {
+      "AlbumCover": "rbxassetid://116287624322315",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Lobby",
+      "Name": "TO TEH MOON"
+    },
+    "Tag Shift": {
+      "AlbumCover": "rbxassetid://87752736623855",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Vault",
+      "Name": "Tag Shift"
+    },
+    "TagBeat": {
+      "AlbumCover": "rbxassetid://134559972012196",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Lobby",
+      "Name": "tag beat"
+    },
+    "TagMe": {
+      "AlbumCover": "rbxassetid://17084493034",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Lobby",
+      "Name": "Tag Me!"
+    },
+    "TagU": {
+      "AlbumCover": "rbxassetid://18756521564",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Lobby",
+      "Name": "Tag U"
+    },
+    "TaggedNight": {
+      "AlbumCover": "rbxassetid://17590193804",
+      "Authors": "Turbotical",
+      "AuthorsNew": "1972865114",
+      "Genre": "Lobby",
+      "Name": "Tagged Night"
+    },
+    "Takeover": {
+      "AlbumCover": "rbxassetid://79584643607592",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "takeover"
+    },
+    "TheAmazingBossaNova": {
+      "AlbumCover": "rbxassetid://15742281872",
+      "Authors": "Anthony Mawer",
+      "Genre": "LobbyAprilFools",
+      "Name": "Prima Bossa Nova"
+    },
+    "TheDoodad": {
+      "AlbumCover": "rbxassetid://18773670323",
+      "Authors": "TanielCoolGuy",
+      "AuthorsNew": "83745151",
+      "Genre": "Lobby",
+      "Name": "The Doodad"
+    },
+    "TheGreatCatastrophe": {
+      "AlbumCover": "rbxassetid://139482492929063",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Hallows2024",
+      "Name": "the great catastrophe"
+    },
+    "TheGreatStrategy": {
+      "AlbumCover": "rbxassetid://15740929228",
+      "Authors": "Badliz",
+      "Genre": "Round",
+      "Name": "The Great Strategy"
+    },
+    "They're coming": {
+      "AlbumCover": "rbxassetid://94070610985566",
+      "Authors": "Quagorto",
+      "AuthorsNew": "1155010745",
+      "Genre": "Infected",
+      "Name": "They're coming"
+    },
+    "Thursday": {
+      "AlbumCover": "rbxassetid://18802471575",
+      "Authors": [
+        "killmiri",
+        "nicopatty"
+      ],
+      "AuthorsNew": [
+        "145889330",
+        "51326527"
+      ],
+      "Genre": "Lobby",
+      "Name": "thursday"
+    },
+    "TownTalk": {
+      "AlbumCover": "rbxassetid://15785396907",
+      "Authors": "Gerhard Narholz",
+      "Genre": "Lobby",
+      "Name": "Town Talk"
+    },
+    "Trendy In 2025": {
+      "AlbumCover": "rbxassetid://99461988961613",
+      "Authors": "KONNOR",
+      "AuthorsNew": "1392848615",
+      "Genre": "Lobby",
+      "Name": "Trendy In 2025"
+    },
+    "Tumble Crumble": {
+      "AlbumCover": "rbxassetid://107737925579759",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "Round",
+      "Name": "Tumble Crumble"
+    },
+    "UTG return": {
+      "AlbumCover": "rbxassetid://102334979323601",
+      "Authors": "MysticNuggets",
+      "AuthorsNew": "2784167672",
+      "Genre": "Lobby",
+      "Name": "RETURN"
+    },
+    "UTGAprilFools": {
+      "AlbumCover": "rbxassetid://128814535178280",
+      "Authors": "toastywav",
+      "AuthorsNew": "78064073",
+      "Genre": "LobbyAprilFools",
+      "Name": "you're it"
+    },
+    "Unfair Tagging Methods": {
+      "AlbumCover": "rbxassetid://107065725867527",
+      "Authors": "kyoko",
+      "AuthorsNew": "80395240",
+      "Genre": "Round",
+      "Name": "Unfair Tagging Methods"
+    },
+    "UnfinishedBusiness": {
+      "AlbumCover": "rbxassetid://96916695342837",
+      "Authors": "mateotrox",
+      "AuthorsNew": "81884324",
+      "Genre": "Hallows2024",
+      "Name": "Unfinished Business"
+    },
+    "Universal": {
+      "AlbumCover": "rbxassetid://124775825021090",
+      "Authors": "galaxymp3",
+      "AuthorsNew": "110852131",
+      "Genre": "Lobby",
+      "Name": "Universal"
+    },
+    "Unpaused love": {
+      "AlbumCover": "rbxassetid://133125328720496",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Lobby",
+      "Name": "Unpaused love"
+    },
+    "UntitledGuli": {
+      "AlbumCover": "rbxassetid://128322348325969",
+      "Authors": "kupi",
+      "AuthorsNew": "5815261033",
+      "Genre": "LobbyAprilFools",
+      "Name": "untitled"
+    },
+    "Vivid": {
+      "AlbumCover": "rbxassetid://15464090883",
+      "Authors": [
+        "edyn",
+        "chuuisinsane"
+      ],
+      "AuthoursNew": [
+        "207198895",
+        "143173701"
+      ],
+      "Genre": "Lobby",
+      "Name": "vivid"
+    },
+    "WATCH OUT": {
+      "AlbumCover": "rbxassetid://127494161891502",
+      "Authors": "VAVS",
+      "AuthorsNew": "1468712548",
+      "Genre": "Vault",
+      "Name": "WATCH OUT"
+    },
+    "Wait a Little V2": {
+      "AlbumCover": "rbxassetid://71360532368370",
+      "Authors": "SpringyGN",
+      "AuthorsNew": "387744247",
+      "Genre": "Lobby",
+      "Name": "Wait a Little"
+    },
+    "WaitALittle": {
+      "AlbumCover": "rbxassetid://94914151423993",
+      "Authors": "SpringyGN",
+      "AuthorsNew": "387744247",
+      "Genre": "Vault",
+      "Name": "Wait a Little"
+    },
+    "WiiOut": {
+      "AlbumCover": "rbxassetid://93336445304452",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "wii out"
+    },
+    "WindsOfFjords": {
+      "AlbumCover": "rbxassetid://15799146744",
+      "Authors": "Soft Knees",
+      "Genre": "Infected",
+      "Name": "Winds Of Fjords (minomus 2022 remaster)"
+    },
+    "Woodblocks": {
+      "AlbumCover": "rbxassetid://107651563981754",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "Woodblocks"
+    },
+    "Worlds richest honey": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "eyevi",
+      "Genre": "Round",
+      "Name": "Worlds richest honey"
+    },
+    "Worse when Together": {
+      "AlbumCover": "rbxassetid://134571206658058",
+      "Authors": "O9o",
+      "AuthorsNew": "157610283",
+      "Genre": "Round",
+      "Name": "Worse when Together"
+    },
+    "YouWinAgain": {
+      "AlbumCover": "rbxassetid://106083726512993",
+      "Authors": "Vehiculer sSpamton",
+      "Genre": "Lobby",
+      "Name": "you win again"
+    },
+    "alert": {
+      "AlbumCover": "rbxassetid://119430515010462",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "alert"
+    },
+    "as of cyclones": {
+      "AlbumCover": "rbxassetid://71811907137177",
+      "Authors": "rockblade_e",
+      "AuthorsNew": "54064525",
+      "Genre": "Round",
+      "Name": "as of cyclones"
+    },
+    "at your convenience updated": {
+      "AlbumCover": "rbxassetid://81627811461934",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "at your c6nvenience"
+    },
+    "bangkokchina": {
+      "AlbumCover": "rbxassetid://110221390010121",
+      "Authors": "relow",
+      "AuthorsNew": "1683692685",
+      "Genre": "Lobby",
+      "Name": "bangkok"
+    },
+    "beebubum": {
+      "AlbumCover": "rbxassetid://98035267182191",
+      "Authors": "deelb",
+      "Genre": "Round",
+      "Name": "beebubum"
+    },
+    "blockrush": {
+      "AlbumCover": "rbxassetid://91807742125260",
+      "Authors": "Isyn_e",
+      "Genre": "Round",
+      "Name": "blockrush"
+    },
+    "bloxycola theme": {
+      "AlbumCover": "rbxassetid://96369802847033",
+      "Authors": "sally",
+      "AuthorsNew": "6203839944",
+      "Genre": "Vault",
+      "Name": "bloxycola theme"
+    },
+    "blue n6tes": {
+      "AlbumCover": "rbxassetid://81627811461934",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "blue n6tes"
+    },
+    "borin'": {
+      "AlbumCover": "rbxassetid://137526944120429",
+      "Authors": "KateBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Lobby",
+      "Name": "borin'"
+    },
+    "bossa blues": {
+      "AlbumCover": "rbxassetid://104568293744685",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "bossa blues"
+    },
+    "brkbtl": {
+      "AlbumCover": "rbxassetid://122324451547930",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Vault",
+      "Name": "brkbtl"
+    },
+    "by the shore with you": {
+      "AlbumCover": "rbxassetid://116525810785633",
+      "Authors": "lrnzo",
+      "AuthorsNew": "668979414",
+      "Genre": "Lobby",
+      "Name": "by the shore with you"
+    },
+    "caffeine rush": {
+      "AlbumCover": "rbxassetid://86707889030331",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Round",
+      "Name": "caffeine rush"
+    },
+    "clock in": {
+      "AlbumCover": "rbxassetid://86573311195066",
+      "Authors": "JJlev",
+      "AuthorsNew": "1559754132",
+      "Genre": "Lobby",
+      "Name": "clock in"
+    },
+    "clock in april fools": {
+      "AlbumCover": "rbxassetid://86573311195066",
+      "Authors": "JJlev",
+      "AuthorsNew": "1559754132",
+      "Genre": "LobbyAprilFools",
+      "Name": "clock in"
+    },
+    "cloud9": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "eyevi",
+      "Genre": "Lobby",
+      "Name": "cloud9"
+    },
+    "coinslot final": {
+      "AlbumCover": "rbxassetid://119996435358137",
+      "Authors": "blxco",
+      "AuthorsNew": "129460824",
+      "Genre": "Round",
+      "Name": "coinslot"
+    },
+    "core": {
+      "AlbumCover": "rbxassetid://101836868108815",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "core"
+    },
+    "crash capital": {
+      "AlbumCover": "rbxassetid://94752706610851",
+      "Authors": "1nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Round",
+      "Name": "CRASH CAPITAL"
+    },
+    "crashout (Running Mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (Running Mix)"
+    },
+    "crashout (SWOON mix)": {
+      "AlbumCover": "rbxassetid://137763172935808",
+      "Authors": "sunner",
+      "AuthorsNew": "317192900",
+      "Genre": "Round",
+      "Name": "crashout (SWOON mix)"
+    },
+    "crashout (Whats Mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (Whats Mix)"
+    },
+    "crashout (doodle mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (doodle mix)"
+    },
+    "crashout (geometry mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (geometry mix)"
+    },
+    "crashout (happy mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (happy mix)"
+    },
+    "crashout (hk97 mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (hk97 mix)"
+    },
+    "crashout (kevin mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (kevin mix)"
+    },
+    "crashout (miku mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (miku mix)"
+    },
+    "crashout (piggie mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (piggie mix)"
+    },
+    "crashout (rainbow mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (rainbow mix)"
+    },
+    "crashout (savage mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (savage mix)"
+    },
+    "crashout (sus mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (sus mix)"
+    },
+    "crashout (teto mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout (teto mix)"
+    },
+    "crashout (thick mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (sus mix)"
+    },
+    "crashout (utg mix)": {
+      "AlbumCover": "rbxassetid://91730136354683",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout (utg mix)"
+    },
+    "crashout kompa mix": {
+      "AlbumCover": "rbxassetid://85500590911015",
+      "Authors": "thediskyremixer",
+      "AuthorsNew": "3343558201",
+      "Genre": "LobbyAprilFools",
+      "Name": "crashout kompa mix"
+    },
+    "crashout overdose": {
+      "AlbumCover": "rbxassetid://115849716451720",
+      "Authors": "'Funki_, The Untitled Musicians",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout overdose"
+    },
+    "crashout plugg mixxxing": {
+      "AlbumCover": "rbxassetid://78250316178763",
+      "Authors": "keybomber",
+      "AuthorsNew": "595506148",
+      "Genre": "Lobby",
+      "Name": "crashout (plugg mix) "
+    },
+    "crashout r&b master": {
+      "AlbumCover": "rbxassetid://106745151540510",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "crashout r&b"
+    },
+    "crashout tag mix": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "SiIvaGunner",
+      "Genre": "Round",
+      "Name": "crashout tag mix"
+    },
+    "crashout yokai mix": {
+      "AlbumCover": "rbxassetid://86573311195066",
+      "Authors": "simlirity",
+      "AuthorsNew": "317192900",
+      "Genre": "RoundAprilFools",
+      "Name": "crashout yokai mix"
+    },
+    "crashworld": {
+      "AlbumCover": "rbxassetid://89586239023208",
+      "Authors": "sunner",
+      "AuthorsNew": "317192900",
+      "Genre": "RoundAprilFools",
+      "Name": "crashworld"
+    },
+    "crush!": {
+      "AlbumCover": "rbxassetid://102931897711245",
+      "Authors": "azalea",
+      "AuthorsNew": "45096074",
+      "Genre": "Lobby",
+      "Name": "crush!"
+    },
+    "daydream": {
+      "AlbumCover": "rbxassetid://130332944582262",
+      "Authors": "Green",
+      "AuthorsNew": "833796198",
+      "Genre": "Lobby",
+      "Name": "daydream"
+    },
+    "die with style": {
+      "AlbumCover": "rbxassetid://99366576087019",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Lobby",
+      "Name": "die with style"
+    },
+    "dist-guitar-idea": {
+      "AlbumCover": "rbxassetid://98708486973943",
+      "Authors": "relow",
+      "AuthorsNew": "1683692685",
+      "Genre": "Lobby",
+      "Name": "guitar idea"
+    },
+    "farg yeah ghee": {
+      "AlbumCover": "rbxassetid://86573311195066",
+      "Authors": "6TARLUVA",
+      "AuthorsNew": "1251173660",
+      "Genre": "LobbyAprilFools",
+      "Name": "farg yeah ghee"
+    },
+    "firepower": {
+      "AlbumCover": "rbxassetid://84974468189014",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "firepower"
+    },
+    "flurry": {
+      "AlbumCover": "rbxassetid://79391272116641",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Round",
+      "Name": "Flurry"
+    },
+    "fresh air": {
+      "AlbumCover": "rbxassetid://84353096831127",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "fresh air"
+    },
+    "fresh air41": {
+      "AlbumCover": "rbxassetid://84353096831127",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "RoundAprilFools",
+      "Name": "fresh air"
+    },
+    "g6in_down": {
+      "AlbumCover": "rbxassetid://78373434867282",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "g6in down"
+    },
+    "gnosis": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "eyevi",
+      "Genre": "Lobby",
+      "Name": "gnosis"
+    },
+    "hard candy": {
+      "AlbumCover": "rbxassetid://92423433724697",
+      "Authors": "peuku",
+      "AuthorsNew": "1088504201",
+      "Genre": "Round",
+      "Name": "hard candy"
+    },
+    "haus master": {
+      "AlbumCover": "rbxassetid://99237688991611",
+      "Authors": "chuuisinsane",
+      "AuthorsNew": "143173701",
+      "Genre": "Round",
+      "Name": "haus"
+    },
+    "her p6rents hate me": {
+      "AlbumCover": "rbxassetid://81627811461934",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "her p6rents hate me"
+    },
+    "i just wanna know": {
+      "AlbumCover": "rbxassetid://76961564855559",
+      "Authors": "jeko",
+      "AuthorsNew": "65593539",
+      "Genre": "Round",
+      "Name": "i just wanna know"
+    },
+    "ignition": {
+      "AlbumCover": "rbxassetid://76967806187653",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Vault",
+      "Name": "ignition"
+    },
+    "infecti ogg": {
+      "AlbumCover": "rbxassetid://78047943739521",
+      "Authors": "sprites",
+      "AuthorsNew": "3170239406",
+      "Genre": "Infected",
+      "Name": "infecti"
+    },
+    "invernal": {
+      "AlbumCover": "rbxassetid://96856305545636",
+      "Authors": "KateBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Round",
+      "Name": "invernal"
+    },
+    "iridescent": {
+      "AlbumCover": "rbxassetid://90930428033316",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "iridescent"
+    },
+    "isotope": {
+      "AlbumCover": "rbxassetid://77169995614695",
+      "Authors": "sally",
+      "AuthorsNew": "6203839944",
+      "Genre": "Round",
+      "Name": "isotope"
+    },
+    "jazzbounce": {
+      "AlbumCover": "rbxassetid://85689461307907",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Round",
+      "Name": "jazzbounce"
+    },
+    "keyboard demo": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "fss",
+      "AuthorsNew": "1709334968",
+      "Genre": "Lobby",
+      "Name": "keyboard demo"
+    },
+    "knick-knackin": {
+      "AlbumCover": "rbxassetid://72246386919329",
+      "Authors": "bukket",
+      "AuthorsNew": "4270661611",
+      "Genre": "Round",
+      "Name": "knick-knackin"
+    },
+    "lov": {
+      "AlbumCover": "rbxassetid://71890362281315",
+      "Authors": "KateBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Lobby",
+      "Name": "lov"
+    },
+    "marmalade dream boksed edit": {
+      "AlbumCover": "rbxassetid://92745313334786",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Round",
+      "Name": "marmelade dream boksed edit"
+    },
+    "necradia": {
+      "AlbumCover": "rbxassetid://100230644187036",
+      "Authors": "KateBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Infected",
+      "Name": "necradia"
+    },
+    "noob_alert_utg_mix": {
+      "AlbumCover": "rbxassetid://96361275498074",
+      "Authors": "shaddinaround",
+      "AuthorsNew": "179214622",
+      "Genre": "Vault",
+      "Name": "noob alert utg mix"
+    },
+    "one last route": {
+      "AlbumCover": "rbxassetid://125763041516391",
+      "Authors": "hunnmag",
+      "AuthorsNew": "7544241793",
+      "Genre": "Round",
+      "Name": "one last route"
+    },
+    "past that": {
+      "AlbumCover": "rbxassetid://16851321113",
+      "Authors": "deet",
+      "Genre": "Lobby",
+      "Name": "past that"
+    },
+    "pay dial": {
+      "AlbumCover": "rbxassetid://114933146954564",
+      "Authors": "Funki_",
+      "AuthorsNew": "3343558201",
+      "Genre": "RoundAprilFools",
+      "Name": "pay dial"
+    },
+    "phonkout": {
+      "AlbumCover": "rbxassetid://88500724940584",
+      "Authors": "O9o",
+      "Genre": "RoundAprilFools",
+      "Name": "phonk out"
+    },
+    "picnic": {
+      "AlbumCover": "rbxassetid://113851067404841",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "picnic"
+    },
+    "please hold": {
+      "AlbumCover": "rbxassetid://100849289898237",
+      "Authors": "Epik",
+      "AuthorsNew": "74550714",
+      "Genre": "Lobby",
+      "Name": "please hold"
+    },
+    "robloxjersey": {
+      "AlbumCover": "rbxassetid://102439783808016",
+      "Authors": "nicopatty",
+      "AuthorsNew": "51326527",
+      "Genre": "Lobby",
+      "Name": "roblox jersey"
+    },
+    "rosani": {
+      "AlbumCover": "rbxassetid://102102546205828",
+      "Authors": "FORSE54",
+      "AuthorsNew": "1107765527",
+      "Genre": "Lobby",
+      "Name": "rosani"
+    },
+    "runaway2": {
+      "AlbumCover": "rbxassetid://81540265258736",
+      "Authors": "Astraxlite",
+      "AuthorsNew": "2642162006",
+      "Genre": "Vault",
+      "Name": "runaway (Astraxlite mix)"
+    },
+    "runners theme": {
+      "AlbumCover": "rbxassetid://128006967338289",
+      "Authors": "Esbee",
+      "AuthorsNew": "4463828749",
+      "Genre": "Lobby",
+      "Name": "runners theme"
+    },
+    "silly": {
+      "AlbumCover": "rbxassetid://86636522023302",
+      "Authors": "sally",
+      "AuthorsNew": "6203839944",
+      "Genre": "Lobby",
+      "Name": "silly"
+    },
+    "sip": {
+      "AlbumCover": "rbxassetid://105483061389120",
+      "Authors": "a1denn",
+      "AuthorsNew": "4168977238",
+      "Genre": "Lobby",
+      "Name": "sip"
+    },
+    "skip-hop": {
+      "AlbumCover": "rbxassetid://100362377897283",
+      "Authors": [
+        "shaddinaround",
+        "maplazalea"
+      ],
+      "AuthorsNew": [
+        "179214622",
+        "195818320"
+      ],
+      "Genre": "Round",
+      "Name": "skip-hop"
+    },
+    "sodastreet": {
+      "AlbumCover": "rbxassetid://86796930000245",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Round",
+      "Name": "sodastreet"
+    },
+    "speedy coil": {
+      "AlbumCover": "rbxassetid://107606113278116",
+      "Authors": "KeihBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Round",
+      "Name": "speedy coil"
+    },
+    "stardust": {
+      "AlbumCover": "rbxassetid://99393386190879",
+      "Authors": "hazerred",
+      "AuthorsNew": "169975062",
+      "Genre": "Lobby",
+      "Name": "stardust"
+    },
+    "supernova": {
+      "AlbumCover": "rbxassetid://88275574880906",
+      "Authors": "box",
+      "AuthorsNew": "495086628",
+      "Genre": "Round",
+      "Name": "supernova"
+    },
+    "szn": {
+      "AlbumCover": "rbxassetid://140434889691045",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "chromatic"
+    },
+    "tagemall": {
+      "AlbumCover": "rbxassetid://140687333240323",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Round",
+      "Name": "tag em all"
+    },
+    "tagemall41": {
+      "AlbumCover": "rbxassetid://140687333240323",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "RoundAprilFools",
+      "Name": "tag em all"
+    },
+    "telecaster": {
+      "AlbumCover": "rbxassetid://74656728206905",
+      "Authors": [
+        "hazerred",
+        "palm"
+      ],
+      "AuthorsNew": [
+        "169975062",
+        "606227137"
+      ],
+      "Genre": "Round",
+      "Name": "telecaster"
+    },
+    "timebomb express yahhhhh": {
+      "AlbumCover": "rbxassetid://129749166211171",
+      "Authors": "Epik",
+      "AuthorsNew": "74550714",
+      "Genre": "Vault",
+      "Name": "timebomb express"
+    },
+    "toylandia": {
+      "AlbumCover": "rbxassetid://138408927399297",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "t6ylandia"
+    },
+    "training day rmx": {
+      "AlbumCover": "rbxassetid://92667498467934",
+      "Authors": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Genre": "Lobby",
+      "Name": "Training Day (UTG Remix)"
+    },
+    "unknown barrier": {
+      "AlbumCover": "rbxassetid://134621625768772",
+      "Authors": "Albeit",
+      "AuthorsNew": "1984466109",
+      "Genre": "Round",
+      "Name": "unknown barrier"
+    },
+    "voxel": {
+      "AlbumCover": "rbxassetid://101452785967635",
+      "Authors": "kupiofficial",
+      "AuthorsNew": "5815261033",
+      "Genre": "Lobby",
+      "Name": "voxel"
+    },
+    "w3lcm 2 r0blx": {
+      "AlbumCover": "rbxassetid://113276687268972",
+      "Authors": "KateBuck",
+      "AuthorsNew": "1611008632",
+      "Genre": "Lobby",
+      "Name": "w3lcm 2 r0blx"
+    },
+    "wait": {
+      "AlbumCover": "rbxassetid://122181838883250",
+      "Authors": "lavaa2109",
+      "AuthorsNew": "1637199718",
+      "Genre": "Lobby",
+      "Name": "wait"
+    },
+    "walk in the park": {
+      "AlbumCover": "rbxassetid://95903451375349",
+      "Authors": "Green",
+      "AuthorsNew": "833796198",
+      "Genre": "Lobby",
+      "Name": "walk in the park"
+    },
+    "well rested april": {
+      "AlbumCover": "rbxassetid://96454435230466",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "LobbyAprilFools",
+      "Name": "well rested"
+    },
+    "well restedv2": {
+      "AlbumCover": "rbxassetid://96454435230466",
+      "Authors": "glunic",
+      "AuthorsNew": "1242576398",
+      "Genre": "Lobby",
+      "Name": "well rested"
+    },
+    "what could you w6nt from me v2": {
+      "AlbumCover": "rbxassetid://81627811461934",
+      "Authors": "vict6rrrr",
+      "AuthorsNew": "190520519",
+      "Genre": "Lobby",
+      "Name": "what could you w6nt from me"
+    },
+    "wowzers!": {
+      "AlbumCover": "rbxassetid://97190940453660",
+      "Authors": "retro",
+      "AuthorsNew": "2252892795",
+      "Genre": "Lobby",
+      "Name": "wowzers!"
+    },
+    "zirconium": {
+      "AlbumCover": "rbxassetid://97852882359631",
+      "Authors": "one80",
+      "AuthorsNew": "3172119464",
+      "Genre": "Round",
+      "Name": "zirconium"
+    }
+  },
+  "PlaceVersion": 22765,
+  "Timestamp": "2026-12-12T05:10:30Z"
 }

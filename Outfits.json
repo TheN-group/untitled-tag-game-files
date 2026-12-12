@@ -1,2310 +1,2661 @@
 {
-  "Guy": {
-    "Exclude": true,
-    "Image": "rbxassetid://131052407030404",
-    "Description": "see you soon",
-    "Rarity": "Outrageous",
-    "DisplayName": "guy"
-  },
-  "oswald": {
-    "Image": "rbxassetid://17598726922",
-    "Description": "my greatest creation",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "oswald"
-  },
-  "career boy": {
-    "Description": "test",
-    "Author": "nixybelle",
-    "AdminOnly": true,
-    "DisplayName": "career boy",
-    "Image": "rbxassetid://135645851118660",
-    "Rarity": "Epic",
-    "AuthorsNew": "229590000"
-  },
-  "brickbattler": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://17713547346",
-    "Description": "the original comp",
-    "Author": "Snowycrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "brickbattler"
-  },
-  "Bunny": {
-    "Image": "rbxassetid://112347184275839",
-    "Description": "wanted in 7 states",
-    "Author": "NicolaiXeno",
-    "Rarity": "Outrageous",
-    "DisplayName": "bunny"
-  },
-  "ZACK": {
-    "Description": "i don't really wanna build a snowman",
-    "Author": "00MF00",
-    "DisplayName": "zack",
-    "Image": "rbxassetid://78029236452370",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "721993047"
-  },
-  "MeloBunny": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://104755835076816",
-    "Description": "popipo, but again",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "melo bunny"
-  },
-  "Mummy": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://137890030934340",
-    "Description": "a cadaver",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "mummy"
-  },
-  "Hallows2024_JeffTheKiller": {
-    "LikeAndGroup": true,
-    "Image": "rbxassetid://128300680212360",
-    "Description": "YOU GUYS! WE FOUND THE ORIGINAL!",
-    "Price": 0,
-    "Rarity": "Legendary",
-    "DisplayName": "jeff"
-  },
-  "skeleton": {
-    "Image": "rbxassetid://17580996055",
-    "Description": "man im dead 💀",
-    "Rarity": "Mythic",
-    "DisplayName": "skeleton"
-  },
-  "Leprechaun": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://103464654671517",
-    "Description": "every coin you see is mine",
-    "Author": "BlueGuyDev11231",
-    "AuthorsNew": "932753232",
-    "DisplayName": "leprechaun"
-  },
-  "Bean": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://122856836607258",
-    "Description": "i need a shower",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "ms. bean"
-  },
-  "FallenAngel": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://131634678146634",
-    "Description": "half angel / half demon / cool / rich / single / raised by wolves / has powers / anxious / depressed",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "fallen angel"
-  },
-  "MonsterHouseOutfit": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://113722372778759",
-    "Description": "no trespassing!",
-    "Author": "RealDoctorLeaf",
-    "AuthorsNew": "3884336398",
-    "DisplayName": "haunted house"
-  },
-  "Hallows2024_Headless": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows headless"
-  },
-  "SWAT": {
-    "Description": "protect and serve.",
-    "Author": "crabfish",
-    "Variants": {
-      "SWATNoShield": {
-        "Image": "rbxassetid://18309142066",
-        "Description": "to just serve. serving.",
-        "Price": 0,
-        "Rarity": "",
-        "DisplayName": "SWAT (no shield)"
+  "Data": {
+    "1x1x1x1": {
+      "Description": "d��������������ng.........you got owned...",
+      "DisplayName": "1x1x1x1",
+      "Image": "rbxassetid://17580061485",
+      "Order": 11,
+      "Rarity": "Outrageous"
+    },
+    "3DScannedHumanBeing": {
+      "AdminOnly": true,
+      "Description": "he can't hurt you any more",
+      "DisplayName": "3D Scanned Human Being",
+      "Image": "rbxassetid://18294681448",
+      "Order": 155,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "AnActualCar": {
+      "AdminOnly": true,
+      "Description": "literally just a car",
+      "DisplayName": "a car",
+      "Image": "rbxassetid://17599471688",
+      "Order": 159,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "AngelDuster": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "look at my luscious locks",
+      "DisplayName": "angel duster",
+      "Image": "rbxassetid://136301637456460",
+      "Order": 97,
+      "Rarity": "Legendary"
+    },
+    "AngelGoddessStaffless": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "goddess of light",
+      "DisplayName": "angel goddess",
+      "Image": "rbxassetid://103577096636383",
+      "Order": 270,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "AngelGoddess": {
+          "Description": "goddess of light",
+          "DisplayName": "angel goddess (staff)",
+          "Image": "rbxassetid://103577096636383",
+          "Rarity": "Outrageous"
+        }
       }
     },
-    "DisplayName": "SWAT",
-    "Image": "rbxassetid://18309068903",
-    "Rarity": "Mythic",
-    "AuthorsNew": "135115672"
-  },
-  "Scout": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://112225487612456",
-    "Description": "Grass Grows, Birds Flies, Sun Shines, And Brother... I Tag People. BONK!",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "scout"
-  },
-  "Pretty Princess": {
-    "Description": "test",
-    "Author": "GlaresOfChaos",
-    "AdminOnly": true,
-    "DisplayName": "pretty princess",
-    "Image": "rbxassetid://135645851118660",
-    "Rarity": "Epic",
-    "AuthorsNew": "320935834"
-  },
-  "FrankMonster": {
-    "Description": "FRANKENSTEIN IS THE GUY NOT THE MONSTER",
-    "Author": "abrahamabugri",
-    "DisplayName": "frank's monster",
-    "Image": "rbxassetid://107371458089882",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "604060894"
-  },
-  "Valentad": {
-    "Rarity": "Valentines2026",
-    "Image": "rbxassetid://137601363140576",
-    "Description": "owner of valentad's funfair",
-    "Author": "forleaveFR",
-    "AuthorsNew": "1207900452",
-    "DisplayName": "valentad"
-  },
-  "Elf": {
-    "Rarity": "Holiday2024",
-    "Image": "rbxassetid://106083769192851",
-    "Description": "i like maple syrup with my spaghetti",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "elf"
-  },
-  "employee": {
-    "Image": "rbxassetid://17581178891",
-    "Description": "man im a great asset to the company 💀",
-    "Exclude": true,
-    "Rarity": "Legendary",
-    "DisplayName": "employee"
-  },
-  "security": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://78871012079422",
-    "Description": "about that bloxy cola i owe ya!",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "security"
-  },
-  "toony": {
-    "Description": "man im all tooned up 💀",
-    "Author": "geocolada",
-    "Variants": {
-      "toonette": {
-        "Image": "rbxassetid://17590297126",
-        "DisplayName": "toonette"
-      }
+    "AngelUTG": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "yeah it hurt when i fell from heaven",
+      "DisplayName": "angel",
+      "Image": "rbxassetid://131345188254118",
+      "Order": 141,
+      "Rarity": "Outrageous"
     },
-    "DisplayName": "toony",
-    "Image": "rbxassetid://17599383150",
-    "Rarity": "Mythic",
-    "AuthorsNew": "1448365173"
-  },
-  "AngelUTG": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://131345188254118",
-    "Description": "yeah it hurt when i fell from heaven",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "angel"
-  },
-  "SCP096": {
-    "Variants": {
-      "Enraged": {
-        "Image": "rbxassetid://17618539228",
-        "Description": "JOE",
-        "DisplayName": "4 freaking studs"
-      }
+    "AprilFools_Bacon": {
+      "Description": "formerly known as BloxMan. sorta",
+      "DisplayName": "bacon",
+      "Image": "rbxassetid://109671191588684",
+      "Order": 227,
+      "Rarity": "Transcendental"
     },
-    "Image": "rbxassetid://17617086834",
-    "Description": "4 freaking studs",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "scp-096"
-  },
-  "Vampire": {
-    "Description": "i want to tag your runner or something idk",
-    "Author": "abrahamabugri",
-    "DisplayName": "vampire",
-    "Image": "rbxassetid://94856671420457",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "604060894"
-  },
-  "littlemen": {
-    "Image": "rbxassetid://17599990066",
-    "Description": "frens :)",
-    "Price": 0,
-    "Rarity": "TBA",
-    "AdminOnly": true,
-    "DisplayName": "little men"
-  },
-  "Blazing": {
-    "Image": "rbxassetid://17590581201",
-    "Description": "le aura",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "blazing"
-  },
-  "ToyFigure": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18771641611",
-    "Description": "click clack click clack click",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "toy figure"
-  },
-  "Plushie": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://122179105265446",
-    "Description": "its just 200 pledges",
-    "Author": "Xanjwarhdalt",
-    "AuthorsNew": "3170239406",
-    "DisplayName": "plushie"
-  },
-  "stronghold_brute_outfit": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://106501873170625",
-    "Description": "he is a softie at heart",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "the brute"
-  },
-  "trooper": {
-    "Rarity": "CICollab",
-    "Image": "rbxassetid://114739184481680",
-    "Description": "i'm pretty sure half of my weapons are war crime worthy",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "trooper"
-  },
-  "jungle_dweller_outfit": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://18976566375",
-    "Description": "those eyes will be the last thing you see",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "jungle dweller"
-  },
-  "vigilante": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://113009715850078",
-    "Description": "a long time waiting",
-    "Author": "Niclekk",
-    "AuthorsNew": "724254153",
-    "DisplayName": "vigilante"
-  },
-  "Kimono": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://106063197994396",
-    "Description": "bricks brah",
-    "Author": "TO0N3D",
-    "AuthorsNew": "759807422",
-    "DisplayName": "kimono"
-  },
-  "redekbob": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "imtesting",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "redekbob"
-  },
-  "demonduster": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://122550990529325",
-    "Description": "look at my luscious locks",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "demon duster"
-  },
-  "tagman": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://103000285999507",
-    "Description": "bat man's replacement on sick days",
-    "Author": "arcadeant",
-    "AuthorsNew": "135133548",
-    "DisplayName": "tag man"
-  },
-  "amongus": {
-    "Image": "rbxassetid://17580108039",
-    "Description": "oh my god",
-    "Rarity": "Mythic",
-    "DisplayName": "crewmate"
-  },
-  "MrRobot": {
-    "Image": "rbxassetid://17590371172",
-    "Description": "beep boop",
-    "Rarity": "Legendary",
-    "DisplayName": "mr. robot"
-  },
-  "TreasureFinder": {
-    "Description": "dude i suck at this",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
-    "DisplayName": "treasurerer",
-    "Image": "rbxassetid://18769330288",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "AprilFools_Bob": {
-    "AuthorsNew": "1448365173",
-    "Image": "rbxassetid://140537729183176",
-    "Description": "failed clone of bill",
-    "Author": "geocolada",
-    "Rarity": "Transcendental",
-    "DisplayName": "bob"
-  },
-  "Crossroader": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18321825694",
-    "Description": "upon the crossroad of pursuit and prey, the hunter's path is forged. seek ye those who do you wrong, for in the chase lies the truth",
-    "Author": "TO0N3D",
-    "AuthorsNew": "759807422",
-    "DisplayName": "crossroader"
-  },
-  "RuinGuard": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://112318080069990",
-    "Description": "guard of a kingdom long gone",
-    "Author": "snowycrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "ruin guard"
-  },
-  "Maid": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://127372620913310",
-    "Description": "i lost a bet",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "maid"
-  },
-  "rockdigger": {
-    "Rarity": "Common",
-    "Image": "rbxassetid://99223388507698",
-    "Description": "person who keeps mining",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "rockdigger"
-  },
-  "vaultboy": {
-    "Description": "i feel like war does change but idk that's just me guys",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
-    "DisplayName": "vault man",
-    "Image": "rbxassetid://139186300067310",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "InfectionOutfit": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://105356260077125",
-    "Description": "i see you!!!",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "infection"
-  },
-  "card": {
-    "Image": "rbxassetid://18565542713",
-    "Description": "now playable",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "card"
-  },
-  "CandyCadet": {
-    "Rarity": "Holiday2024",
-    "Image": "rbxassetid://133506514652066",
-    "Description": "sometimes i use the candy cane as a back scratcher",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "candy cadet"
-  },
-  "spice merchant": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://72285414479109",
-    "Description": "incredible flavors from afar",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "spice merchant"
-  },
-  "Fortress Crasher": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://94070469844969",
-    "Description": "braver than you know",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "fortress crasher"
-  },
-  "ghoulrider": {
-    "Description": "look into my eyes",
-    "Author": "arcadeant",
-    "DisplayName": "ghoul rider",
-    "Image": "rbxassetid://89989402139338 ",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "135133548"
-  },
-  "Brick": {
-    "Image": "rbxassetid://17598826609",
-    "Description": "bricks brah",
-    "Rarity": "Uncommon",
-    "DisplayName": "brick man"
-  },
-  "Pirate": {
-    "Image": "rbxassetid://118289245091461",
-    "Description": "there's so many thieves in this sea",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "DisplayName": "pirate"
-  },
-  "Gifted": {
-    "Description": "all i want for christmas is u",
-    "Author": "yasailovesyou",
-    "DisplayName": "gifted",
-    "Image": "rbxassetid://73651602481442",
-    "Exclude": true,
-    "Rarity": "Mythic",
-    "AuthorsNew": "669855155"
-  },
-  "Student": {
-    "Image": "rbxassetid://108646799547480",
-    "Description": "why do i always sit by the window",
-    "Rarity": "Legendary",
-    "DisplayName": "student"
-  },
-  "BigShot": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://79182167213614",
-    "Description": "BIG, BIG, [[BIGGER AND BETTER THAN EVER]]",
-    "Author": "yasailovesyou",
-    "AuthorsNew": "669855155",
-    "DisplayName": "BIG SHOT"
-  },
-  "Astronaut": {
-    "Description": "there's a starman",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
-    "Variants": {
-      "AstronautHalf": {
-        "Image": "rbxassetid://18868882900",
-        "Description": "OHHHH HE DEAD",
-        "DisplayName": "astronaut (open helmet)"
-      }
-    },
-    "DisplayName": "astronaut",
-    "Image": "rbxassetid://18868881503",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "drone": {
-    "Image": "rbxassetid://17600045598",
-    "Description": "nicolai's test boy",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "droneTest"
-  },
-  "Jester": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://90068073267489",
-    "Description": "i'm turning into jester!!!!",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "jester"
-  },
-  "Kitty": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://76311030218641",
-    "Description": "sweet, sharp, and ready for duty",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "kitty"
-  },
-  "creeper": {
-    "Image": "rbxassetid://17599553547",
-    "Description": "minecraft's grim reaper",
-    "Rarity": "Rare",
-    "DisplayName": "creeper"
-  },
-  "subspacePossess": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://17580974595",
-    "Description": "i subspace you, you feel it",
-    "Author": "geocolada",
-    "AuthorsNew": "1448365173",
-    "DisplayName": "subspace"
-  },
-  "mannequin": {
-    "Image": "rbxassetid://17599202639",
-    "Description": "don't look away...",
-    "Rarity": "Epic",
-    "DisplayName": "mannequin"
-  },
-  "AprilFools_Bacon": {
-    "Image": "rbxassetid://109671191588684",
-    "Description": "formerly known as BloxMan. sorta",
-    "Rarity": "Transcendental",
-    "DisplayName": "bacon"
-  },
-  "SB_Pablo": {
-    "Description": "HEHEHEHE YES, SUIT UP!",
-    "Author": "shinon",
-    "DisplayName": "pablo",
-    "Image": "rbxassetid://109886832085407",
-    "Rarity": "SlapBattlesCollab",
-    "AuthorsNew": "704409337"
-  },
-  "Urotsuki": {
-    "Image": "rbxassetid://17600714112",
-    "Description": "moderator",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "urotsuki"
-  },
-  "doge": {
-    "Image": "rbxassetid://17590395193",
-    "Description": "much outfit! very swag.",
-    "Rarity": "Epic",
-    "DisplayName": "doge"
-  },
-  "Chicken": {
-    "Image": "rbxassetid://17636885833",
-    "Description": "please dont tell me this thing makes the noise",
-    "Rarity": "Legendary",
-    "DisplayName": "chicken"
-  },
-  "Sweater": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://128527363280887",
-    "Description": "who spells neighborhood with a u",
-    "Author": "yasailovesyou",
-    "AuthorsNew": "669855155",
-    "DisplayName": "sweater weather"
-  },
-  "paintball": {
-    "Image": "rbxassetid://17598629830",
-    "Description": "the first outfit we added! LETS SEE IF IT WORKS",
-    "Rarity": "Rare",
-    "DisplayName": "paintball gear"
-  },
-  "Demo": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://18869465779",
-    "Description": "one twitch of potassium chloride",
-    "Author": "Squistic",
-    "AuthorsNew": "465782547",
-    "DisplayName": "demo"
-  },
-  "Dragonborn": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://106553278879680",
-    "Description": "must have been the wind",
-    "Author": "arcadeant & 8_Xewu27",
-    "AuthorsNew": "135133548",
-    "DisplayName": "dragonborn"
-  },
-  "bomberman_outfit": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://117519768723036",
-    "Description": "gangster hillyblox? haven't heard that name in ages...",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "bomberman"
-  },
-  "the shadow": {
-    "Image": "rbxassetid://17599677009",
-    "Description": "you're crazy im not even here",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "the shadow"
-  },
-  "KingWin": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "whuh",
-    "Rarity": "Special",
-    "AdminOnly": true,
-    "DisplayName": "king (winner)"
-  },
-  "medivalknight": {
-    "Image": "rbxassetid://122947897146614",
-    "Description": "tagging for a righteous cause",
-    "Rarity": "Outrageous",
-    "DisplayName": "sacred knight"
-  },
-  "Sleep": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://101159726715308",
-    "Description": "zzzzzzzzz....",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "sleep"
-  },
-  "CyberArms": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://75226939821141",
-    "Description": "quadruple the tagging",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "cyber arms"
-  },
-  "Split": {
-    "Image": "rbxassetid://102455348215066",
-    "Description": "don't get on my bad side",
-    "Rarity": "Legendary",
-    "DisplayName": "split"
-  },
-  "package": {
-    "Image": "rbxassetid://17599622925",
-    "Description": "ever visit the mall of robloxia?",
-    "Rarity": "Uncommon",
-    "DisplayName": "package giver"
-  },
-  "simplicity": {
-    "Image": "rbxassetid://17580746343",
-    "Description": "minimalist design",
-    "Rarity": "Rare",
-    "Variants": {
-      "Semi Simplicity": {
-        "Image": "rbxassetid://17616225032",
-        "Description": "now with notches",
-        "DisplayName": "semi simplicity"
-      }
-    },
-    "DisplayName": "simplicity"
-  },
-  "untanieled": {
-    "Image": "rbxassetid://17590328425",
-    "Description": "the infamouser",
-    "Price": 0,
-    "Rarity": "Special",
-    "DisplayName": "untanieled"
-  },
-  "SuperTagger": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://82573960861069",
-    "Description": "i have the sudden urge to farm",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "super tagger"
-  },
-  "Hallows2024_Skeleton": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows skeleton"
-  },
-  "theworm": {
-    "Description": "im just wormin' around",
-    "Price": 0,
-    "Author": "the worm",
-    "AdminOnly": true,
-    "DisplayName": "the worm™",
-    "Image": "rbxassetid://17580766134",
-    "Variants": {
-      "The Grub": {
-        "Image": "rbxassetid://17615864998",
-        "Description": "my second greatest creation",
-        "DisplayName": "the grub™"
+    "AprilFools_Blockhead": {
+      "Description": "I... am It.",
+      "DisplayName": "blockhead",
+      "Image": "rbxassetid://116237959113814",
+      "Order": 226,
+      "OverwriteRoleOutfits": {
+        "BBomb": "AprilFools_Blockhead_Bomb",
+        "Bomb": "AprilFools_Blockhead_Bomb"
       },
-      "Round Worm": {
-        "Image": "rbxassetid://17663761950",
-        "Description": "this is like equivalent to apple releasing a new phone",
-        "DisplayName": "roundworm™"
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Bob": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "failed clone of bill",
+      "DisplayName": "bob",
+      "Image": "rbxassetid://140537729183176",
+      "Order": 223,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_CakeOutfit": {
+      "Description": "those who know",
+      "DisplayName": "cake",
+      "Image": "rbxassetid://121305884638732",
+      "Order": 221,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Candi": {
+      "Description": "sweet like candy!",
+      "DisplayName": "candi",
+      "Image": "rbxassetid://112167723948888",
+      "Order": 273,
+      "Price": 1000,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Dynamic": {
+      "Description": "NOW we're classic",
+      "DisplayName": "dynamic",
+      "Image": "rbxassetid://105868675164722",
+      "Order": 222,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_FriendBall": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "It's the Friend Man!",
+      "DisplayName": "friend man",
+      "Image": "rbxassetid://118644409666821",
+      "Order": 225,
+      "Rarity": "Transcendental"
+    },
+    "AprilFools_Opaque": {
+      "Description": "comp players loathe him",
+      "DisplayName": "opaque",
+      "Image": "rbxassetid://75480459075581",
+      "Order": 224,
+      "Rarity": "Transcendental",
+      "Variants": {
+        "sharp": {
+          "Description": "comp players sharp",
+          "DisplayName": "sharp",
+          "Image": "rbxassetid://75480459075581",
+          "Rarity": "Transcendental"
+        }
       }
     },
-    "Rarity": "Admin"
-  },
-  "bobby": {
-    "Rarity": "CICollab",
-    "Image": "rbxassetid://108805651682269",
-    "Description": "this shield is killing my back",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "bobby"
-  },
-  "ClownUTG": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://76894470385324",
-    "Description": "honk honk",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "clown"
-  },
-  "chemist": {
-    "Description": "test",
-    "Author": "nixybelle",
-    "AdminOnly": true,
-    "DisplayName": "chemist",
-    "Image": "rbxassetid://135645851118660",
-    "Rarity": "Epic",
-    "AuthorsNew": "229590000"
-  },
-  "silverfit": {
-    "Image": "rbxassetid://17599312072",
-    "Description": "Check out Blox Hunt, Dragon Rage, and more!",
-    "Rarity": "Epic",
-    "DisplayName": "silver fit"
-  },
-  "Hallows2024_SmileDog": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows smile dog"
-  },
-  "markiplier": {
-    "Image": "rbxassetid://1739858881",
-    "Description": "hello everybody",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "markiplier"
-  },
-  "TrackRunner": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://17713547536",
-    "Description": "she a runner she a trackstar",
-    "Author": "maplazalea & shaddinaround",
-    "AuthorsNew": [
-      "195818320",
-      "179214622"
-    ],
-    "DisplayName": "track runner"
-  },
-  "god": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "do NOT put this in the hands of the public",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "god"
-  },
-  "BlueWizard": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://104538443056211",
-    "Description": "strength will only take you so far",
-    "Author": "BlueGuyDev11231",
-    "AuthorsNew": "932753232",
-    "DisplayName": "battle mage"
-  },
-  "cola": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://109554296652420",
-    "Description": "are you thirsty?",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "cola"
-  },
-  "Pal": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://118091828780969",
-    "Description": "choose your character",
-    "Author": "BimmyTheChimney",
-    "AuthorsNew": "7964571057",
-    "DisplayName": "pal"
-  },
-  "CasualFit": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://87223537770551",
-    "Description": "i'm just a casual guy",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "casual fit"
-  },
-  "StarWarrior": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://121573110687514",
-    "Description": "it's a shooting star, make a wish!",
-    "Author": "Eef_x3",
-    "AuthorsNew": "177714903",
-    "DisplayName": "star warrior"
-  },
-  "painter_outfit": {
-    "Description": "how do u paint idk why im here LOL",
-    "Author": "SnowyCrest",
-    "DisplayName": "painter",
-    "Image": "rbxassetid://18976566207",
-    "Exclude": true,
-    "Rarity": "Mythic",
-    "AuthorsNew": "687076701"
-  },
-  "garfield": {
-    "Image": "rbxassetid://17580699919",
-    "Description": "the best boy!",
-    "Rarity": "Uncommon",
-    "Variants": {
-      "Reggie": {
-        "LayoutOrder": 1,
-        "Image": "rbxassetid://17581451755",
-        "Description": "reginald",
-        "DisplayName": "reggie"
-      },
-      "Tourist": {
-        "LayoutOrder": 99,
-        "Image": "rbxassetid://17615695818",
-        "Description": "wish you were here!",
-        "DisplayName": "tourist"
+    "AprilFools_Rock": {
+      "Description": "🗿",
+      "DisplayName": "rock",
+      "Image": "rbxassetid://97215158809159",
+      "Order": 274,
+      "Price": 1000,
+      "Rarity": "Transcendental"
+    },
+    "Astronaut": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "there's a starman",
+      "DisplayName": "astronaut",
+      "Exclude": true,
+      "Image": "rbxassetid://18868881503",
+      "Order": 62,
+      "Price": 0,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "AstronautHalf": {
+          "Description": "OHHHH HE DEAD",
+          "DisplayName": "astronaut (open helmet)",
+          "Image": "rbxassetid://18868882900"
+        }
       }
     },
-    "DisplayName": "garfield"
-  },
-  "PeanutButterJelly": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18763673427",
-    "Description": "there he go there he go there he go there he go",
-    "Author": "Stevonthy",
-    "AuthorsNew": "254059916",
-    "DisplayName": "pb&j"
-  },
-  "TaggerDrone": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://122272109562996",
-    "Description": "Just A Friendly Neighborhood Corporate Tagger Bot",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "tagger drone"
-  },
-  "guest": {
-    "Image": "rbxassetid://17581016291",
-    "Description": "make a free account to change how you look!",
-    "Rarity": "Epic",
-    "DisplayName": "guest"
-  },
-  "show host": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://125917979217953",
-    "Description": "WHOOOOAAAAA MAMA HEY WHAT THE WHAT THE...",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "show host"
-  },
-  "Janitor": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://18771492464",
-    "Description": "im moppin 'ere",
-    "Author": "ChandelureBoi & Niclekk",
-    "AuthorsNew": [
-      "1632374261",
-      "724254153"
-    ],
-    "DisplayName": "janitor"
-  },
-  "THEBLOXER": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://128250763905061",
-    "Description": "nowhere left to run",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "the bloxler"
-  },
-  "gorilla": {
-    "Image": "rbxassetid://85699219864295",
-    "Description": "shoutout",
-    "Rarity": "Special",
-    "DisplayName": "gorilla"
-  },
-  "Nutcracker": {
-    "Rarity": "Holiday2024",
-    "Image": "rbxassetid://81539401661594",
-    "Description": "im allergic to peanuts",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "Nutcracker"
-  },
-  "Knight": {
-    "Description": "LEEEEEROOOOOOOOOOY JENKIIIIINNNS",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
-    "Variants": {
-      "PearlescantKnight": {
-        "Image": "rbxassetid://18769075193",
-        "Description": "shiny! don't touch, please",
-        "DisplayName": "pearlescant knight"
+    "BILL": {
+      "Author": "maplazalea and shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "im beautiful and i know it",
+      "DisplayName": "bill",
+      "Image": "rbxassetid://129279366688453",
+      "Order": 124,
+      "Rarity": "Legendary",
+      "Variants": {
+        "bill": {
+          "Description": "i dont like this",
+          "DisplayName": "bill",
+          "Image": "rbxassetid://129279366688453"
+        },
+        "bill_handsome": {
+          "Description": "i dont like this",
+          "DisplayName": "bill but handsome",
+          "Image": "rbxassetid://103970387916595"
+        }
       }
     },
-    "DisplayName": "knight",
-    "LikeAndGroup": true,
-    "Image": "rbxassetid://18309579270",
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "nightguard": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://116287517793946",
-    "Description": "it be the nightguard",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "nightguard"
-  },
-  "GhostMod": {
-    "Image": "rbxassetid://17601053684",
-    "Description": "moderator",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "ghost mod"
-  },
-  "WINSTON": {
-    "Description": "do you wanna build a snowman?",
-    "Author": "00MF00",
-    "DisplayName": "winston",
-    "Image": "rbxassetid://114789370078148",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "721993047"
-  },
-  "player": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://71865691519473",
-    "Description": "I'VE NEVER PLAYED THESE GAMES BEFORE!?",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "player"
-  },
-  "Mimic": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://121669657587452",
-    "Description": "this one elf girl thinks i'm a real chest",
-    "Author": "8_Xewu27",
-    "AuthorsNew": "2471826222",
-    "DisplayName": "mimic"
-  },
-  "Gameblox": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18627053960",
-    "Description": "pls dont sue us",
-    "Author": "TO0N3D",
-    "AuthorsNew": "759807422",
-    "DisplayName": "gameblox"
-  },
-  "KillDroid": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://84524402332805",
-    "Description": "Timmy Must Pay...",
-    "Author": "Squistic",
-    "AuthorsNew": "229590000",
-    "DisplayName": "killdroid"
-  },
-  "Wellington": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "(you shouldn't have this lol)",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "wellington"
-  },
-  "ToyNico": {
-    "Image": "rbxassetid://17590581201",
-    "Description": "its him",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "toy Nicolai"
-  },
-  "AngelGoddessStaffless": {
-    "Description": "goddess of light",
-    "Author": "GlaresOfChaos",
-    "Variants": {
-      "AngelGoddess": {
-        "Image": "rbxassetid://103577096636383",
-        "Description": "goddess of light",
-        "Rarity": "Outrageous",
-        "DisplayName": "angel goddess (staff)"
+    "Banana": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "where he at where he at where he at where he at",
+      "DisplayName": "banana",
+      "Image": "rbxassetid://18763563184",
+      "Order": 59,
+      "Rarity": "Outrageous"
+    },
+    "Bean": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i need a shower",
+      "DisplayName": "ms. bean",
+      "Image": "rbxassetid://122856836607258",
+      "Order": 100,
+      "Rarity": "Epic"
+    },
+    "BigShot": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "BIG, BIG, [[BIGGER AND BETTER THAN EVER]]",
+      "DisplayName": "BIG SHOT",
+      "Image": "rbxassetid://79182167213614",
+      "Order": 123,
+      "Rarity": "Legendary"
+    },
+    "Blazing": {
+      "AdminOnly": true,
+      "Description": "le aura",
+      "DisplayName": "blazing",
+      "Image": "rbxassetid://17590581201",
+      "Order": 171,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "Bloxxer": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "WE TAKE THESEEE WE SWEEEEEEP",
+      "DisplayName": "bloxxer",
+      "Image": "rbxassetid://18760981131",
+      "Order": 58,
+      "Rarity": "Legendary"
+    },
+    "BlueWizard": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "strength will only take you so far",
+      "DisplayName": "battle mage",
+      "Image": "rbxassetid://104538443056211",
+      "Order": 204,
+      "Rarity": "Outrageous"
+    },
+    "Bomb Plush": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "untitled bomb merch game",
+      "DisplayName": "bomb plush",
+      "Image": "rbxassetid://81629519124063",
+      "Order": 258,
+      "Rarity": "Holiday2025"
+    },
+    "Bounder": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "from playgrounds to the battlefield",
+      "DisplayName": "bounder",
+      "Image": "rbxassetid://94259860935344",
+      "Order": 243,
+      "Rarity": "Legendary"
+    },
+    "Brick": {
+      "Description": "bricks brah",
+      "DisplayName": "brick man",
+      "Image": "rbxassetid://17598826609",
+      "Order": 52,
+      "Rarity": "Uncommon"
+    },
+    "BrickBuilder": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "plong plong plong boom plong plong click",
+      "DisplayName": "brick builder",
+      "Image": "rbxassetid://17859344695",
+      "Order": 6,
+      "Rarity": "Epic"
+    },
+    "Bulk": {
+      "AdminOnly": true,
+      "Author": "wip",
+      "AuthorsNew": "1207900452",
+      "Description": "bulk",
+      "DisplayName": "bulk",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 278,
+      "Rarity": "Admin"
+    },
+    "Bunny": {
+      "Author": "NicolaiXeno",
+      "Description": "wanted in 7 states",
+      "DisplayName": "bunny",
+      "Image": "rbxassetid://112347184275839",
+      "Order": 137,
+      "Rarity": "Outrageous"
+    },
+    "BunnyJammies": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "my eyesight has never been better",
+      "DisplayName": "bunny jammies",
+      "Image": "rbxassetid://139052653609828",
+      "Order": 209,
+      "Rarity": "Mythic"
+    },
+    "Buzzer": {
+      "Author": "Eef_X3",
+      "AuthorsNew": "177714903",
+      "Description": "bzzz!!!",
+      "DisplayName": "buzzer",
+      "Image": "rbxassetid://18771314471",
+      "LikeAndGroup": true,
+      "Order": 19,
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "CHEF": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i cooka da pizza",
+      "DisplayName": "chef",
+      "Image": "rbxassetid://85649573380893",
+      "Order": 94,
+      "Rarity": "Halloween2024"
+    },
+    "Candy Pranker": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "dude this outfit is so sticky",
+      "DisplayName": "the beast",
+      "Image": "rbxassetid://89266439363827",
+      "Order": 95,
+      "Rarity": "Halloween2024"
+    },
+    "CandyCadet": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sometimes i use the candy cane as a back scratcher",
+      "DisplayName": "candy cadet",
+      "Image": "rbxassetid://133506514652066",
+      "Order": 115,
+      "Rarity": "Holiday2024"
+    },
+    "CanyonConstable": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "hawyee",
+      "DisplayName": "canyon constable",
+      "Image": "rbxassetid://17859344476",
+      "Order": 5,
+      "Rarity": "Legendary"
+    },
+    "Cardiobunny": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "murderous tendencies out the wazoo",
+      "DisplayName": "cardiobunny",
+      "Image": "rbxassetid://18312589833",
+      "Order": 17,
+      "Rarity": "Mythic"
+    },
+    "CasualFit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i'm just a casual guy",
+      "DisplayName": "casual fit",
+      "Image": "rbxassetid://87223537770551",
+      "Order": 119,
+      "Rarity": "Mythic"
+    },
+    "Chance Taker": {
+      "AdminOnly": true,
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "test",
+      "DisplayName": "chance taker",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 256,
+      "Rarity": "Epic"
+    },
+    "Chicken": {
+      "Description": "please dont tell me this thing makes the noise",
+      "DisplayName": "chicken",
+      "Image": "rbxassetid://17636885833",
+      "Order": 12,
+      "Rarity": "Legendary"
+    },
+    "ChickenBucket": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "a bucket of chicken",
+      "DisplayName": "chicken bucket",
+      "Image": "rbxassetid://117455586699385",
+      "Order": 103,
+      "Rarity": "Mythic"
+    },
+    "Chocolate Vanguard": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sweet first. bite after",
+      "DisplayName": "chocolate vanguard",
+      "Image": "rbxassetid://82319077158540",
+      "Order": 232,
+      "Rarity": "Outrageous"
+    },
+    "Chroma": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "can you feel the light?",
+      "DisplayName": "chroma",
+      "Image": "rbxassetid://103168522114753",
+      "Order": 142,
+      "Rarity": "Outrageous"
+    },
+    "Clockwise": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "tick-tock",
+      "DisplayName": "clockwise",
+      "Image": "rbxassetid://140387725569242",
+      "Order": 109,
+      "Rarity": "Mythic"
+    },
+    "ClownUTG": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "honk honk",
+      "DisplayName": "clown",
+      "Image": "rbxassetid://76894470385324",
+      "Order": 140,
+      "Rarity": "Outrageous"
+    },
+    "Crossroader": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "upon the crossroad of pursuit and prey, the hunter's path is forged. seek ye those who do you wrong, for in the chase lies the truth",
+      "DisplayName": "crossroader",
+      "Image": "rbxassetid://18321825694",
+      "Order": 30,
+      "Rarity": "Outrageous"
+    },
+    "Crossroads": {
+      "AdminOnly": true,
+      "Description": "i really wanted to try this",
+      "DisplayName": "crossroads",
+      "Image": "rbxassetid://17599808283",
+      "Order": 162,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "CrownGlitcher": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i win solo-crown 100% of the time",
+      "DisplayName": "crown glitcher",
+      "Image": "rbxassetid://79370064763956",
+      "Order": 259,
+      "Rarity": "Legendary"
+    },
+    "Crusader": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "IS THIS WHO I LOST TO!",
+      "DisplayName": "crusader",
+      "Image": "rbxassetid://97861056287300",
+      "Order": 205,
+      "Rarity": "Outrageous"
+    },
+    "CuteWitch": {
+      "Author": "Stevonthy",
+      "AuthorsNew": "254059916",
+      "Description": "APPRENTICE WIIIIIITCH",
+      "DisplayName": "apprentice witch",
+      "Image": "rbxassetid://94978306211660",
+      "Order": 101,
+      "Rarity": "Legendary"
+    },
+    "CyberArms": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "quadruple the tagging",
+      "DisplayName": "cyber arms",
+      "Image": "rbxassetid://75226939821141",
+      "Order": 116,
+      "Rarity": "Mythic"
+    },
+    "DarkSlayer": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "omae wa mou shindeiru",
+      "DisplayName": "dark slayer",
+      "Image": "rbxassetid://114384621422941",
+      "Order": 113,
+      "Rarity": "Legendary"
+    },
+    "Delinquent": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "what ya looking at punk",
+      "DisplayName": "delinquent",
+      "Image": "rbxassetid://94397170995471",
+      "Order": 260,
+      "Rarity": "Legendary"
+    },
+    "Demo": {
+      "Author": "Squistic",
+      "AuthorsNew": "465782547",
+      "Description": "one twitch of potassium chloride",
+      "DisplayName": "demo",
+      "Image": "rbxassetid://18869465779",
+      "Order": 3,
+      "Rarity": "Epic"
+    },
+    "Demolitionist": {
+      "Author": "maplazalea",
+      "AuthorsNew": "195818320",
+      "Description": "my main goal is to blow up",
+      "DisplayName": "demolitionist",
+      "Image": "rbxassetid://18336010791",
+      "Order": 31,
+      "Rarity": "Mythic"
+    },
+    "Detective": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "You are: Detective",
+      "DisplayName": "detective",
+      "Image": "rbxassetid://18309980307",
+      "Order": 14,
+      "Rarity": "Mythic"
+    },
+    "DevilHunter": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "this party's getting crazy, let's rock!",
+      "DisplayName": "devil hunter",
+      "Exclude": true,
+      "Image": "rbxassetid://17859345636",
+      "Order": 2,
+      "Rarity": "Epic"
+    },
+    "Doll": {
+      "Author": "sillybilly",
+      "AuthorsNew": "196578139",
+      "Description": "uncanny",
+      "DisplayName": "doll",
+      "Image": "rbxassetid://108319725726962",
+      "Order": 267,
+      "Rarity": "Rare"
+    },
+    "Doors_EGOnesieOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i am suddenly fluent in spanish",
+      "DisplayName": "goblino onesie",
+      "Image": "rbxassetid://71217492475174",
+      "Order": 174,
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_FigureOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "dude my sense of hearing is amazing",
+      "DisplayName": "figure",
+      "Image": "rbxassetid://133498353798339",
+      "Order": 175,
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_SeekOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "all encompassing",
+      "DisplayName": "seeked",
+      "Image": "rbxassetid://98155438682223",
+      "Order": 176,
+      "Rarity": "DoorsCollab"
+    },
+    "Doors_SeekuChanOutfit": {
+      "Author": "verticoz & nicolaixeno",
+      "Description": "what is this bro",
+      "DisplayName": "seek-u-chan",
+      "Image": "rbxassetid://71908824143353",
+      "Order": 177,
+      "Rarity": "DoorsCollab"
+    },
+    "Dragonborn": {
+      "Author": "arcadeant & 8_Xewu27",
+      "AuthorsNew": "135133548",
+      "Description": "must have been the wind",
+      "DisplayName": "dragonborn",
+      "Image": "rbxassetid://106553278879680",
+      "Order": 215,
+      "Rarity": "Epic"
+    },
+    "Drakobloxxer": {
+      "Author": "ChandelureBoi and Eef_X3 ",
+      "AuthorsNew": [
+        "1632374261",
+        "177714903"
+      ],
+      "Description": "YOU MUST DIEEEE",
+      "DisplayName": "DRAKOBLOXXER",
+      "Image": "rbxassetid://129697909721570",
+      "Order": 121,
+      "Rarity": "Epic"
+    },
+    "Duck": {
+      "Author": "NicolaiXeno & BaskingBlaze",
+      "Description": "lets tag!",
+      "DisplayName": "duck",
+      "Image": "rbxassetid://118889516540139",
+      "Order": 136,
+      "Rarity": "Outrageous"
+    },
+    "DustDevil": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "do you feel lucky... bloxxer?",
+      "DisplayName": "dust devil",
+      "Image": "rbxassetid://17859344884",
+      "Order": 22,
+      "Rarity": "Outrageous"
+    },
+    "Elf": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i like maple syrup with my spaghetti",
+      "DisplayName": "elf",
+      "Image": "rbxassetid://106083769192851",
+      "Order": 114,
+      "Rarity": "Holiday2024"
+    },
+    "Elf Warrior": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the hero of every timeline",
+      "DisplayName": "elf warrior",
+      "Image": "rbxassetid://100626466467072",
+      "Order": 244,
+      "Rarity": "Legendary"
+    },
+    "Emperor Sinister": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "trick? no. just terror.",
+      "DisplayName": "emperor sinister",
+      "Image": "rbxassetid://71927210047232",
+      "Order": 235,
+      "Rarity": "Legendary"
+    },
+    "Engineer": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i built that",
+      "DisplayName": "engie",
+      "Image": "rbxassetid://18627236956",
+      "Order": 56,
+      "Rarity": "Mythic"
+    },
+    "FallenAngel": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "half angel / half demon / cool / rich / raised by wolves / has powers / anxious / depressed",
+      "DisplayName": "fallen angel",
+      "Image": "rbxassetid://131634678146634",
+      "Order": 269,
+      "Rarity": "Outrageous"
+    },
+    "FemGuest": {
+      "Author": "BimmyTheChimney",
+      "AuthorsNew": "7964571057",
+      "Description": "make a free account to change how you look!",
+      "DisplayName": "femguest",
+      "Image": "rbxassetid://72673117307860",
+      "Order": 229,
+      "Rarity": "Epic"
+    },
+    "FishSkin": {
+      "Author": "The_Basket",
+      "AuthorsNew": "50918109",
+      "Description": "YOU KNOW WHAT THAT MEANS!",
+      "DisplayName": "fish",
+      "Image": "rbxassetid://129143482122700",
+      "Order": 266,
+      "Rarity": "Mythic"
+    },
+    "Fishermen": {
+      "Author": "Squistic",
+      "AuthorsNew": "465782547",
+      "Description": "dude i got this amazing idea for a game",
+      "DisplayName": "fisherman",
+      "Image": "rbxassetid://95185992451072",
+      "Order": 131,
+      "Rarity": "Rare"
+    },
+    "Fortress Crasher": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "braver than you know",
+      "DisplayName": "fortress crasher",
+      "Image": "rbxassetid://94070469844969",
+      "Order": 242,
+      "Rarity": "Legendary"
+    },
+    "Fox": {
+      "Author": "NicolaiXeno",
+      "Description": "a good swashbuckler never steals!",
+      "DisplayName": "wolf",
+      "Image": "rbxassetid://138619706004272",
+      "Order": 138,
+      "Rarity": "Outrageous"
+    },
+    "Foxie": {
+      "Author": "BlueGuy",
+      "AuthorsNew": "932753232",
+      "Description": "silly fox",
+      "DisplayName": "foxie",
+      "Image": "rbxassetid://90636858267104",
+      "Order": 245,
+      "Rarity": "Epic"
+    },
+    "FrankMonster": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "FRANKENSTEIN IS THE GUY NOT THE MONSTER",
+      "DisplayName": "frank's monster",
+      "Exclude": true,
+      "Image": "rbxassetid://107371458089882",
+      "Order": 106,
+      "Rarity": "Outrageous"
+    },
+    "GHOUL": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "why high vault when i can just fly",
+      "DisplayName": "ghoul",
+      "Image": "rbxassetid://125244052961414",
+      "Order": 93,
+      "Rarity": "Halloween2024"
+    },
+    "Gameblox": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "pls dont sue us",
+      "DisplayName": "gameblox",
+      "Image": "rbxassetid://18627053960",
+      "Order": 55,
+      "Rarity": "Outrageous"
+    },
+    "GhostMod": {
+      "AdminOnly": true,
+      "Description": "moderator",
+      "DisplayName": "ghost mod",
+      "Image": "rbxassetid://17601053684",
+      "Order": 161,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "Ghoulface": {
+      "Author": "8_Xewu27",
+      "AuthorsNew": "2471826222",
+      "Description": "you hang up on me again, i'll tag you like a fish",
+      "DisplayName": "ghoulface",
+      "Exclude": true,
+      "Image": "rbxassetid://123178738448051",
+      "Order": 279,
+      "Rarity": "HalloweenBundle"
+    },
+    "Gifted": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "all i want for christmas is u",
+      "DisplayName": "gifted",
+      "Exclude": true,
+      "Image": "rbxassetid://73651602481442",
+      "Order": 125,
+      "Rarity": "Mythic"
+    },
+    "Guy": {
+      "Description": "see you soon",
+      "DisplayName": "guy",
+      "Exclude": true,
+      "Image": "rbxassetid://131052407030404",
+      "Order": 202,
+      "Rarity": "Outrageous"
+    },
+    "Hallows2024_Crown": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows crown",
+      "Image": "rbxassetid://18307772546",
+      "Order": 180,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_EyelessJack": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows eyeless jack",
+      "Image": "rbxassetid://18307772546",
+      "Order": 184,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Headless": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows headless",
+      "Image": "rbxassetid://18307772546",
+      "Order": 182,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Jason": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows jason",
+      "Image": "rbxassetid://18307772546",
+      "Order": 186,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_JeffTheKiller": {
+      "Description": "YOU GUYS! WE FOUND THE ORIGINAL!",
+      "DisplayName": "jeff",
+      "Image": "rbxassetid://128300680212360",
+      "LikeAndGroup": true,
+      "Order": 183,
+      "Price": 0,
+      "Rarity": "Legendary"
+    },
+    "Hallows2024_Saint": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows saint",
+      "Image": "rbxassetid://18307772546",
+      "Order": 189,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Skeleton": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows skeleton",
+      "Image": "rbxassetid://18307772546",
+      "Order": 188,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_Slenderman": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows slenderman",
+      "Image": "rbxassetid://18307772546",
+      "Order": 187,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_SmileDog": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows smile dog",
+      "Image": "rbxassetid://18307772546",
+      "Order": 185,
+      "Rarity": "Admin"
+    },
+    "Hallows2024_WitchHat": {
+      "AdminOnly": true,
+      "Description": "ill figure out a way to hide these eventually. SHHHH",
+      "DisplayName": "hallows witchhat",
+      "Image": "rbxassetid://18307772546",
+      "Order": 181,
+      "Rarity": "Admin"
+    },
+    "IGOR": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i can't stop you, i can't rock too",
+      "DisplayName": "igor",
+      "Image": "rbxassetid://80593746778633",
+      "Order": 200,
+      "Rarity": "Outrageous"
+    },
+    "InfectionOutfit": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "i see you!!!",
+      "DisplayName": "infection",
+      "Image": "rbxassetid://105356260077125",
+      "Order": 178,
+      "Rarity": "Mythic"
+    },
+    "ItsThump": {
+      "Description": "Wee toddler",
+      "DisplayName": "thump",
+      "Image": "rbxassetid://14606409728",
+      "Order": 220,
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "Janitor": {
+      "Author": "ChandelureBoi & Niclekk",
+      "AuthorsNew": [
+        "1632374261",
+        "724254153"
+      ],
+      "Description": "im moppin 'ere",
+      "DisplayName": "janitor",
+      "Image": "rbxassetid://18771492464",
+      "Order": 20,
+      "Rarity": "Epic"
+    },
+    "Jester": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i'm turning into jester!!!!",
+      "DisplayName": "jester",
+      "Image": "rbxassetid://90068073267489",
+      "Order": 111,
+      "Rarity": "Mythic"
+    },
+    "KORE": {
+      "Description": "we have korblox at home",
+      "DisplayName": "kore",
+      "Image": "rbxassetid://135944590608710",
+      "Order": 193,
+      "Rarity": "Epic"
+    },
+    "KillDroid": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "Timmy Must Pay...",
+      "DisplayName": "killdroid",
+      "Image": "rbxassetid://84524402332805",
+      "Order": 261,
+      "Rarity": "Mythic"
+    },
+    "Kimono": {
+      "Author": "TO0N3D",
+      "AuthorsNew": "759807422",
+      "Description": "bricks brah",
+      "DisplayName": "kimono",
+      "Image": "rbxassetid://106063197994396",
+      "Order": 53,
+      "Rarity": "Legendary"
+    },
+    "King": {
+      "AdminOnly": true,
+      "Description": "shoutout to combat initiation (you shouldn't have this lol)",
+      "DisplayName": "king",
+      "Image": "rbxassetid://18307772546",
+      "Order": 179,
+      "Rarity": "Special"
+    },
+    "KingWin": {
+      "AdminOnly": true,
+      "Description": "whuh",
+      "DisplayName": "king (winner)",
+      "Image": "rbxassetid://18307772546",
+      "Order": 190,
+      "Rarity": "Special"
+    },
+    "Kitty": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "sweet, sharp, and ready for duty",
+      "DisplayName": "kitty",
+      "Image": "rbxassetid://76311030218641",
+      "Order": 231,
+      "Rarity": "Outrageous"
+    },
+    "Knight": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "LEEEEEROOOOOOOOOOY JENKIIIIINNNS",
+      "DisplayName": "knight",
+      "Image": "rbxassetid://18309579270",
+      "LikeAndGroup": true,
+      "Order": 13,
+      "Price": 0,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "PearlescantKnight": {
+          "Description": "shiny! don't touch, please",
+          "DisplayName": "pearlescant knight",
+          "Image": "rbxassetid://18769075193"
+        }
       }
     },
-    "DisplayName": "angel goddess",
-    "Image": "rbxassetid://103577096636383",
-    "Rarity": "Outrageous",
-    "AuthorsNew": "320935834"
-  },
-  "Cardiobunny": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://18312589833",
-    "Description": "murderous tendencies out the wazoo",
-    "Author": "shinonWasTaken & 23sanx",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ],
-    "DisplayName": "cardiobunny"
-  },
-  "Samurai": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://136640068908045",
-    "Description": "the strongest of his era",
-    "Author": "Squistic",
-    "AuthorsNew": "229590000",
-    "DisplayName": "samurai"
-  },
-  "bear": {
-    "Image": "rbxassetid://18764066012",
-    "Description": "dude hes from that game",
-    "Rarity": "Outrageous",
-    "DisplayName": "bear"
-  },
-  "punk": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://136157793938499",
-    "Description": "i used to hunt vampires",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "punk"
-  },
-  "AngelDuster": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://136301637456460",
-    "Description": "look at my luscious locks",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "angel duster"
-  },
-  "Delinquent": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://94397170995471",
-    "Description": "what ya looking at punk",
-    "Author": "Squistic",
-    "AuthorsNew": "229590000",
-    "DisplayName": "delinquent"
-  },
-  "Plumber": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://70496204530522",
-    "Description": "mamma mia!",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "plumber"
-  },
-  "Hallows2024_WitchHat": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows witchhat"
-  },
-  "Bounder": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://94259860935344",
-    "Description": "from playgrounds to the battlefield",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "bounder"
-  },
-  "Clockwise": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://140387725569242",
-    "Description": "tick-tock",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "clockwise"
-  },
-  "outline": {
-    "Image": "rbxassetid://17598799271",
-    "Description": "dude I can't tell if he has ntb or not this sucks",
-    "Rarity": "Legendary",
-    "DisplayName": "outline"
-  },
-  "glassblower": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://73232748278350",
-    "Description": "the last glass bender",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "glassblower"
-  },
-  "Roswell": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://17863914821",
-    "Description": "nothing happened in 1947",
-    "Author": "uglyburger0",
-    "AuthorsNew": "22718068",
-    "DisplayName": "roswell"
-  },
-  "boss zombie": {
-    "Image": "rbxassetid://17580113724",
-    "Description": "holy",
-    "Rarity": "Legendary",
-    "DisplayName": "boss zombie"
-  },
-  "Truck": {
-    "Description": "how do you type out the transformers noise",
-    "Price": 25000,
-    "Author": "ck7608",
-    "AdminOnly": true,
-    "DisplayName": "truck",
-    "Image": "rbxassetid://18628306440",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "678190017"
-  },
-  "CanyonConstable": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://17859344476",
-    "Description": "hawyee",
-    "Author": "snowycrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "canyon constable"
-  },
-  "FishSkin": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://129143482122700",
-    "Description": "YOU KNOW WHAT THAT MEANS!",
-    "Author": "The_Basket",
-    "AuthorsNew": "50918109",
-    "DisplayName": "fish"
-  },
-  "oh god": {
-    "Description": "Oh",
-    "Author": "crabfish",
-    "DisplayName": "oh",
-    "Image": "rbxassetid://17598858545",
-    "Exclude": true,
-    "Rarity": "Legendary",
-    "AuthorsNew": "135115672"
-  },
-  "AprilFools_Blockhead": {
-    "Image": "rbxassetid://116237959113814",
-    "Description": "I... am It.",
-    "Rarity": "Transcendental",
-    "OverwriteRoleOutfits": {
-      "BBomb": "AprilFools_Blockhead_Bomb",
-      "Bomb": "AprilFools_Blockhead_Bomb"
-    },
-    "DisplayName": "blockhead"
-  },
-  "PixelBunny": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://117227457460509",
-    "Description": "the bite of...",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "pixel bunny"
-  },
-  "trash": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://139047280416311",
-    "Description": "what is it doing?",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "trash"
-  },
-  "AnActualCar": {
-    "Image": "rbxassetid://17599471688",
-    "Description": "literally just a car",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "a car"
-  },
-  "GHOUL": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://125244052961414",
-    "Description": "why high vault when i can just fly",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "ghoul"
-  },
-  "Runner Plush": {
-    "Rarity": "Holiday2025",
-    "Image": "rbxassetid://111262054338170",
-    "Description": "untitled merch game",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "runner plush"
-  },
-  "farmer": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://96053665485058",
-    "Description": "he had a farm",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "farmer"
-  },
-  "Crusader": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://97861056287300",
-    "Description": "IS THIS WHO I LOST TO!",
-    "Author": "BlueGuyDev11231",
-    "AuthorsNew": "932753232",
-    "DisplayName": "crusader"
-  },
-  "climber": {
-    "Description": "i rise up again",
-    "Author": "SnowyCrest",
-    "DisplayName": "climber",
-    "Image": "rbxassetid://139378574476492",
-    "Exclude": true,
-    "Rarity": "Legendary",
-    "AuthorsNew": "687076701"
-  },
-  "WITCH": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://100348995088653",
-    "Description": "WIIIIITCH",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "elder witch"
-  },
-  "Slim": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://109332746667535",
-    "Description": "collect them",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "slim man"
-  },
-  "businessman": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://77473283823941",
-    "Description": "business is boomin!",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "businessman"
-  },
-  "Foxie": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://90636858267104",
-    "Description": "silly fox",
-    "Author": "BlueGuy",
-    "AuthorsNew": "932753232",
-    "DisplayName": "foxie"
-  },
-  "Buzzer": {
-    "Description": "bzzz!!!",
-    "Price": 0,
-    "Author": "Eef_X3",
-    "DisplayName": "buzzer",
-    "LikeAndGroup": true,
-    "Image": "rbxassetid://18771314471",
-    "Rarity": "Outrageous",
-    "AuthorsNew": "177714903"
-  },
-  "thundxr": {
-    "Image": "rbxassetid://17600151726",
-    "Description": "hi ray",
-    "Price": 0,
-    "Rarity": "Special",
-    "DisplayName": "thundxr"
-  },
-  "classicZombie": {
-    "Image": "rbxassetid://17580943639",
-    "Description": "braiiinz",
-    "Rarity": "Common",
-    "DisplayName": "zombie"
-  },
-  "classic": {
-    "Image": "rbxassetid://17598759531",
-    "Description": "back to 2008",
-    "Rarity": "Common",
-    "Variants": {
-      "template": {
-        "Image": "rbxassetid://17599770276",
-        "Description": "shoutout my boy Dummy",
-        "Price": 0,
-        "Rarity": "",
-        "DisplayName": "template"
+    "KombatNinja": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "GET OVER HERE!",
+      "DisplayName": "kombatant",
+      "Image": "rbxassetid://123933910818562",
+      "Order": 271,
+      "Rarity": "Epic",
+      "Variants": {
+        "Kombat Ninja No Hood": {
+          "Description": "GET OVER HERE!",
+          "DisplayName": "Kombatant (hoodless)",
+          "Image": "rbxassetid://123933910818562",
+          "Rarity": "Epic"
+        }
       }
     },
-    "DisplayName": "classic"
-  },
-  "AprilFools_Dynamic": {
-    "Image": "rbxassetid://105868675164722",
-    "Description": "NOW we're classic",
-    "Rarity": "Transcendental",
-    "DisplayName": "dynamic"
-  },
-  "StarGuardian": {
-    "Rarity": "Admin",
-    "Image": "rbxassetid://90068073267489",
-    "Description": "wip idk",
-    "Author": "Eef_x3",
-    "AuthorsNew": "177714903",
-    "DisplayName": "star guardian"
-  },
-  "Elf Warrior": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://100626466467072",
-    "Description": "the hero of every timeline",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "elf warrior"
-  },
-  "chef": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://85890353747017 ",
-    "Description": "anyone can cookL",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "meatball"
-  },
-  "Nightstitch": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://83139212250841",
-    "Description": "the midnight thread tying fear to beauty",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "nightstitch"
-  },
-  "mushroom": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://81881502356314 ",
-    "Description": "its a mushroom",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "mushroom"
-  },
-  "Snowman": {
-    "Rarity": "Holiday2024",
-    "Image": "rbxassetid://104959605588933",
-    "Description": "did that just move?",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "snowman"
-  },
-  "ew": {
-    "Image": "rbxassetid://17580852557",
-    "Description": "idek what this is",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "ew"
-  },
-  "AprilFools_Rock": {
-    "Image": "rbxassetid://97215158809159",
-    "Description": "🗿",
-    "Price": 1000,
-    "Rarity": "Transcendental",
-    "DisplayName": "rock"
-  },
-  "Doors_FigureOutfit": {
-    "Rarity": "DoorsCollab",
-    "Image": "rbxassetid://133498353798339",
-    "Description": "dude my sense of hearing is amazing",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "figure"
-  },
-  "AprilFools_FriendBall": {
-    "AuthorsNew": "153586043",
-    "Image": "rbxassetid://118644409666821",
-    "Description": "It's the Friend Man!",
-    "Author": "verticoz",
-    "Rarity": "Transcendental",
-    "DisplayName": "friend man"
-  },
-  "Mark": {
-    "Rarity": "CICollab",
-    "Image": "rbxassetid://87153017013139",
-    "Description": "i spy with my little eye",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "mark"
-  },
-  "Detective": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://18309980307",
-    "Description": "You are: Detective",
-    "Author": "shinonWasTaken & 23sanx",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ],
-    "DisplayName": "detective"
-  },
-  "AprilFools_CakeOutfit": {
-    "Image": "rbxassetid://121305884638732",
-    "Description": "those who know",
-    "Rarity": "Transcendental",
-    "DisplayName": "cake"
-  },
-  "ItsThump": {
-    "Image": "rbxassetid://14606409728",
-    "Description": "Wee toddler",
-    "Price": 0,
-    "Rarity": "Special",
-    "DisplayName": "thump"
-  },
-  "Slenderman": {
-    "Image": "rbxassetid://18823365296",
-    "Description": "Collect my pages",
-    "Rarity": "TBA",
-    "AdminOnly": true,
-    "DisplayName": "slenderman"
-  },
-  "browncoat": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://75324262176418",
-    "Description": "brains...",
-    "Author": "ChandelureBoi & Niclekk",
-    "AuthorsNew": [
-      "1632374261",
-      "724254153"
-    ],
-    "DisplayName": "browncoat"
-  },
-  "paralysis": {
-    "Description": "Help",
-    "Rarity": "Rare",
-    "DisplayName": "paralysis"
-  },
-  "KombatNinja": {
-    "Description": "GET OVER HERE!",
-    "Author": "arcadeant",
-    "Variants": {
-      "Kombat Ninja No Hood": {
-        "Image": "rbxassetid://123933910818562",
-        "Description": "GET OVER HERE!",
-        "Rarity": "Epic",
-        "DisplayName": "Kombatant (hoodless)"
+    "LastStander": {
+      "AdminOnly": true,
+      "Description": "always the last one standing",
+      "DisplayName": "last stander",
+      "Exclude": true,
+      "Image": "rbxassetid://139854766358175",
+      "Order": 195,
+      "Rarity": "Admin"
+    },
+    "Leprechaun": {
+      "Author": "BlueGuyDev11231",
+      "AuthorsNew": "932753232",
+      "Description": "every coin you see is mine",
+      "DisplayName": "leprechaun",
+      "Image": "rbxassetid://103464654671517",
+      "Order": 203,
+      "Rarity": "Outrageous"
+    },
+    "Lifeguard": {
+      "AdminOnly": true,
+      "Author": "wip",
+      "AuthorsNew": "1207900452",
+      "Description": "lifeguard",
+      "DisplayName": "lifeguard",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 275,
+      "Rarity": "Admin"
+    },
+    "MELO": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "popipo",
+      "DisplayName": "melo",
+      "Image": "rbxassetid://79393443861392",
+      "Order": 214,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "MESSYMELO": {
+          "Author": "GlaresOfChaos & NicolaiXeno",
+          "Description": "popipo",
+          "DisplayName": "messy hair melo",
+          "Image": "rbxassetid://81813503935517"
+        }
       }
     },
-    "DisplayName": "kombatant",
-    "Image": "rbxassetid://123933910818562",
-    "Rarity": "Epic",
-    "AuthorsNew": "135133548"
-  },
-  "Spy": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://80948809243368",
-    "Description": "Intruder Alert!, Red Tagger In The Base!",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "spy"
-  },
-  "Doll": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://108319725726962",
-    "Description": "uncanny",
-    "Author": "sillybilly",
-    "AuthorsNew": "196578139",
-    "DisplayName": "doll"
-  },
-  "Bomb Plush": {
-    "Rarity": "Holiday2025",
-    "Image": "rbxassetid://81629519124063",
-    "Description": "untitled bomb merch game",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "bomb plush"
-  },
-  "DarkSlayer": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://114384621422941",
-    "Description": "omae wa mou shindeiru",
-    "Author": "arcadeant",
-    "AuthorsNew": "135133548",
-    "DisplayName": "dark slayer"
-  },
-  "CrownGlitcher": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://79370064763956",
-    "Description": "i win solo-crown 100% of the time",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "crown glitcher"
-  },
-  "Bloxxer": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://18760981131",
-    "Description": "WE TAKE THESEEE WE SWEEEEEEP",
-    "Author": "TO0N3D",
-    "AuthorsNew": "759807422",
-    "DisplayName": "bloxxer"
-  },
-  "BrickBuilder": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://17859344695",
-    "Description": "plong plong plong boom plong plong click",
-    "Author": "snowycrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "brick builder"
-  },
-  "WheelChairMan": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://103558457613862",
-    "Description": "cant stop wont stop",
-    "Author": "pwnroast",
-    "AuthorsNew": "34598094",
-    "DisplayName": "ouch"
-  },
-  "Drakobloxxer": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://129697909721570",
-    "Description": "YOU MUST DIEEEE",
-    "Author": "ChandelureBoi and Eef_X3 ",
-    "AuthorsNew": [
-      "1632374261",
-      "177714903"
-    ],
-    "DisplayName": "DRAKOBLOXXER"
-  },
-  "ToonGuy": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://118963642219204",
-    "Description": "golden era",
-    "Author": "Dr_Radium",
-    "AuthorsNew": "1308015890",
-    "DisplayName": "toonguy"
-  },
-  "raver": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://100299010013166",
-    "Description": "party like it's 2010.",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "raver"
-  },
-  "Fox": {
-    "Image": "rbxassetid://138619706004272",
-    "Description": "a good swashbuckler never steals!",
-    "Author": "NicolaiXeno",
-    "Rarity": "Outrageous",
-    "DisplayName": "wolf"
-  },
-  "PUMPKIN": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://128210521315602",
-    "Description": "who stuck a knife in my face",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "pumpkin"
-  },
-  "monarch's guard": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://102132281205489",
-    "Description": "designed by @/c4ut10nz",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "monarch's guard"
-  },
-  "Skater": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://17859345636",
-    "Description": "utg update on the skatestation 2",
-    "Author": "arcadeant",
-    "AuthorsNew": "135133548",
-    "DisplayName": "skater"
-  },
-  "arsonist": {
-    "Description": "test",
-    "Author": "nixybelle",
-    "AdminOnly": true,
-    "DisplayName": "arsonist",
-    "Image": "rbxassetid://135645851118660",
-    "Rarity": "Epic",
-    "AuthorsNew": "229590000"
-  },
-  "IGOR": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://80593746778633",
-    "Description": "i can't stop you, i can't rock too",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "igor"
-  },
-  "The Bold Action Man": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://120729555446175",
-    "Description": "I've Got The Perfect Plan.",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "the bold action man"
-  },
-  "RavenReaper": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://17859345455",
-    "Description": "TAKE THE UNIVERSE AND GRIND IT DOWN TO THE FINEST POWDER AND SIEVE IT THROUGH THE FINEST SIEVE AND THEN SHOW ME ONE ATOM OF JUSTICE, ONE MOLECULE OF MERCY. AND YET YOU ACT AS IF THERE IS SOME IDEAL ORDER IN THE WORLD OR SOME RIGHTNESS IN THE UNIVERSE BY WHICH IT MAY BE JUDGED.",
-    "Author": "snowycrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "raven reaper"
-  },
-  "reefdefender": {
-    "Rarity": "Admin",
-    "Image": "rbxassetid://86622600980151",
-    "Description": "wip idk",
-    "Author": "ChandelureBoi",
-    "AuthorsNew": "1632374261",
-    "DisplayName": "reef defender"
-  },
-  "Soldier": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://118843484344960",
-    "Description": "If tagging is sure to result in victory, then you must fight. Sun Tzu said that.",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "soldier"
-  },
-  "dino": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://132571988618048",
-    "Description": "he loves you. you love him",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "dino"
-  },
-  "Mito": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://110809361921124",
-    "Description": "pretty on the surface. darker underneath",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "mito"
-  },
-  "King": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "shoutout to combat initiation (you shouldn't have this lol)",
-    "Rarity": "Special",
-    "AdminOnly": true,
-    "DisplayName": "king"
-  },
-  "pingus": {
-    "Image": "rbxassetid://17287694937",
-    "Description": "scourge.",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "pingus"
-  },
-  "StickerManiac": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://18307756841",
-    "Description": "they won't come off help",
-    "Author": "Xxshotgunfloodchamp1",
-    "AuthorsNew": "77098570",
-    "DisplayName": "sticker maniac"
-  },
-  "surfer": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://116062484195543",
-    "Description": "surf's up",
-    "Author": "nixybelle",
-    "AuthorsNew": "229590000",
-    "DisplayName": "surfer"
-  },
-  "FemGuest": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://72673117307860",
-    "Description": "make a free account to change how you look!",
-    "Author": "BimmyTheChimney",
-    "AuthorsNew": "7964571057",
-    "DisplayName": "femguest"
-  },
-  "Engineer": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://18627236956",
-    "Description": "i built that",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "engie"
-  },
-  "1x1x1x1": {
-    "Image": "rbxassetid://17580061485",
-    "Description": "d              ng.........you got owned...",
-    "Rarity": "Outrageous",
-    "DisplayName": "1x1x1x1"
-  },
-  "MELO": {
-    "Description": "popipo",
-    "Author": "GlaresOfChaos",
-    "Variants": {
-      "MESSYMELO": {
-        "Image": "rbxassetid://81813503935517",
-        "Description": "popipo",
-        "Author": "GlaresOfChaos & NicolaiXeno",
-        "DisplayName": "messy hair melo"
+    "Maid": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i lost a bet",
+      "DisplayName": "maid",
+      "Image": "rbxassetid://127372620913310",
+      "Order": 96,
+      "Rarity": "Legendary"
+    },
+    "Mark": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "i spy with my little eye",
+      "DisplayName": "mark",
+      "Image": "rbxassetid://87153017013139",
+      "Order": 145,
+      "Rarity": "CICollab"
+    },
+    "MeloBunny": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "popipo, but again",
+      "DisplayName": "melo bunny",
+      "Image": "rbxassetid://104755835076816",
+      "Order": 211,
+      "Rarity": "Outrageous"
+    },
+    "Mimic": {
+      "Author": "8_Xewu27",
+      "AuthorsNew": "2471826222",
+      "Description": "this one elf girl thinks i'm a real chest",
+      "DisplayName": "mimic",
+      "Image": "rbxassetid://121669657587452",
+      "Order": 117,
+      "Rarity": "Mythic"
+    },
+    "Mito": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "pretty on the surface. darker underneath",
+      "DisplayName": "mito",
+      "Image": "rbxassetid://110809361921124",
+      "Order": 234,
+      "Rarity": "Legendary"
+    },
+    "MonsterHouseOutfit": {
+      "Author": "RealDoctorLeaf",
+      "AuthorsNew": "3884336398",
+      "Description": "no trespassing!",
+      "DisplayName": "haunted house",
+      "Image": "rbxassetid://113722372778759",
+      "Order": 104,
+      "Rarity": "Halloween2024"
+    },
+    "MrRobot": {
+      "Description": "beep boop",
+      "DisplayName": "mr. robot",
+      "Image": "rbxassetid://17590371172",
+      "Order": 42,
+      "Rarity": "Legendary"
+    },
+    "Mummy": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "a cadaver",
+      "DisplayName": "mummy",
+      "Image": "rbxassetid://137890030934340",
+      "Order": 105,
+      "Rarity": "Halloween2024"
+    },
+    "Nightstitch": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the midnight thread tying fear to beauty",
+      "DisplayName": "nightstitch",
+      "Image": "rbxassetid://83139212250841",
+      "Order": 236,
+      "Rarity": "Mythic"
+    },
+    "Nutcracker": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "im allergic to peanuts",
+      "DisplayName": "Nutcracker",
+      "Image": "rbxassetid://81539401661594",
+      "Order": 118,
+      "Rarity": "Holiday2024"
+    },
+    "PRINCESS": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "WIP",
+      "DisplayName": "princess",
+      "Image": "rbxassetid://77704621905028",
+      "Order": 89,
+      "Rarity": "Halloween2024"
+    },
+    "PUMPKIN": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "who stuck a knife in my face",
+      "DisplayName": "pumpkin",
+      "Image": "rbxassetid://128210521315602",
+      "Order": 92,
+      "Rarity": "Halloween2024"
+    },
+    "Pal": {
+      "Author": "BimmyTheChimney",
+      "AuthorsNew": "7964571057",
+      "Description": "choose your character",
+      "DisplayName": "pal",
+      "Image": "rbxassetid://118091828780969",
+      "Order": 228,
+      "Rarity": "Rare"
+    },
+    "PeanutButterJelly": {
+      "Author": "Stevonthy",
+      "AuthorsNew": "254059916",
+      "Description": "there he go there he go there he go there he go",
+      "DisplayName": "pb&j",
+      "Image": "rbxassetid://18763673427",
+      "Order": 60,
+      "Rarity": "Outrageous"
+    },
+    "Pirate": {
+      "Description": "there's so many thieves in this sea",
+      "DisplayName": "pirate",
+      "Exclude": true,
+      "Image": "rbxassetid://118289245091461",
+      "Order": 194,
+      "Rarity": "Outrageous"
+    },
+    "PixelBunny": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "the bite of...",
+      "DisplayName": "pixel bunny",
+      "Image": "rbxassetid://117227457460509",
+      "Order": 213,
+      "Rarity": "Outrageous"
+    },
+    "PlagueDoctor": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "oh good heavens, it's worse than i thought.",
+      "DisplayName": "pestilent",
+      "Exclude": true,
+      "Image": "rbxassetid://18312522334",
+      "Order": 16,
+      "Rarity": "Outrageous"
+    },
+    "Plumber": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "mamma mia!",
+      "DisplayName": "plumber",
+      "Image": "rbxassetid://70496204530522",
+      "Order": 210,
+      "Rarity": "Mythic"
+    },
+    "Plushie": {
+      "Author": "Xanjwarhdalt",
+      "AuthorsNew": "3170239406",
+      "Description": "its just 200 pledges",
+      "DisplayName": "plushie",
+      "Image": "rbxassetid://122179105265446",
+      "Order": 133,
+      "Rarity": "Mythic"
+    },
+    "Pretty Princess": {
+      "AdminOnly": true,
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "test",
+      "DisplayName": "pretty princess",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 233,
+      "Rarity": "Epic"
+    },
+    "RavenReaper": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "TAKE THE UNIVERSE AND GRIND IT DOWN TO THE FINEST POWDER AND SIEVE IT THROUGH THE FINEST SIEVE AND THEN SHOW ME ONE ATOM OF JUSTICE, ONE MOLECULE OF MERCY. AND YET YOU ACT AS IF THERE IS SOME IDEAL ORDER IN THE WORLD OR SOME RIGHTNESS IN THE UNIVERSE BY WHICH IT MAY BE JUDGED.",
+      "DisplayName": "raven reaper",
+      "Image": "rbxassetid://17859345455",
+      "Order": 4,
+      "Rarity": "Legendary"
+    },
+    "Regiment": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "uniform of leaders who dare to fight beyond the walls",
+      "DisplayName": "regiment",
+      "Image": "rbxassetid://94893980604343",
+      "Order": 230,
+      "Rarity": "Outrageous",
+      "Variants": {
+        "Titan Shifter": {
+          "Description": "standard issue uniform of those who dare to fight beyond the walls",
+          "DisplayName": "titan shifter",
+          "Image": "rbxassetid://73752741001376",
+          "Rarity": "Outrageous"
+        }
       }
     },
-    "DisplayName": "melo",
-    "Image": "rbxassetid://79393443861392",
-    "Rarity": "Outrageous",
-    "AuthorsNew": "320935834"
-  },
-  "BunnyJammies": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://139052653609828",
-    "Description": "my eyesight has never been better",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "bunny jammies"
-  },
-  "TheComedian": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://124677749805798",
-    "Description": "mask on",
-    "Author": "Dr_Radium",
-    "AuthorsNew": "1308015890",
-    "DisplayName": "the comedian"
-  },
-  "TheArcader": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://103566903136012",
-    "Description": "breaking records in every arcade",
-    "Author": "Dr_Radium",
-    "AuthorsNew": "1308015890",
-    "DisplayName": "the arcader"
-  },
-  "Spade Knight": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://73314681431772",
-    "Description": "glory gleams brighter in gold",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "spade knight"
-  },
-  "SwordMaster": {
-    "Image": "rbxassetid://136541314626015",
-    "Description": "so lonely at the top",
-    "Rarity": "Legendary",
-    "DisplayName": "swordmaster"
-  },
-  "spidercovered": {
-    "Image": "rbxassetid://17599019771",
-    "Description": "could happen to anyone",
-    "Rarity": "Rare",
-    "DisplayName": "spiders"
-  },
-  "muffin": {
-    "Description": "just muffin' around",
-    "Author": "GlaresOfChaos",
-    "DisplayName": "muffin",
-    "Image": "rbxassetid://122993254733618 ",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "320935834"
-  },
-  "LastStander": {
-    "Exclude": true,
-    "Image": "rbxassetid://139854766358175",
-    "Description": "always the last one standing",
-    "Rarity": "Epic",
-    "AdminOnly": true,
-    "DisplayName": "last stander"
-  },
-  "PlagueDoctor": {
-    "Description": "oh good heavens, it's worse than i thought.",
-    "Author": "shinonWasTaken & 23sanx",
-    "DisplayName": "pestilent",
-    "Image": "rbxassetid://18312522334",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "Chance Taker": {
-    "Description": "test",
-    "Author": "GlaresOfChaos",
-    "AdminOnly": true,
-    "DisplayName": "chance taker",
-    "Image": "rbxassetid://135645851118660",
-    "Rarity": "Epic",
-    "AuthorsNew": "320935834"
-  },
-  "Hallows2024_Jason": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows jason"
-  },
-  "Renegade": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://18625477260",
-    "Description": "man, i guess that's fate...",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "renegade"
-  },
-  "rudetagger": {
-    "Image": "rbxassetid://96108379342607",
-    "Description": "sometimes there's people you just gotta tag",
-    "Rarity": "Epic",
-    "DisplayName": "rude tagger"
-  },
-  "Hallows2024_Saint": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows saint"
-  },
-  "TheStalker": {
-    "Image": "rbxassetid://17599428840",
-    "Description": "holy",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "the stalker"
-  },
-  "Hallows2024_EyelessJack": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows eyeless jack"
-  },
-  "Hallows2024_Crown": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows crown"
-  },
-  "Doors_SeekuChanOutfit": {
-    "Image": "rbxassetid://71908824143353",
-    "Description": "what is this bro",
-    "Author": "verticoz & nicolaixeno",
-    "Rarity": "DoorsCollab",
-    "DisplayName": "seek-u-chan"
-  },
-  "Doors_SeekOutfit": {
-    "Rarity": "DoorsCollab",
-    "Image": "rbxassetid://98155438682223",
-    "Description": "all encompassing",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "seeked"
-  },
-  "AprilFools_Candi": {
-    "Image": "rbxassetid://112167723948888",
-    "Description": "sweet like candy!",
-    "Price": 1000,
-    "Rarity": "Transcendental",
-    "DisplayName": "candi"
-  },
-  "DevilHunter": {
-    "Description": "this party's getting crazy, let's rock!",
-    "Author": "arcadeant",
-    "DisplayName": "devil hunter",
-    "Image": "rbxassetid://17859345636",
-    "Exclude": true,
-    "Rarity": "Epic",
-    "AuthorsNew": "135133548"
-  },
-  "Doors_EGOnesieOutfit": {
-    "Rarity": "DoorsCollab",
-    "Image": "rbxassetid://71217492475174",
-    "Description": "i am suddenly fluent in spanish",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "goblino onesie"
-  },
-  "Chocolate Vanguard": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://82319077158540",
-    "Description": "sweet first. bite after",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "chocolate vanguard"
-  },
-  "DustDevil": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://17859344884",
-    "Description": "do you feel lucky... bloxxer?",
-    "Author": "shinon",
-    "AuthorsNew": "704409337",
-    "DisplayName": "dust devil"
-  },
-  "Hallows2024_Slenderman": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "ill figure out a way to hide these eventually. SHHHH",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "hallows slenderman"
-  },
-  "lsplash": {
-    "Image": "rbxassetid://17599726968",
-    "Description": "DOORS REFERENCE",
-    "Price": 0,
-    "Rarity": "Special",
-    "DisplayName": "lsplash"
-  },
-  "AprilFools_Opaque": {
-    "Image": "rbxassetid://75480459075581",
-    "Description": "comp players loathe him",
-    "Rarity": "Transcendental",
-    "Variants": {
-      "sharp": {
-        "Image": "rbxassetid://75480459075581",
-        "Description": "comp players sharp",
-        "Rarity": "Transcendental",
-        "DisplayName": "sharp"
+    "Renegade": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "man, i guess that's fate...",
+      "DisplayName": "renegade",
+      "Image": "rbxassetid://18625477260",
+      "Order": 54,
+      "Rarity": "Legendary"
+    },
+    "RoboArms": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "hello runner",
+      "DisplayName": "robo arms",
+      "Image": "rbxassetid://105554016226368",
+      "Order": 44,
+      "Rarity": "Legendary"
+    },
+    "Rockstar": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "smells like teen spirit",
+      "DisplayName": "rockstar",
+      "Image": "rbxassetid://18325895613",
+      "LikeAndGroup": true,
+      "Order": 24,
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "Roswell": {
+      "Author": "uglyburger0",
+      "AuthorsNew": "22718068",
+      "Description": "nothing happened in 1947",
+      "DisplayName": "roswell",
+      "Image": "rbxassetid://17863914821",
+      "Order": 23,
+      "Rarity": "Outrageous"
+    },
+    "RuinGuard": {
+      "Author": "snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "guard of a kingdom long gone",
+      "DisplayName": "ruin guard",
+      "Image": "rbxassetid://112318080069990",
+      "Order": 268,
+      "Rarity": "Epic"
+    },
+    "Runner Plush": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "untitled merch game",
+      "DisplayName": "runner plush",
+      "Image": "rbxassetid://111262054338170",
+      "Order": 257,
+      "Rarity": "Holiday2025"
+    },
+    "SB_Jorgis": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "anyway enough about that. let's talk about my busted knee",
+      "DisplayName": "jorgis",
+      "Image": "rbxassetid://92983294400204",
+      "Order": 148,
+      "Rarity": "SlapBattlesCollab"
+    },
+    "SB_Pablo": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "HEHEHEHE YES, SUIT UP!",
+      "DisplayName": "pablo",
+      "Image": "rbxassetid://109886832085407",
+      "Order": 149,
+      "Rarity": "SlapBattlesCollab"
+    },
+    "SCARECROW": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i dont want to stand in a field alone anymore",
+      "DisplayName": "scarecrow",
+      "Image": "rbxassetid://96506498524106",
+      "Order": 90,
+      "Rarity": "Halloween2024"
+    },
+    "SCP096": {
+      "AdminOnly": true,
+      "Description": "4 freaking studs",
+      "DisplayName": "scp-096",
+      "Image": "rbxassetid://17617086834",
+      "Order": 167,
+      "Rarity": "Admin",
+      "Variants": {
+        "Enraged": {
+          "Description": "JOE",
+          "DisplayName": "4 freaking studs",
+          "Image": "rbxassetid://17618539228"
+        }
       }
     },
-    "DisplayName": "opaque"
-  },
-  "Demolitionist": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://18336010791",
-    "Description": "my main goal is to blow up",
-    "Author": "maplazalea",
-    "AuthorsNew": "195818320",
-    "DisplayName": "demolitionist"
-  },
-  "RoboArms": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://105554016226368",
-    "Description": "hello runner",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "robo arms"
-  },
-  "cyberpunk": {
-    "Image": "rbxassetid://129168132498847",
-    "Description": "how do u paint idk why im here LOL",
-    "Author": "lovalic",
-    "Rarity": "Epic",
-    "DisplayName": "cyberpunk"
-  },
-  "ShortFuse": {
-    "Rarity": "Epic",
-    "Image": "rbxassetid://80430844055890",
-    "Description": "\"IM DA BOMB\" - ChandelureBoi",
-    "Author": "maplazalea and shaddinaround",
-    "AuthorsNew": [
-      "195818320",
-      "179214622"
-    ],
-    "DisplayName": "shortfuse"
-  },
-  "3DScannedHumanBeing": {
-    "Image": "rbxassetid://18294681448",
-    "Description": "he can't hurt you any more",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "3D Scanned Human Being"
-  },
-  "seek": {
-    "Rarity": "Special",
-    "Image": "rbxassetid://18307772546",
-    "Description": "holy moly",
-    "Author": "verticoz",
-    "AuthorsNew": "153586043",
-    "DisplayName": "seek"
-  },
-  "SB_Jorgis": {
-    "Description": "anyway enough about that. let's talk about my busted knee",
-    "Author": "shinon",
-    "DisplayName": "jorgis",
-    "Image": "rbxassetid://92983294400204",
-    "Rarity": "SlapBattlesCollab",
-    "AuthorsNew": "704409337"
-  },
-  "Banana": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://18763563184",
-    "Description": "where he at where he at where he at where he at",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "banana"
-  },
-  "Crossroads": {
-    "Image": "rbxassetid://17599808283",
-    "Description": "i really wanted to try this",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "crossroads"
-  },
-  "cybernetic": {
-    "Image": "rbxassetid://108522739918125",
-    "Description": "wake up",
-    "Author": "0C0IL",
-    "Rarity": "Outrageous",
-    "DisplayName": "cybernetic"
-  },
-  "vagabond": {
-    "Rarity": "CICollab",
-    "Image": "rbxassetid://126331371666602",
-    "Description": "RAHHHHH",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "vagabond"
-  },
-  "Candy Pranker": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://89266439363827",
-    "Description": "dude this outfit is so sticky",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "the beast"
-  },
-  "Sparkletime": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://17859345069",
-    "Description": "sparkle on!",
-    "Author": "shinon",
-    "AuthorsNew": "704409337",
-    "DisplayName": "sparkletime"
-  },
-  "jason": {
-    "Rarity": "CICollab",
-    "Image": "rbxassetid://77704621905028",
-    "Description": "ch ch ch ha ha ha",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "jason"
-  },
-  "Chroma": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://103168522114753",
-    "Description": "can you feel the light?",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "chroma"
-  },
-  "SuperHero": {
-    "Rarity": "Outrageous",
-    "Image": "rbxassetid://95524851859534",
-    "Description": "you guys are the real heros...",
-    "Author": "crabfish",
-    "AuthorsNew": "135115672",
-    "DisplayName": "super hero"
-  },
-  "Regiment": {
-    "Description": "uniform of leaders who dare to fight beyond the walls",
-    "Author": "GlaresOfChaos",
-    "Variants": {
-      "Titan Shifter": {
-        "Image": "rbxassetid://73752741001376",
-        "Description": "standard issue uniform of those who dare to fight beyond the walls",
-        "Rarity": "Outrageous",
-        "DisplayName": "titan shifter"
+    "SWAT": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "protect and serve.",
+      "DisplayName": "SWAT",
+      "Image": "rbxassetid://18309068903",
+      "Order": 26,
+      "Rarity": "Mythic",
+      "Variants": {
+        "SWATNoShield": {
+          "Description": "to just serve. serving.",
+          "DisplayName": "SWAT (no shield)",
+          "Image": "rbxassetid://18309142066",
+          "Price": 0,
+          "Rarity": ""
+        }
       }
     },
-    "DisplayName": "regiment",
-    "Image": "rbxassetid://94893980604343",
-    "Rarity": "Outrageous",
-    "AuthorsNew": "320935834"
-  },
-  "Duck": {
-    "Image": "rbxassetid://118889516540139",
-    "Description": "lets tag!",
-    "Author": "NicolaiXeno & BaskingBlaze",
-    "Rarity": "Outrageous",
-    "DisplayName": "duck"
-  },
-  "newBear": {
-    "Image": "rbxassetid://87083390161384",
-    "Description": "welcome everyone!",
-    "Author": "NicolaiXeno",
-    "Rarity": "Outrageous",
-    "DisplayName": "grizz"
-  },
-  "Rockstar": {
-    "Description": "smells like teen spirit",
-    "Price": 0,
-    "Author": "shinonWasTaken & 23sanx",
-    "DisplayName": "rockstar",
-    "LikeAndGroup": true,
-    "Image": "rbxassetid://18325895613",
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "testingoutfit": {
-    "Image": "rbxassetid://18307772546",
-    "Description": "testingoutfit",
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "testing outfit"
-  },
-  "TheRunner": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://18771674198",
-    "Description": "dude it's him",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "parkourist"
-  },
-  "unfathomable rage beyond recognition": {
-    "Image": "rbxassetid://17580870797",
-    "Description": "never will this be allowed",
-    "Price": 0,
-    "Rarity": "Admin",
-    "AdminOnly": true,
-    "DisplayName": "unfathomable rage"
-  },
-  "Fishermen": {
-    "Rarity": "Rare",
-    "Image": "rbxassetid://95185992451072",
-    "Description": "dude i got this amazing idea for a game",
-    "Author": "Squistic",
-    "AuthorsNew": "465782547",
-    "DisplayName": "fisherman"
-  },
-  "BILL": {
-    "Description": "im beautiful and i know it",
-    "Author": "maplazalea and shaddinaround",
-    "Variants": {
-      "bill_handsome": {
-        "Image": "rbxassetid://103970387916595",
-        "Description": "i dont like this",
-        "DisplayName": "bill but handsome"
-      },
-      "bill": {
-        "Image": "rbxassetid://129279366688453",
-        "Description": "i dont like this",
-        "DisplayName": "bill"
+    "Samurai": {
+      "Author": "Squistic",
+      "AuthorsNew": "229590000",
+      "Description": "the strongest of his era",
+      "DisplayName": "samurai",
+      "Image": "rbxassetid://136640068908045",
+      "Order": 262,
+      "Rarity": "Outrageous"
+    },
+    "Scientist": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "ze healing is not as rewarding as ze hurting",
+      "DisplayName": "scientist",
+      "Image": "rbxassetid://90970995183033",
+      "Order": 15,
+      "Rarity": "Mythic"
+    },
+    "Scout": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Grass Grows, Birds Flies, Sun Shines, And Brother... I Tag People. BONK!",
+      "DisplayName": "scout",
+      "Image": "rbxassetid://112225487612456",
+      "Order": 239,
+      "Rarity": "Mythic"
+    },
+    "Shark": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "what are fish again?",
+      "DisplayName": "shark",
+      "Exclude": true,
+      "Image": "rbxassetid://98185756050660",
+      "Order": 277,
+      "Rarity": "SummerBundle"
+    },
+    "ShortFuse": {
+      "Author": "maplazalea and shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "\"IM DA BOMB\" - ChandelureBoi",
+      "DisplayName": "shortfuse",
+      "Image": "rbxassetid://80430844055890",
+      "Order": 132,
+      "Rarity": "Epic"
+    },
+    "Skater": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "utg update on the skatestation 2",
+      "DisplayName": "skater",
+      "Image": "rbxassetid://17859345636",
+      "Order": 1,
+      "Rarity": "Legendary"
+    },
+    "Sleep": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "zzzzzzzzz....",
+      "DisplayName": "sleep",
+      "Image": "rbxassetid://101159726715308",
+      "Order": 102,
+      "Rarity": "Epic"
+    },
+    "Slenderman": {
+      "AdminOnly": true,
+      "Description": "Collect my pages",
+      "DisplayName": "slenderman",
+      "Image": "rbxassetid://18823365296",
+      "Order": 219,
+      "Rarity": "Admin"
+    },
+    "Slim": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "collect them",
+      "DisplayName": "slim man",
+      "Image": "rbxassetid://109332746667535",
+      "Order": 110,
+      "Rarity": "Outrageous"
+    },
+    "Snowman": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "did that just move?",
+      "DisplayName": "snowman",
+      "Image": "rbxassetid://104959605588933",
+      "Order": 112,
+      "Rarity": "Holiday2024"
+    },
+    "Soldier": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "If tagging is sure to result in victory, then you must fight. Sun Tzu said that.",
+      "DisplayName": "soldier",
+      "Image": "rbxassetid://118843484344960",
+      "Order": 238,
+      "Rarity": "Mythic"
+    },
+    "Spade Knight": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "glory gleams brighter in gold",
+      "DisplayName": "spade knight",
+      "Image": "rbxassetid://73314681431772",
+      "Order": 241,
+      "Rarity": "Legendary"
+    },
+    "Sparkletime": {
+      "Author": "shinon",
+      "AuthorsNew": "704409337",
+      "Description": "sparkle on!",
+      "DisplayName": "sparkletime",
+      "Image": "rbxassetid://17859345069",
+      "Order": 21,
+      "Rarity": "Outrageous"
+    },
+    "Split": {
+      "Description": "don't get on my bad side",
+      "DisplayName": "split",
+      "Image": "rbxassetid://102455348215066",
+      "Order": 196,
+      "Rarity": "Legendary"
+    },
+    "Spy": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Intruder Alert!, Red Tagger In The Base!",
+      "DisplayName": "spy",
+      "Image": "rbxassetid://80948809243368",
+      "Order": 237,
+      "Rarity": "Mythic"
+    },
+    "StarGuardian": {
+      "AdminOnly": true,
+      "Author": "Eef_x3",
+      "AuthorsNew": "177714903",
+      "Description": "wip idk",
+      "DisplayName": "star guardian",
+      "Image": "rbxassetid://90068073267489",
+      "Order": 130,
+      "Rarity": "Admin"
+    },
+    "StarWarrior": {
+      "Author": "Eef_x3",
+      "AuthorsNew": "177714903",
+      "Description": "it's a shooting star, make a wish!",
+      "DisplayName": "star warrior",
+      "Image": "rbxassetid://121573110687514",
+      "Order": 129,
+      "Rarity": "Legendary"
+    },
+    "StickerManiac": {
+      "Author": "Xxshotgunfloodchamp1",
+      "AuthorsNew": "77098570",
+      "Description": "they won't come off help",
+      "DisplayName": "sticker maniac",
+      "Image": "rbxassetid://18307756841",
+      "Order": 25,
+      "Rarity": "Epic"
+    },
+    "Student": {
+      "Description": "why do i always sit by the window",
+      "DisplayName": "student",
+      "Image": "rbxassetid://108646799547480",
+      "Order": 197,
+      "Rarity": "Legendary"
+    },
+    "SuperHero": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "you guys are the real heros...",
+      "DisplayName": "super hero",
+      "Image": "rbxassetid://95524851859534",
+      "Order": 139,
+      "Rarity": "Outrageous"
+    },
+    "SuperTagger": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "i have the sudden urge to farm",
+      "DisplayName": "super tagger",
+      "Image": "rbxassetid://82573960861069",
+      "Order": 212,
+      "Rarity": "Legendary"
+    },
+    "Sweater": {
+      "Author": "yasailovesyou",
+      "AuthorsNew": "669855155",
+      "Description": "who spells neighborhood with a u",
+      "DisplayName": "sweater weather",
+      "Image": "rbxassetid://128527363280887",
+      "Order": 126,
+      "Rarity": "Legendary"
+    },
+    "SwordMaster": {
+      "Description": "so lonely at the top",
+      "DisplayName": "swordmaster",
+      "Image": "rbxassetid://136541314626015",
+      "Order": 199,
+      "Rarity": "Legendary"
+    },
+    "THEBLOXER": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "nowhere left to run",
+      "DisplayName": "the bloxler",
+      "Image": "rbxassetid://128250763905061",
+      "Order": 108,
+      "Rarity": "Outrageous"
+    },
+    "Tagbot": {
+      "AdminOnly": true,
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "beep boop",
+      "DisplayName": "tagbot",
+      "Exclude": true,
+      "Image": "rbxassetid://107040202334519",
+      "Order": 281,
+      "Rarity": "Admin"
+    },
+    "TaggerDrone": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "Just A Friendly Neighborhood Corporate Tagger Bot",
+      "DisplayName": "tagger drone",
+      "Image": "rbxassetid://122272109562996",
+      "Order": 264,
+      "Rarity": "Epic"
+    },
+    "The Bold Action Man": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "I've Got The Perfect Plan.",
+      "DisplayName": "the bold action man",
+      "Image": "rbxassetid://120729555446175",
+      "Order": 240,
+      "Rarity": "Outrageous"
+    },
+    "TheArcader": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "breaking records in every arcade",
+      "DisplayName": "the arcader",
+      "Image": "rbxassetid://103566903136012",
+      "Order": 207,
+      "Rarity": "Legendary"
+    },
+    "TheComedian": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "mask on",
+      "DisplayName": "the comedian",
+      "Image": "rbxassetid://124677749805798",
+      "Order": 208,
+      "Rarity": "Legendary"
+    },
+    "TheRunner": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "dude it's him",
+      "DisplayName": "parkourist",
+      "Image": "rbxassetid://18771674198",
+      "Order": 45,
+      "Rarity": "Legendary"
+    },
+    "TheStalker": {
+      "AdminOnly": true,
+      "Description": "holy",
+      "DisplayName": "the stalker",
+      "Image": "rbxassetid://17599428840",
+      "Order": 169,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "ToonGuy": {
+      "Author": "Dr_Radium",
+      "AuthorsNew": "1308015890",
+      "Description": "golden era",
+      "DisplayName": "toonguy",
+      "Image": "rbxassetid://118963642219204",
+      "Order": 206,
+      "Rarity": "Epic"
+    },
+    "ToyFigure": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "click clack click clack click",
+      "DisplayName": "toy figure",
+      "Image": "rbxassetid://18771641611",
+      "Order": 18,
+      "Rarity": "Outrageous"
+    },
+    "ToyNico": {
+      "AdminOnly": true,
+      "Description": "its him",
+      "DisplayName": "toy Nicolai",
+      "Image": "rbxassetid://17590581201",
+      "Order": 172,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "TrackRunner": {
+      "Author": "maplazalea & shaddinaround",
+      "AuthorsNew": [
+        "195818320",
+        "179214622"
+      ],
+      "Description": "she a runner she a trackstar",
+      "DisplayName": "track runner",
+      "Image": "rbxassetid://17713547536",
+      "Order": 43,
+      "Rarity": "Epic"
+    },
+    "TreasureFinder": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "dude i suck at this",
+      "DisplayName": "treasurerer",
+      "Exclude": true,
+      "Image": "rbxassetid://18769330288",
+      "Order": 61,
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "Truck": {
+      "AdminOnly": true,
+      "Author": "ck7608",
+      "AuthorsNew": "678190017",
+      "Description": "how do you type out the transformers noise",
+      "DisplayName": "truck",
+      "Exclude": true,
+      "Image": "rbxassetid://18628306440",
+      "Order": 57,
+      "Price": 25000,
+      "Rarity": "Outrageous"
+    },
+    "UntitledMermaid": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "dude these starfish are in my way",
+      "DisplayName": "untitled mermaid",
+      "Exclude": true,
+      "Image": "rbxassetid://107670714991865",
+      "Order": 276,
+      "Rarity": "SummerBundle"
+    },
+    "Urotsuki": {
+      "AdminOnly": true,
+      "Description": "moderator",
+      "DisplayName": "urotsuki",
+      "Image": "rbxassetid://17600714112",
+      "Order": 160,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "Valentad": {
+      "Author": "forleaveFR",
+      "AuthorsNew": "1207900452",
+      "Description": "owner of valentad's funfair",
+      "DisplayName": "valentad",
+      "Image": "rbxassetid://137601363140576",
+      "Order": 272,
+      "Rarity": "Valentines2026"
+    },
+    "Vampire": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i want to tag your runner or something idk",
+      "DisplayName": "vampire",
+      "Exclude": true,
+      "Image": "rbxassetid://94856671420457",
+      "Order": 107,
+      "Rarity": "Outrageous"
+    },
+    "VampireGarfield": {
+      "Author": "forleaveFR",
+      "AuthorsNew": "1207900452",
+      "Description": "🦇🦇🦇",
+      "DisplayName": "vampire garfield",
+      "Exclude": true,
+      "Image": "rbxassetid://107040202334519",
+      "Order": 280,
+      "Rarity": "HalloweenBundle"
+    },
+    "WEREWOLF": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "i keep having to buy so many shirts",
+      "DisplayName": "werewolf",
+      "Image": "rbxassetid://97776129244456",
+      "Order": 88,
+      "Rarity": "Halloween2024"
+    },
+    "WINSTON": {
+      "Author": "00MF00",
+      "AuthorsNew": "721993047",
+      "Description": "do you wanna build a snowman?",
+      "DisplayName": "winston",
+      "Exclude": true,
+      "Image": "rbxassetid://114789370078148",
+      "Order": 127,
+      "Rarity": "Outrageous"
+    },
+    "WITCH": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "WIIIIITCH",
+      "DisplayName": "elder witch",
+      "Image": "rbxassetid://100348995088653",
+      "Order": 91,
+      "Rarity": "Halloween2024"
+    },
+    "Wellington": {
+      "AdminOnly": true,
+      "Description": "(you shouldn't have this lol)",
+      "DisplayName": "wellington",
+      "Image": "rbxassetid://18307772546",
+      "Order": 263,
+      "Rarity": "Admin"
+    },
+    "WheelChairMan": {
+      "Author": "pwnroast",
+      "AuthorsNew": "34598094",
+      "Description": "cant stop wont stop",
+      "DisplayName": "ouch",
+      "Image": "rbxassetid://103558457613862",
+      "Order": 265,
+      "Rarity": "Legendary"
+    },
+    "ZACK": {
+      "Author": "00MF00",
+      "AuthorsNew": "721993047",
+      "Description": "i don't really wanna build a snowman",
+      "DisplayName": "zack",
+      "Exclude": true,
+      "Image": "rbxassetid://78029236452370",
+      "Order": 128,
+      "Rarity": "Outrageous"
+    },
+    "amongus": {
+      "Description": "oh my god",
+      "DisplayName": "crewmate",
+      "Image": "rbxassetid://17580108039",
+      "Order": 38,
+      "Rarity": "Mythic"
+    },
+    "arsonist": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "arsonist",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 246,
+      "Rarity": "Epic"
+    },
+    "bear": {
+      "Description": "dude hes from that game",
+      "DisplayName": "bear",
+      "Image": "rbxassetid://18764066012",
+      "Order": 37,
+      "Rarity": "Outrageous"
+    },
+    "bobby": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "this shield is killing my back",
+      "DisplayName": "bobby",
+      "Image": "rbxassetid://108805651682269",
+      "Order": 146,
+      "Rarity": "CICollab"
+    },
+    "bomberman_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "gangster hillyblox? haven't heard that name in ages...",
+      "DisplayName": "bomberman",
+      "Image": "rbxassetid://117519768723036",
+      "Order": 120,
+      "Rarity": "Legendary"
+    },
+    "boss zombie": {
+      "Description": "holy",
+      "DisplayName": "boss zombie",
+      "Image": "rbxassetid://17580113724",
+      "Order": 51,
+      "Rarity": "Legendary"
+    },
+    "brickbattler": {
+      "Author": "Snowycrest",
+      "AuthorsNew": "687076701",
+      "Description": "the original comp",
+      "DisplayName": "brickbattler",
+      "Image": "rbxassetid://17713547346",
+      "Order": 40,
+      "Rarity": "Rare"
+    },
+    "browncoat": {
+      "Author": "ChandelureBoi & Niclekk",
+      "AuthorsNew": [
+        "1632374261",
+        "724254153"
+      ],
+      "Description": "brains...",
+      "DisplayName": "browncoat",
+      "Image": "rbxassetid://75324262176418",
+      "Order": 134,
+      "Rarity": "Epic"
+    },
+    "businessman": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "business is boomin!",
+      "DisplayName": "businessman",
+      "Image": "rbxassetid://77473283823941",
+      "Order": 77,
+      "Rarity": "Epic"
+    },
+    "card": {
+      "AdminOnly": true,
+      "Description": "now playable",
+      "DisplayName": "card",
+      "Image": "rbxassetid://18565542713",
+      "Order": 153,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "career boy": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "career boy",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 253,
+      "Rarity": "Epic"
+    },
+    "chef": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "anyone can cookL",
+      "DisplayName": "meatball",
+      "Image": "rbxassetid://85890353747017 ",
+      "Order": 69,
+      "Rarity": "Outrageous"
+    },
+    "chemist": {
+      "AdminOnly": true,
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "test",
+      "DisplayName": "chemist",
+      "Image": "rbxassetid://135645851118660",
+      "Order": 250,
+      "Rarity": "Epic"
+    },
+    "classic": {
+      "Description": "back to 2008",
+      "DisplayName": "classic",
+      "Image": "rbxassetid://17598759531",
+      "Order": 27,
+      "Rarity": "Common",
+      "Variants": {
+        "template": {
+          "Description": "shoutout my boy Dummy",
+          "DisplayName": "template",
+          "Image": "rbxassetid://17599770276",
+          "Price": 0,
+          "Rarity": ""
+        }
       }
     },
-    "DisplayName": "bill",
-    "Image": "rbxassetid://129279366688453",
-    "Rarity": "Legendary",
-    "AuthorsNew": [
-      "195818320",
-      "179214622"
-    ]
+    "classicZombie": {
+      "Description": "braiiinz",
+      "DisplayName": "zombie",
+      "Image": "rbxassetid://17580943639",
+      "Order": 28,
+      "Rarity": "Common"
+    },
+    "climber": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "i rise up again",
+      "DisplayName": "climber",
+      "Exclude": true,
+      "Image": "rbxassetid://139378574476492",
+      "Order": 74,
+      "Rarity": "Legendary"
+    },
+    "cola": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "are you thirsty?",
+      "DisplayName": "cola",
+      "Image": "rbxassetid://109554296652420",
+      "Order": 82,
+      "Rarity": "Legendary"
+    },
+    "creeper": {
+      "Description": "minecraft's grim reaper",
+      "DisplayName": "creeper",
+      "Image": "rbxassetid://17599553547",
+      "Order": 46,
+      "Rarity": "Rare"
+    },
+    "cybernetic": {
+      "Author": "0C0IL",
+      "Description": "wake up",
+      "DisplayName": "cybernetic",
+      "Image": "rbxassetid://108522739918125",
+      "Order": 65,
+      "Rarity": "Outrageous"
+    },
+    "cyberpunk": {
+      "Author": "lovalic",
+      "Description": "how do u paint idk why im here LOL",
+      "DisplayName": "cyberpunk",
+      "Image": "rbxassetid://129168132498847",
+      "Order": 66,
+      "Rarity": "Epic"
+    },
+    "demonduster": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "look at my luscious locks",
+      "DisplayName": "demon duster",
+      "Image": "rbxassetid://122550990529325",
+      "Order": 98,
+      "Rarity": "Legendary"
+    },
+    "dino": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "he loves you. you love him",
+      "DisplayName": "dino",
+      "Image": "rbxassetid://132571988618048",
+      "Order": 80,
+      "Rarity": "Legendary"
+    },
+    "diver": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "i saw something in the ocean",
+      "DisplayName": "diver",
+      "Exclude": true,
+      "Image": "rbxassetid://109884807121547",
+      "Order": 81,
+      "Rarity": "Outrageous"
+    },
+    "doge": {
+      "Description": "much outfit! very swag.",
+      "DisplayName": "doge",
+      "Image": "rbxassetid://17590395193",
+      "Order": 33,
+      "Rarity": "Epic"
+    },
+    "drone": {
+      "AdminOnly": true,
+      "Description": "nicolai's test boy",
+      "DisplayName": "droneTest",
+      "Image": "rbxassetid://17600045598",
+      "Order": 157,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "employee": {
+      "Description": "man im a great asset to the company 💀",
+      "DisplayName": "employee",
+      "Exclude": true,
+      "Image": "rbxassetid://17581178891",
+      "Order": 48,
+      "Rarity": "Legendary"
+    },
+    "ew": {
+      "AdminOnly": true,
+      "Description": "idek what this is",
+      "DisplayName": "ew",
+      "Image": "rbxassetid://17580852557",
+      "Order": 156,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "farmer": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "he had a farm",
+      "DisplayName": "farmer",
+      "Image": "rbxassetid://96053665485058",
+      "Order": 78,
+      "Rarity": "Epic"
+    },
+    "garfield": {
+      "Description": "the best boy!",
+      "DisplayName": "garfield",
+      "Image": "rbxassetid://17580699919",
+      "Order": 9,
+      "Rarity": "Uncommon",
+      "Variants": {
+        "Reggie": {
+          "Description": "reginald",
+          "DisplayName": "reggie",
+          "Image": "rbxassetid://17581451755",
+          "LayoutOrder": 1
+        },
+        "Tourist": {
+          "Description": "wish you were here!",
+          "DisplayName": "tourist",
+          "Image": "rbxassetid://17615695818",
+          "LayoutOrder": 99
+        }
+      }
+    },
+    "ghoulrider": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "look into my eyes",
+      "DisplayName": "ghoul rider",
+      "Exclude": true,
+      "Image": "rbxassetid://89989402139338 ",
+      "Order": 67,
+      "Rarity": "Outrageous"
+    },
+    "glassblower": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "the last glass bender",
+      "DisplayName": "glassblower",
+      "Image": "rbxassetid://73232748278350",
+      "Order": 73,
+      "Rarity": "Epic"
+    },
+    "god": {
+      "AdminOnly": true,
+      "Description": "do NOT put this in the hands of the public",
+      "DisplayName": "god",
+      "Image": "rbxassetid://18307772546",
+      "Order": 217,
+      "Rarity": "Admin"
+    },
+    "gorilla": {
+      "Description": "shoutout",
+      "DisplayName": "gorilla",
+      "Image": "rbxassetid://85699219864295",
+      "Order": 154,
+      "Rarity": "Special"
+    },
+    "guest": {
+      "Description": "make a free account to change how you look!",
+      "DisplayName": "guest",
+      "Image": "rbxassetid://17581016291",
+      "Order": 32,
+      "Rarity": "Epic"
+    },
+    "jason": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "ch ch ch ha ha ha",
+      "DisplayName": "jason",
+      "Image": "rbxassetid://77704621905028",
+      "Order": 143,
+      "Rarity": "CICollab"
+    },
+    "jungle_dweller_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "those eyes will be the last thing you see",
+      "DisplayName": "jungle dweller",
+      "Image": "rbxassetid://18976566375",
+      "Order": 63,
+      "Rarity": "Mythic"
+    },
+    "lich": {
+      "Author": "abrahamabugri",
+      "AuthorsNew": "604060894",
+      "Description": "Fall.",
+      "DisplayName": "primordial",
+      "Image": "rbxassetid://91230082920842",
+      "Order": 87,
+      "Rarity": "Halloween2024"
+    },
+    "littlemen": {
+      "AdminOnly": true,
+      "Description": "frens :)",
+      "DisplayName": "little men",
+      "Image": "rbxassetid://17599990066",
+      "Order": 163,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "lsplash": {
+      "Description": "DOORS REFERENCE",
+      "DisplayName": "lsplash",
+      "Image": "rbxassetid://17599726968",
+      "Order": 168,
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "mannequin": {
+      "Description": "don't look away...",
+      "DisplayName": "mannequin",
+      "Image": "rbxassetid://17599202639",
+      "Order": 35,
+      "Rarity": "Epic"
+    },
+    "markiplier": {
+      "AdminOnly": true,
+      "Description": "hello everybody",
+      "DisplayName": "markiplier",
+      "Image": "rbxassetid://1739858881",
+      "Order": 170,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "medivalknight": {
+      "Description": "tagging for a righteous cause",
+      "DisplayName": "sacred knight",
+      "Image": "rbxassetid://122947897146614",
+      "Order": 191,
+      "Rarity": "Outrageous"
+    },
+    "monarch's guard": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "designed by @/c4ut10nz",
+      "DisplayName": "monarch's guard",
+      "Image": "rbxassetid://102132281205489",
+      "Order": 249,
+      "Rarity": "Outrageous"
+    },
+    "muffin": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "just muffin' around",
+      "DisplayName": "muffin",
+      "Exclude": true,
+      "Image": "rbxassetid://122993254733618 ",
+      "Order": 72,
+      "Rarity": "Outrageous"
+    },
+    "mushroom": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "its a mushroom",
+      "DisplayName": "mushroom",
+      "Image": "rbxassetid://81881502356314 ",
+      "Order": 68,
+      "Rarity": "Legendary"
+    },
+    "newBear": {
+      "Author": "NicolaiXeno",
+      "Description": "welcome everyone!",
+      "DisplayName": "grizz",
+      "Image": "rbxassetid://87083390161384",
+      "Order": 135,
+      "Rarity": "Outrageous"
+    },
+    "nightguard": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "it be the nightguard",
+      "DisplayName": "nightguard",
+      "Image": "rbxassetid://116287517793946",
+      "Order": 70,
+      "Rarity": "Mythic"
+    },
+    "oh god": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "Oh",
+      "DisplayName": "oh",
+      "Exclude": true,
+      "Image": "rbxassetid://17598858545",
+      "Order": 50,
+      "Rarity": "Legendary"
+    },
+    "oswald": {
+      "AdminOnly": true,
+      "Description": "my greatest creation",
+      "DisplayName": "oswald",
+      "Image": "rbxassetid://17598726922",
+      "Order": 166,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "outline": {
+      "Description": "dude I can't tell if he has ntb or not this sucks",
+      "DisplayName": "outline",
+      "Image": "rbxassetid://17598799271",
+      "Order": 8,
+      "Rarity": "Legendary"
+    },
+    "package": {
+      "Description": "ever visit the mall of robloxia?",
+      "DisplayName": "package giver",
+      "Image": "rbxassetid://17599622925",
+      "Order": 29,
+      "Rarity": "Uncommon"
+    },
+    "paintball": {
+      "Description": "the first outfit we added! LETS SEE IF IT WORKS",
+      "DisplayName": "paintball gear",
+      "Image": "rbxassetid://17598629830",
+      "Order": 41,
+      "Rarity": "Rare"
+    },
+    "painter_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "how do u paint idk why im here LOL",
+      "DisplayName": "painter",
+      "Exclude": true,
+      "Image": "rbxassetid://18976566207",
+      "Order": 64,
+      "Rarity": "Mythic"
+    },
+    "paralysis": {
+      "Description": "Help",
+      "DisplayName": "paralysis",
+      "Order": 36,
+      "Rarity": "Rare"
+    },
+    "pingus": {
+      "AdminOnly": true,
+      "Description": "scourge.",
+      "DisplayName": "pingus",
+      "Image": "rbxassetid://17287694937",
+      "Order": 152,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "player": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "I'VE NEVER PLAYED THESE GAMES BEFORE!?",
+      "DisplayName": "player",
+      "Image": "rbxassetid://71865691519473",
+      "Order": 255,
+      "Rarity": "Outrageous"
+    },
+    "punk": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "i used to hunt vampires",
+      "DisplayName": "punk",
+      "Image": "rbxassetid://136157793938499",
+      "Order": 247,
+      "Rarity": "Legendary"
+    },
+    "raver": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "party like it's 2010.",
+      "DisplayName": "raver",
+      "Image": "rbxassetid://100299010013166",
+      "Order": 254,
+      "Rarity": "Epic"
+    },
+    "redekbob": {
+      "AdminOnly": true,
+      "Description": "imtesting",
+      "DisplayName": "redekbob",
+      "Image": "rbxassetid://18307772546",
+      "Order": 216,
+      "Rarity": "Admin"
+    },
+    "reefdefender": {
+      "AdminOnly": true,
+      "Author": "ChandelureBoi",
+      "AuthorsNew": "1632374261",
+      "Description": "wip idk",
+      "DisplayName": "reef defender",
+      "Image": "rbxassetid://86622600980151",
+      "Order": 122,
+      "Rarity": "Admin"
+    },
+    "rockdigger": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "person who keeps mining",
+      "DisplayName": "rockdigger",
+      "Image": "rbxassetid://99223388507698",
+      "Order": 76,
+      "Rarity": "Common"
+    },
+    "rudetagger": {
+      "Description": "sometimes there's people you just gotta tag",
+      "DisplayName": "rude tagger",
+      "Image": "rbxassetid://96108379342607",
+      "Order": 192,
+      "Rarity": "Epic"
+    },
+    "sailor": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "what do you do with a running sailor",
+      "DisplayName": "sailor",
+      "Image": "rbxassetid://71707117737861",
+      "Order": 79,
+      "Rarity": "Legendary"
+    },
+    "security": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "about that bloxy cola i owe ya!",
+      "DisplayName": "security",
+      "Image": "rbxassetid://78871012079422",
+      "Order": 248,
+      "Rarity": "Mythic"
+    },
+    "seek": {
+      "Author": "verticoz",
+      "AuthorsNew": "153586043",
+      "Description": "holy moly",
+      "DisplayName": "seek",
+      "Image": "rbxassetid://18307772546",
+      "Order": 173,
+      "Rarity": "Special"
+    },
+    "show host": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "WHOOOOAAAAA MAMA HEY WHAT THE WHAT THE...",
+      "DisplayName": "show host",
+      "Image": "rbxassetid://125917979217953",
+      "Order": 251,
+      "Rarity": "Outrageous"
+    },
+    "silverfit": {
+      "Description": "Check out Blox Hunt, Dragon Rage, and more!",
+      "DisplayName": "silver fit",
+      "Image": "rbxassetid://17599312072",
+      "Order": 47,
+      "Rarity": "Epic"
+    },
+    "simplicity": {
+      "Description": "minimalist design",
+      "DisplayName": "simplicity",
+      "Image": "rbxassetid://17580746343",
+      "Order": 49,
+      "Rarity": "Rare",
+      "Variants": {
+        "Semi Simplicity": {
+          "Description": "now with notches",
+          "DisplayName": "semi simplicity",
+          "Image": "rbxassetid://17616225032"
+        }
+      }
+    },
+    "skeleton": {
+      "Description": "man im dead 💀",
+      "DisplayName": "skeleton",
+      "Image": "rbxassetid://17580996055",
+      "Order": 34,
+      "Rarity": "Mythic"
+    },
+    "spice merchant": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "incredible flavors from afar",
+      "DisplayName": "spice merchant",
+      "Image": "rbxassetid://72285414479109",
+      "Order": 83,
+      "Rarity": "Legendary"
+    },
+    "spidercovered": {
+      "Description": "could happen to anyone",
+      "DisplayName": "spiders",
+      "Image": "rbxassetid://17599019771",
+      "Order": 10,
+      "Rarity": "Rare"
+    },
+    "stronghold_brute_outfit": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "he is a softie at heart",
+      "DisplayName": "the brute",
+      "Image": "rbxassetid://106501873170625",
+      "Order": 99,
+      "Rarity": "Mythic"
+    },
+    "subspacePossess": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "i subspace you, you feel it",
+      "DisplayName": "subspace",
+      "Image": "rbxassetid://17580974595",
+      "Order": 7,
+      "Rarity": "Outrageous"
+    },
+    "surfer": {
+      "Author": "nixybelle",
+      "AuthorsNew": "229590000",
+      "Description": "surf's up",
+      "DisplayName": "surfer",
+      "Image": "rbxassetid://116062484195543",
+      "Order": 252,
+      "Rarity": "Epic"
+    },
+    "tagman": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "bat man's replacement on sick days",
+      "DisplayName": "tag man",
+      "Image": "rbxassetid://103000285999507",
+      "Order": 198,
+      "Rarity": "Epic"
+    },
+    "testingoutfit": {
+      "AdminOnly": true,
+      "Description": "testingoutfit",
+      "DisplayName": "testing outfit",
+      "Image": "rbxassetid://18307772546",
+      "Order": 218,
+      "Rarity": "Admin"
+    },
+    "the shadow": {
+      "AdminOnly": true,
+      "Description": "you're crazy im not even here",
+      "DisplayName": "the shadow",
+      "Image": "rbxassetid://17599677009",
+      "Order": 165,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "theworm": {
+      "AdminOnly": true,
+      "Author": "the worm",
+      "Description": "im just wormin' around",
+      "DisplayName": "the worm™",
+      "Image": "rbxassetid://17580766134",
+      "Order": 164,
+      "Price": 0,
+      "Rarity": "Admin",
+      "Variants": {
+        "Round Worm": {
+          "Description": "this is like equivalent to apple releasing a new phone",
+          "DisplayName": "roundworm™",
+          "Image": "rbxassetid://17663761950"
+        },
+        "The Grub": {
+          "Description": "my second greatest creation",
+          "DisplayName": "the grub™",
+          "Image": "rbxassetid://17615864998"
+        }
+      }
+    },
+    "thundxr": {
+      "Description": "hi ray",
+      "DisplayName": "thundxr",
+      "Image": "rbxassetid://17600151726",
+      "Order": 151,
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "toony": {
+      "Author": "geocolada",
+      "AuthorsNew": "1448365173",
+      "Description": "man im all tooned up 💀",
+      "DisplayName": "toony",
+      "Image": "rbxassetid://17599383150",
+      "Order": 39,
+      "Rarity": "Mythic",
+      "Variants": {
+        "toonette": {
+          "DisplayName": "toonette",
+          "Image": "rbxassetid://17590297126"
+        }
+      }
+    },
+    "trash": {
+      "Author": "Ragdulls",
+      "AuthorsNew": "119499978",
+      "Description": "what is it doing?",
+      "DisplayName": "trash",
+      "Image": "rbxassetid://139047280416311",
+      "Order": 84,
+      "Rarity": "Mythic"
+    },
+    "trooper": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "i'm pretty sure half of my weapons are war crime worthy",
+      "DisplayName": "trooper",
+      "Image": "rbxassetid://114739184481680",
+      "Order": 147,
+      "Rarity": "CICollab"
+    },
+    "unfathomable rage beyond recognition": {
+      "AdminOnly": true,
+      "Description": "never will this be allowed",
+      "DisplayName": "unfathomable rage",
+      "Image": "rbxassetid://17580870797",
+      "Order": 158,
+      "Price": 0,
+      "Rarity": "Admin"
+    },
+    "untanieled": {
+      "Description": "the infamouser",
+      "DisplayName": "untanieled",
+      "Image": "rbxassetid://17590328425",
+      "Order": 150,
+      "Price": 0,
+      "Rarity": "Special"
+    },
+    "vagabond": {
+      "Author": "crabfish",
+      "AuthorsNew": "135115672",
+      "Description": "RAHHHHH",
+      "DisplayName": "vagabond",
+      "Image": "rbxassetid://126331371666602",
+      "Order": 144,
+      "Rarity": "CICollab"
+    },
+    "vampirehunter": {
+      "Author": "arcadeant",
+      "AuthorsNew": "135133548",
+      "Description": "garlic and stuff",
+      "DisplayName": "vampire hunter",
+      "Exclude": true,
+      "Image": "rbxassetid://77219172731404 ",
+      "Order": 71,
+      "Rarity": "Outrageous"
+    },
+    "vaultboy": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "i feel like war does change but idk that's just me guys",
+      "DisplayName": "vault man",
+      "Exclude": true,
+      "Image": "rbxassetid://139186300067310",
+      "Order": 86,
+      "Price": 0,
+      "Rarity": "Outrageous"
+    },
+    "vigilante": {
+      "Author": "Niclekk",
+      "AuthorsNew": "724254153",
+      "Description": "a long time waiting",
+      "DisplayName": "vigilante",
+      "Image": "rbxassetid://113009715850078",
+      "Order": 201,
+      "Rarity": "Rare"
+    },
+    "witch": {
+      "Author": "SnowyCrest",
+      "AuthorsNew": "687076701",
+      "Description": "hocus pocus",
+      "DisplayName": "witch",
+      "Image": "rbxassetid://102177185622232",
+      "Order": 75,
+      "Rarity": "Legendary"
+    },
+    "wizard": {
+      "Author": "shinonWasTaken & 23sanx",
+      "AuthorsNew": [
+        "704409337",
+        "3900962844"
+      ],
+      "Description": "my potions are too strong for you",
+      "DisplayName": "wizard",
+      "Exclude": true,
+      "Image": "rbxassetid://108409761929374",
+      "Order": 85,
+      "Rarity": "Outrageous"
+    }
   },
-  "KORE": {
-    "Image": "rbxassetid://135944590608710",
-    "Description": "we have korblox at home",
-    "Rarity": "Epic",
-    "DisplayName": "kore"
-  },
-  "ChickenBucket": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://117455586699385",
-    "Description": "a bucket of chicken",
-    "Author": "Ragdulls",
-    "AuthorsNew": "119499978",
-    "DisplayName": "chicken bucket"
-  },
-  "vampirehunter": {
-    "Description": "garlic and stuff",
-    "Author": "arcadeant",
-    "DisplayName": "vampire hunter",
-    "Image": "rbxassetid://77219172731404 ",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "135133548"
-  },
-  "CuteWitch": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://94978306211660",
-    "Description": "APPRENTICE WIIIIIITCH",
-    "Author": "Stevonthy",
-    "AuthorsNew": "254059916",
-    "DisplayName": "apprentice witch"
-  },
-  "CHEF": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://85649573380893",
-    "Description": "i cooka da pizza",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "chef"
-  },
-  "SCARECROW": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://96506498524106",
-    "Description": "i dont want to stand in a field alone anymore",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "scarecrow"
-  },
-  "PRINCESS": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://77704621905028",
-    "Description": "WIP",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "princess"
-  },
-  "WEREWOLF": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://97776129244456",
-    "Description": "i keep having to buy so many shirts",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "werewolf"
-  },
-  "lich": {
-    "Rarity": "Halloween2024",
-    "Image": "rbxassetid://91230082920842",
-    "Description": "Fall.",
-    "Author": "abrahamabugri",
-    "AuthorsNew": "604060894",
-    "DisplayName": "primordial"
-  },
-  "Scientist": {
-    "Rarity": "Mythic",
-    "Image": "rbxassetid://90970995183033",
-    "Description": "ze healing is not as rewarding as ze hurting",
-    "Author": "shinonWasTaken & 23sanx",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ],
-    "DisplayName": "scientist"
-  },
-  "witch": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://102177185622232",
-    "Description": "hocus pocus",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "witch"
-  },
-  "Emperor Sinister": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://71927210047232",
-    "Description": "trick? no. just terror.",
-    "Author": "GlaresOfChaos",
-    "AuthorsNew": "320935834",
-    "DisplayName": "emperor sinister"
-  },
-  "diver": {
-    "Description": "i saw something in the ocean",
-    "Author": "Ragdulls",
-    "DisplayName": "diver",
-    "Image": "rbxassetid://109884807121547",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": "119499978"
-  },
-  "wizard": {
-    "Description": "my potions are too strong for you",
-    "Author": "shinonWasTaken & 23sanx",
-    "DisplayName": "wizard",
-    "Image": "rbxassetid://108409761929374",
-    "Exclude": true,
-    "Rarity": "Outrageous",
-    "AuthorsNew": [
-      "704409337",
-      "3900962844"
-    ]
-  },
-  "sailor": {
-    "Rarity": "Legendary",
-    "Image": "rbxassetid://71707117737861",
-    "Description": "what do you do with a running sailor",
-    "Author": "SnowyCrest",
-    "AuthorsNew": "687076701",
-    "DisplayName": "sailor"
-  }
+  "PlaceVersion": 22765,
+  "Timestamp": "2026-12-12T05:10:30Z"
 }
