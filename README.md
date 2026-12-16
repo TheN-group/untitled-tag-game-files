@@ -3,12 +3,12 @@
 
 A repo that contains lists of content inside untitled tag game.
 
-We will only update this every update.
+I will only update this if requested or I feel like it.
 
 
-## Why did we make this?
+## Why did I make this?
 
-We made this :
+I made this :
 
 - For contributors to know if their submission is added to the game.
 - For [tagging.wiki](https://tagging.wiki/) editors to know what stuff is missing.
