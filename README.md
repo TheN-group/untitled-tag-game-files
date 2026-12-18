@@ -15,4 +15,23 @@ I made this :
 - To view additions and removal of content
 - To know which content are possibly unavailable.
 
+<!-- catalog-stats:start -->
+## Current catalog counts
 
+**Place version:** 22765
+
+**Exported on:** December 12, 2026 at 5:10:30 AM UTC
+
+| Category | Count |
+|---|---:|
+| **Cosmetics** | **582** |
+| ↳ Outfits | 281 |
+| ↳ Emotes | 109 |
+| ↳ Tag Effects | 115 |
+| ↳ Trails | 77 |
+| Maps | 197 |
+| Roles | 137 |
+| Gamemodes | 83 |
+| Music | 361 |
+| **Total Entries** | **1,360** |
+<!-- catalog-stats:end -->
