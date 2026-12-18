@@ -1,0 +1,130 @@
+name: Update catalog statistics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Emotes.json'
+      - 'Gamemodes.json'
+      - 'Maps.json'
+      - 'Music.json'
+      - 'Outfits.json'
+      - 'Roles.json'
+      - 'TagEffects.json'
+      - 'Trails.json'
+      - '.github/workflows/update-catalog.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-statistics-main
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out latest main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Generate catalog statistics
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+
+          const categories = [
+            'Outfits', 'Emotes', 'TagEffects', 'Trails',
+            'Maps', 'Roles', 'Gamemodes', 'Music',
+          ];
+          const catalog = {};
+          const versions = new Set();
+          const timestamps = new Set();
+
+          for (const category of categories) {
+            const file = `${category}.json`;
+            const exported = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (!exported.Data || typeof exported.Data !== 'object' || Array.isArray(exported.Data)) {
+              throw new Error(`${file} must contain a Data object`);
+            }
+            if (!Number.isInteger(exported.PlaceVersion) || !Number.isFinite(Date.parse(exported.Timestamp))) {
+              throw new Error(`${file} has invalid export metadata`);
+            }
+            catalog[category] = Object.values(exported.Data);
+            versions.add(exported.PlaceVersion);
+            timestamps.add(new Date(exported.Timestamp).toISOString());
+          }
+
+          const count = (category) => catalog[category].length;
+          const cosmetics = count('Outfits') + count('Emotes') + count('TagEffects') + count('Trails');
+          const total = categories.reduce((sum, category) => sum + count(category), 0);
+          const fmt = (value) => value.toLocaleString('en-US');
+          const timestamp = [...timestamps].sort().at(-1);
+          const date = new Date(timestamp);
+          const utcDate = date.toLocaleDateString('en-US', {
+            timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric',
+          });
+          const utcTime = date.toLocaleTimeString('en-US', {
+            timeZone: 'UTC', hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true,
+          });
+
+          const start = '<!-- catalog-stats:start -->';
+          const end = '<!-- catalog-stats:end -->';
+          const section = [
+            start,
+            '## Current catalog counts',
+            '',
+            `**Place version:** ${[...versions].sort((a, b) => a - b).join(', ')}`,
+            '',
+            `**${timestamps.size === 1 ? 'Exported on' : 'Latest export'}:** ${utcDate} at ${utcTime} UTC`,
+            '',
+            '| Category | Count |',
+            '|---|---:|',
+            `| **Cosmetics** | **${fmt(cosmetics)}** |`,
+            `| ↳ Outfits | ${fmt(count('Outfits'))} |`,
+            `| ↳ Emotes | ${fmt(count('Emotes'))} |`,
+            `| ↳ Tag Effects | ${fmt(count('TagEffects'))} |`,
+            `| ↳ Trails | ${fmt(count('Trails'))} |`,
+            `| Maps | ${fmt(count('Maps'))} |`,
+            `| Roles | ${fmt(count('Roles'))} |`,
+            `| Gamemodes | ${fmt(count('Gamemodes'))} |`,
+            `| Music | ${fmt(count('Music'))} |`,
+            `| **Total Entries** | **${fmt(total)}** |`,
+            end,
+          ].join('\n');
+
+          const readmePath = 'README.md';
+          const readme = fs.readFileSync(readmePath, 'utf8');
+          const startIndex = readme.indexOf(start);
+          const endIndex = readme.indexOf(end);
+          let updated;
+          if (startIndex === -1 && endIndex === -1) {
+            updated = readme.trimEnd() + '\n\n' + section + '\n';
+          } else if (startIndex >= 0 && endIndex > startIndex &&
+                     readme.indexOf(start, startIndex + start.length) === -1 &&
+                     readme.indexOf(end, endIndex + end.length) === -1) {
+            updated = readme.slice(0, startIndex) + section + readme.slice(endIndex + end.length);
+          } else {
+            throw new Error('README catalog markers are missing, duplicated, or out of order');
+          }
+
+          if (updated !== readme) {
+            fs.writeFileSync(readmePath, updated);
+          }
+          NODE
+
+      - name: Commit updated statistics
+        run: |
+          if git diff --quiet -- README.md; then
+            echo 'Catalog statistics are already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Update catalog statistics'
+          git push origin HEAD:main
