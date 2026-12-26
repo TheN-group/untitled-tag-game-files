@@ -15,6 +15,8 @@ I made this :
 - To view additions and removal of content
 - To know which content are possibly unavailable.
 
+> **Availability note:** Map and gamemode availability is inferred from the `Unavailable` and `AdminOnly` flags in the latest data dump. Live availability may differ, so a map or mode marked unavailable in the dump can still appear in-game.
+
 <!-- catalog-stats:start -->
 ## Current catalog counts
 
