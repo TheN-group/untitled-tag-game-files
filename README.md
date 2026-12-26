@@ -20,20 +20,20 @@ I made this :
 <!-- catalog-stats:start -->
 ## Current catalog counts
 
-**Place version:** 22765
+**Place version:** 22785
 
-**Exported on:** December 12, 2026 at 5:10:30 AM UTC
+**Exported on:** December 26, 2026 at 1:41:27 PM UTC
 
 | Category | Count |
 |---|---:|
-| **Cosmetics** | **582** |
-| ↳ Outfits | 281 |
-| ↳ Emotes | 109 |
+| **Cosmetics** | **594** |
+| ↳ Outfits | 290 |
+| ↳ Emotes | 111 |
 | ↳ Tag Effects | 115 |
-| ↳ Trails | 77 |
-| Maps | 197 |
-| Roles | 137 |
-| Gamemodes | 83 |
-| Music | 361 |
-| **Total Entries** | **1,360** |
+| ↳ Trails | 78 |
+| Maps | 199 |
+| Roles | 144 |
+| Gamemodes | 92 |
+| Music | 396 |
+| **Total Entries** | **1,425** |
 <!-- catalog-stats:end -->
