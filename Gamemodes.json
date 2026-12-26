@@ -99,23 +99,6 @@
       "TimeGivenPerPlayer": 5,
       "Unavailable": true
     },
-    "BlastBomb": {
-      "CardImage": "rbxassetid://15847885747",
-      "Color": "1, 0.466667, 0 - (Color3)",
-      "DefaultTime": 24,
-      "Description": {
-        "Bomb": "you are safe! get close to RUNNERS and blow them up!",
-        "Default": "stay outside the blast!"
-      },
-      "Icon": "rbxassetid://8398552758",
-      "Name": "blast bomb",
-      "NewJoins": "Dead",
-      "Roles": [
-        "Bomb",
-        "Runner"
-      ],
-      "Unavailable": true
-    },
     "BloxJuggernaut": {
       "CardImage": "rbxassetid://18108796578",
       "Color": "0.203922, 0.0313726, 0.831373 - (Color3)",
@@ -329,6 +312,9 @@
       ],
       "TimeGivenPerPlayer": 2,
       "Variants": {
+        "CrownsAndTaggers": {
+          "Weight": 0
+        },
         "DisguisedClassic": {
           "Weight": 10
         },
@@ -338,8 +324,7 @@
       }
     },
     "CoinHoarders": {
-      "AdminOnly": true,
-      "CardImage": "rbxassetid://15847884924",
+      "CardImage": "rbxassetid://72904702339531",
       "Color": "0.937255, 0.721569, 0.219608 - (Color3)",
       "DefaultTime": 180,
       "Description": {
@@ -348,7 +333,7 @@
         ],
         "Poor": "collect COINS!"
       },
-      "Icon": "rbxassetid://120069570578194",
+      "Icon": "rbxassetid://106748186190108",
       "Name": "coin hoarders",
       "NewJoins": "Poor",
       "Roles": [
@@ -357,8 +342,7 @@
         "Gold",
         "Poor",
         "Silver"
-      ],
-      "Unavailable": true
+      ]
     },
     "Competitive": {
       "CardImage": "rbxassetid://16358332027",
@@ -456,8 +440,14 @@
       ],
       "TimeGivenPerPlayer": 3,
       "Variants": {
+        "CrownsAndTaggers": {
+          "Weight": 0
+        },
         "GuardedCrown": {
           "Weight": 10
+        },
+        "PointCrown": {
+          "Weight": 0
         },
         "SoloCrown": {
           "Weight": 10
@@ -491,6 +481,36 @@
         "Crown",
         "Peasant"
       ],
+      "Unavailable": true
+    },
+    "CrownsAndTaggers": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "1, 0.819608, 0 - (Color3)",
+      "DefaultTime": 90,
+      "Description": {
+        "Crown": [
+          "keep your CROWN!",
+          "you are safe! stay away from RUNNERS!"
+        ],
+        "Default": [
+          "get the CROWN!!",
+          "don't get tagged!"
+        ],
+        "Tagger": [
+          "tag them!",
+          "tag the RUNNERS!"
+        ]
+      },
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 160,
+      "Name": "crowns and taggers",
+      "NewJoins": "Runner",
+      "Roles": [
+        "Crown",
+        "Runner",
+        "Tagger"
+      ],
+      "TimeGivenPerPlayer": 2,
       "Unavailable": true
     },
     "DisguisedClassic": {
@@ -1534,6 +1554,22 @@
       "TimeGivenPerPlayer": 4,
       "Unavailable": true
     },
+    "Minefield": {
+      "CardImage": "rbxassetid://107688456353206",
+      "Color": "1, 0.466667, 0 - (Color3)",
+      "DefaultTime": 24,
+      "Description": {
+        "Default": "stay outside the blast!",
+        "Seamine": "you are safe! get close to RUNNERS and blow them up!"
+      },
+      "Icon": "rbxassetid://119652127978859",
+      "Name": "minefield",
+      "NewJoins": "Dead",
+      "Roles": [
+        "Runner",
+        "Seamine"
+      ]
+    },
     "MutantsInfected": {
       "CardImage": "rbxassetid://17085896352",
       "Color": "0, 1, 0.0823529 - (Color3)",
@@ -1620,7 +1656,7 @@
         "RedTeamPaintball"
       ],
       "TimeGivenPerPlayer": 3,
-      "Unavailable": true
+      "Unavailable": false
     },
     "PaintballTeams": {
       "CardImage": "rbxassetid://17613818194",
@@ -1643,7 +1679,7 @@
         "RedTeamPaintball"
       ],
       "TimeGivenPerPlayer": 3,
-      "Unavailable": true,
+      "Unavailable": false,
       "Variants": {
         "PaintballTeamDeathmatch": {
           "Weight": 1
@@ -1666,11 +1702,38 @@
       "Icon": "rbxassetid://124876890173545",
       "Music": "Permafrost",
       "Name": "PERMAFROST",
-      "NewJoins": "Dead",
+      "NewJoins": "Runner",
       "Roles": [
+        "Dead",
         "Runner",
         "Snowman"
       ],
+      "Unavailable": true
+    },
+    "PointCrown": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "1, 0.705882, 0 - (Color3)",
+      "DefaultTime": 90,
+      "Description": {
+        "Crown": [
+          "run away!!!",
+          "keep your CROWN!",
+          "hang on to your royalty!"
+        ],
+        "Default": [
+          "get the CROWN!!",
+          "keep the CROWN to win!"
+        ]
+      },
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 180,
+      "Name": "point crown",
+      "NewJoins": "Peasant",
+      "Roles": [
+        "Crown",
+        "Peasant"
+      ],
+      "TimeGivenPerPlayer": 3,
       "Unavailable": true
     },
     "PoisonFFA": {
@@ -1692,6 +1755,31 @@
         "FFATagger"
       ],
       "TimeGivenPerPlayer": 3,
+      "Unavailable": true
+    },
+    "Portals": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "0.482353, 0.380392, 1 - (Color3)",
+      "DefaultTime": 90,
+      "Description": {
+        "Default": [
+          "run!",
+          "don't get tagged!"
+        ],
+        "Tagger": [
+          "tag them!",
+          "tag the RUNNERS!"
+        ]
+      },
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 160,
+      "Name": "portals",
+      "NewJoins": "Runner",
+      "Roles": [
+        "Runner",
+        "Tagger"
+      ],
+      "TimeGivenPerPlayer": 2,
       "Unavailable": true
     },
     "PowerCrown": {
@@ -1784,6 +1872,44 @@
       ],
       "Unavailable": true
     },
+    "RebelCrown": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "1, 0.819608, 0 - (Color3)",
+      "DefaultTime": 100,
+      "Description": {
+        "Crown": [
+          "run away!!!",
+          "keep your CROWN!",
+          "hang on to your royalty!"
+        ],
+        "Dead": "you'll return!",
+        "Default": [
+          "get the CROWN!!",
+          "keep the CROWN to win!"
+        ],
+        "Knight": [
+          "seize your throne!",
+          "fight to get the CROWN!!"
+        ],
+        "StackedCrown": [
+          "keep your CROWNS!",
+          "collect more CROWNS!"
+        ]
+      },
+      "Family": "Crown",
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 125,
+      "Name": "rebel crown",
+      "NewJoins": "Peasant",
+      "Roles": [
+        "Crown",
+        "Knight",
+        "Peasant",
+        "StackedCrown"
+      ],
+      "TimeGivenPerPlayer": 1.25,
+      "Unavailable": true
+    },
     "RedemptionBomb": {
       "CardImage": "rbxassetid://108547500453509",
       "Color": "1, 0.466667, 0 - (Color3)",
@@ -1857,6 +1983,34 @@
       ],
       "TimeGivenPerPlayer": 4,
       "Unavailable": true
+    },
+    "Sharks": {
+      "CardImage": "rbxassetid://71672770315778",
+      "Color": "0.313726, 0.666667, 0.784314 - (Color3)",
+      "DefaultTime": 125,
+      "Description": {
+        "Default": [
+          "run!",
+          "don't get tagged!",
+          "get to the safe zone!"
+        ],
+        "FrozenShark": "wait to be thawed",
+        "Safe": "",
+        "Shark": [
+          "tag them!",
+          "tag the MINNOWS!"
+        ]
+      },
+      "Icon": "rbxassetid://136741576714888",
+      "MaxTime": 260,
+      "Name": "sharks and minnows",
+      "NewJoins": "Shark",
+      "Roles": [
+        "FrozenShark",
+        "Minnow",
+        "Shark"
+      ],
+      "TimeGivenPerPlayer": 2
     },
     "SlapFFA": {
       "CardImage": "rbxassetid://134889255312978",
@@ -1933,7 +2087,7 @@
           "reap the harvest"
         ]
       },
-      "Icon": "rbxassetid://8417135280",
+      "Icon": "rbxassetid://88861575338513",
       "Music": "Horror",
       "Name": "haunted slasher",
       "NewJoins": "Haunter",
@@ -1959,6 +2113,28 @@
       "TimeGivenPerPlayer": 3,
       "Unavailable": true
     },
+    "SnowballFFA": {
+      "CardImage": "rbxassetid://75898459984060",
+      "Color": "0, 0.807843, 0.968627 - (Color3)",
+      "DefaultTime": 120,
+      "Description": {
+        "FFATagger": [
+          "chill out.",
+          "fight for your life",
+          "you are on your own. fight."
+        ]
+      },
+      "Icon": "rbxassetid://121607887291498",
+      "MaxTime": 210,
+      "Name": "snowball free for all",
+      "NewJoins": "FFATagger",
+      "Roles": [
+        "Dead",
+        "FFATagger"
+      ],
+      "TimeGivenPerPlayer": 2,
+      "Unavailable": true
+    },
     "SoloCrown": {
       "CardImage": "rbxassetid://18334837242",
       "Color": "1, 0.933333, 0.0117647 - (Color3)",
@@ -1976,7 +2152,7 @@
           "keep the CROWN to win!"
         ]
       },
-      "Icon": "rbxassetid://120069570578194",
+      "Icon": "rbxassetid://134609848692595",
       "MaxTime": 200,
       "Name": "solo crown",
       "NewJoins": "Peasant",
@@ -2036,7 +2212,7 @@
         "StackedCrown"
       ],
       "TimeGivenPerPlayer": 4,
-      "Unavailable": false
+      "Unavailable": true
     },
     "SubspaceBomb": {
       "CardImage": "rbxassetid://16728935212",
@@ -2062,6 +2238,74 @@
         "Runner",
         "SubspaceBomb"
       ],
+      "Unavailable": true
+    },
+    "SurvivalOfTheFittest": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "0.431373, 0, 0.27451 - (Color3)",
+      "DefaultTime": 120,
+      "Description": {
+        "Haunter": [
+          "whittle away at their sanity",
+          "swarm and overwhelm the survivors",
+          "draw attention from the real slashers"
+        ],
+        "Hunter": "kill the RUNNERS!",
+        "Infected": "kill the RUNNERS!",
+        "Juggernaut": [
+          "deal with these pests.",
+          "stay alive, no matter what.",
+          "fight, it's your only choice"
+        ],
+        "PatientZero": "kill them all.",
+        "Runner": [
+          "do whatever it takes to stay alive",
+          "there's safety in numbers, stay alive"
+        ],
+        "Slasher": [
+          "kill them all",
+          "hunt your prey",
+          "kill the weak."
+        ]
+      },
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 250,
+      "Name": "survival of the fittest",
+      "NewJoins": "Dead",
+      "Roles": [
+        "Haunter",
+        "Hunter",
+        "Infected",
+        "Juggernaut",
+        "PatientZero",
+        "Runner",
+        "Slasher"
+      ],
+      "TimeGivenPerPlayer": 3,
+      "Unavailable": true
+    },
+    "TagConfirmed": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "1, 0.666667, 0 - (Color3)",
+      "DefaultTime": 180,
+      "Description": [
+        "show them your team is better!",
+        "that other team doesn't deserve life!",
+        "your team is better! prove you are right!"
+      ],
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 300,
+      "Name": "tag confirmed",
+      "NewJoins": [
+        "RedTeam",
+        "BlueTeam"
+      ],
+      "Roles": [
+        "BlueTeam",
+        "Dead",
+        "RedTeam"
+      ],
+      "TimeGivenPerPlayer": 4,
       "Unavailable": true
     },
     "TeamDeathmatch": {
@@ -2096,6 +2340,45 @@
           "Weight": 1.1
         }
       }
+    },
+    "TeamDefense": {
+      "CardImage": "rbxassetid://15847884924",
+      "Color": "1, 0.666667, 0 - (Color3)",
+      "DefaultTime": 150,
+      "Description": {
+        "BlueCaptain": [
+          "carry your team!",
+          "lead and survive!",
+          "endure and fight!",
+          "protect your minions"
+        ],
+        "BlueMinion": [
+          "show them your team is better!",
+          "protect the target at all costs!"
+        ],
+        "RedCaptain": [
+          "carry your team!",
+          "lead and survive!",
+          "endure and fight!",
+          "protect your minions"
+        ],
+        "RedMinion": [
+          "show them your team is better!",
+          "protect the target at all costs!"
+        ]
+      },
+      "Icon": "rbxassetid://120069570578194",
+      "MaxTime": 250,
+      "Name": "team defense",
+      "NewJoins": "BlueMinion",
+      "Roles": [
+        "BlueCaptain",
+        "BlueMinion",
+        "RedCaptain",
+        "RedMinion"
+      ],
+      "TimeGivenPerPlayer": 3,
+      "Unavailable": true
     },
     "TeamDomination": {
       "CardImage": "rbxassetid://18334887765",
@@ -2361,6 +2644,6 @@
       "Unavailable": true
     }
   },
-  "PlaceVersion": 22765,
-  "Timestamp": "2026-12-12T05:10:30Z"
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
 }

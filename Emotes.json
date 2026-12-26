@@ -332,6 +332,30 @@
       "Sound": "Gangnam",
       "WalkSpeed": 10
     },
+    "GoKart": {
+      "Author": "NicolaiXeno & ck7608",
+      "AuthorsNew": [
+        "206198490",
+        "678190017"
+      ],
+      "Booleans": {
+        "DisableTagging": true,
+        "EnableDriving": true,
+        "MuteFootsteps": true
+      },
+      "Description": "beep beep vroom vroom",
+      "DisplayName": "go-kart",
+      "Function": "(function)",
+      "JumpPower": 28,
+      "Model": "GoKart",
+      "Order": 110,
+      "Rarity": "Outrageous",
+      "Sound": "GoKartEngine",
+      "TagSound": "GoKartHonk",
+      "Values": {
+        "MaxSpeed": 32
+      }
+    },
     "Griddy": {
       "Author": "NotVeryOptimistic\nmusic: nicopatty",
       "AuthorsNew": "393950751",
@@ -834,6 +858,7 @@
       "Function": "(function)",
       "Model": "SweatyTryhard",
       "Order": 43,
+      "PreviewFunction": true,
       "Rarity": "Mythic",
       "WalkSpeed": 0
     },
@@ -876,6 +901,33 @@
       "Rarity": "Mythic",
       "Sound": "ThugItOut",
       "WalkSpeed": 0
+    },
+    "Vroom": {
+      "Author": "NicolaiXeno & ck7608",
+      "AuthorsNew": [
+        "206198490",
+        "678190017"
+      ],
+      "Booleans": {
+        "DisableTagging": true,
+        "EnableDriving": true,
+        "MuteFootsteps": true
+      },
+      "Description": "wip",
+      "DisplayName": "vroom",
+      "Exclude": true,
+      "Function": "(function)",
+      "JumpPower": 42,
+      "Model": "GoKart",
+      "Order": 111,
+      "Price": 1000,
+      "Rarity": "Admin",
+      "Sound": "GoKartEngine",
+      "TagSound": "vroomGoKart",
+      "Values": {
+        "MaxSpeed": 64
+      },
+      "WalkSpeed": 64
     },
     "Wave": {
       "Description": "hi!!! hello!!!!!",
@@ -1044,6 +1096,6 @@
       "WalkSpeed": 5
     }
   },
-  "PlaceVersion": 22765,
-  "Timestamp": "2026-12-12T05:10:30Z"
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
 }

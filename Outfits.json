@@ -5,6 +5,13 @@
       "DisplayName": "1x1x1x1",
       "Image": "rbxassetid://17580061485",
       "Order": 11,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.133333, 1, 0 - (Color3)",
+        "ShirtColor": "0.133333, 1, 0 - (Color3)",
+        "SkinColor": "0.133333, 1, 0 - (Color3)",
+        "TextColor": "1, 1, 1 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "3DScannedHumanBeing": {
@@ -13,6 +20,12 @@
       "DisplayName": "3D Scanned Human Being",
       "Image": "rbxassetid://18294681448",
       "Order": 155,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.423529, 0.619608 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.917647, 0.745098, 0.635294 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -22,6 +35,14 @@
       "DisplayName": "a car",
       "Image": "rbxassetid://17599471688",
       "Order": 159,
+      "PreviewColors": {
+        "PantsColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "RoleColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "ShirtColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "SkinColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "TextColor": "0.152941, 0.27451, 0.176471 - (Color3)",
+        "TextOuterColor": "0.388235, 0.372549, 0.384314 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -32,6 +53,12 @@
       "DisplayName": "angel duster",
       "Image": "rbxassetid://136301637456460",
       "Order": 97,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.768627, 0.784314 - (Color3)",
+        "RoleColor": "0.972549, 0.85098, 0.427451 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "AngelGoddessStaffless": {
@@ -41,12 +68,24 @@
       "DisplayName": "angel goddess",
       "Image": "rbxassetid://103577096636383",
       "Order": 270,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "1, 0.819608, 0 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous",
       "Variants": {
         "AngelGoddess": {
           "Description": "goddess of light",
           "DisplayName": "angel goddess (staff)",
           "Image": "rbxassetid://103577096636383",
+          "PreviewColors": {
+            "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+            "RoleColor": "1, 0.819608, 0 - (Color3)",
+            "ShirtColor": "1, 0.819608, 0 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          },
           "Rarity": "Outrageous"
         }
       }
@@ -58,6 +97,12 @@
       "DisplayName": "angel",
       "Image": "rbxassetid://131345188254118",
       "Order": 141,
+      "PreviewColors": {
+        "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "AprilFools_Bacon": {
@@ -65,6 +110,12 @@
       "DisplayName": "bacon",
       "Image": "rbxassetid://109671191588684",
       "Order": 227,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.12549, 0.117647 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.164706, 0.180392, 0.172549 - (Color3)",
+        "SkinColor": "0.780392, 0.780392, 0.780392 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_Blockhead": {
@@ -76,6 +127,12 @@
         "BBomb": "AprilFools_Blockhead_Bomb",
         "Bomb": "AprilFools_Blockhead_Bomb"
       },
+      "PreviewColors": {
+        "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0392157, 0.45098, 0.686275 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_Bob": {
@@ -85,6 +142,12 @@
       "DisplayName": "bob",
       "Image": "rbxassetid://140537729183176",
       "Order": 223,
+      "PreviewColors": {
+        "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_CakeOutfit": {
@@ -92,6 +155,12 @@
       "DisplayName": "cake",
       "Image": "rbxassetid://121305884638732",
       "Order": 221,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "SkinColor": "0.0352941, 0.537255, 0.811765 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_Candi": {
@@ -99,6 +168,12 @@
       "DisplayName": "candi",
       "Image": "rbxassetid://112167723948888",
       "Order": 273,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.282353, 0.737255 - (Color3)",
+        "RoleColor": "0.980392, 0.439216, 0.886275 - (Color3)",
+        "ShirtColor": "0.980392, 0.439216, 0.886275 - (Color3)",
+        "SkinColor": "0.980392, 0.439216, 0.886275 - (Color3)"
+      },
       "Price": 1000,
       "Rarity": "Transcendental"
     },
@@ -107,6 +182,12 @@
       "DisplayName": "dynamic",
       "Image": "rbxassetid://105868675164722",
       "Order": 222,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.580392, 0.596078 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_FriendBall": {
@@ -116,6 +197,12 @@
       "DisplayName": "friend man",
       "Image": "rbxassetid://118644409666821",
       "Order": 225,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.243137, 0.356863 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.141176, 0.243137, 0.356863 - (Color3)",
+        "SkinColor": "0.2, 0.345098, 0.509804 - (Color3)"
+      },
       "Rarity": "Transcendental"
     },
     "AprilFools_Opaque": {
@@ -123,12 +210,24 @@
       "DisplayName": "opaque",
       "Image": "rbxassetid://75480459075581",
       "Order": 224,
+      "PreviewColors": {
+        "PantsColor": "0, 0.345098, 0.764706 - (Color3)",
+        "RoleColor": "0, 0.431373, 0.890196 - (Color3)",
+        "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+        "SkinColor": "0, 0.431373, 0.890196 - (Color3)"
+      },
       "Rarity": "Transcendental",
       "Variants": {
         "sharp": {
           "Description": "comp players sharp",
           "DisplayName": "sharp",
           "Image": "rbxassetid://75480459075581",
+          "PreviewColors": {
+            "PantsColor": "0, 0.345098, 0.764706 - (Color3)",
+            "RoleColor": "0, 0.431373, 0.890196 - (Color3)",
+            "ShirtColor": "0, 0.431373, 0.890196 - (Color3)",
+            "SkinColor": "0, 0.431373, 0.890196 - (Color3)"
+          },
           "Rarity": "Transcendental"
         }
       }
@@ -138,6 +237,12 @@
       "DisplayName": "rock",
       "Image": "rbxassetid://97215158809159",
       "Order": 274,
+      "PreviewColors": {
+        "PantsColor": "0.407843, 0.407843, 0.423529 - (Color3)",
+        "RoleColor": "0.54902, 0.545098, 0.556863 - (Color3)",
+        "ShirtColor": "0.54902, 0.545098, 0.556863 - (Color3)",
+        "SkinColor": "0.54902, 0.545098, 0.556863 - (Color3)"
+      },
       "Price": 1000,
       "Rarity": "Transcendental"
     },
@@ -152,13 +257,25 @@
       "Exclude": true,
       "Image": "rbxassetid://18868881503",
       "Order": 62,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous",
       "Variants": {
         "AstronautHalf": {
           "Description": "OHHHH HE DEAD",
           "DisplayName": "astronaut (open helmet)",
-          "Image": "rbxassetid://18868882900"
+          "Image": "rbxassetid://18868882900",
+          "PreviewColors": {
+            "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
         }
       }
     },
@@ -172,17 +289,36 @@
       "DisplayName": "bill",
       "Image": "rbxassetid://129279366688453",
       "Order": 124,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Legendary",
       "Variants": {
         "bill": {
           "Description": "i dont like this",
           "DisplayName": "bill",
-          "Image": "rbxassetid://129279366688453"
+          "Image": "rbxassetid://129279366688453",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+          }
         },
         "bill_handsome": {
           "Description": "i dont like this",
           "DisplayName": "bill but handsome",
-          "Image": "rbxassetid://103970387916595"
+          "Image": "rbxassetid://103970387916595",
+          "PreviewColors": {
+            "HeadColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+          }
         }
       }
     },
@@ -193,6 +329,12 @@
       "DisplayName": "banana",
       "Image": "rbxassetid://18763563184",
       "Order": 59,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.470588, 0.156863 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Bean": {
@@ -202,6 +344,12 @@
       "DisplayName": "ms. bean",
       "Image": "rbxassetid://122856836607258",
       "Order": 100,
+      "PreviewColors": {
+        "PantsColor": "0.223529, 0.207843, 0.207843 - (Color3)",
+        "RoleColor": "0.345098, 0.266667, 0.227451 - (Color3)",
+        "ShirtColor": "0.345098, 0.266667, 0.227451 - (Color3)",
+        "SkinColor": "0.345098, 0.266667, 0.227451 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "BigShot": {
@@ -211,6 +359,12 @@
       "DisplayName": "BIG SHOT",
       "Image": "rbxassetid://79182167213614",
       "Order": 123,
+      "PreviewColors": {
+        "PantsColor": "0.239216, 0.0823529, 0.521569 - (Color3)",
+        "RoleColor": "0.898039, 0.258824, 0.568627 - (Color3)",
+        "ShirtColor": "0.898039, 0.258824, 0.568627 - (Color3)",
+        "SkinColor": "0.803922, 0.803922, 0.803922 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Blazing": {
@@ -219,8 +373,27 @@
       "DisplayName": "blazing",
       "Image": "rbxassetid://17590581201",
       "Order": 171,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)",
+        "ShirtColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "SkinColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
+    },
+    "BlockyKnight": {
+      "Description": "...",
+      "DisplayName": "blocky knight",
+      "Image": "rbxassetid://117779777470108",
+      "Order": 287,
+      "PreviewColors": {
+        "PantsColor": "0, 0.372549, 0.745098 - (Color3)",
+        "RoleColor": "0, 0.372549, 0.745098 - (Color3)",
+        "ShirtColor": "0, 0.372549, 0.745098 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
     },
     "Bloxxer": {
       "Author": "TO0N3D",
@@ -229,6 +402,12 @@
       "DisplayName": "bloxxer",
       "Image": "rbxassetid://18760981131",
       "Order": 58,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.92549, 0.941176 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "BlueWizard": {
@@ -238,6 +417,12 @@
       "DisplayName": "battle mage",
       "Image": "rbxassetid://104538443056211",
       "Order": 204,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.14902, 0.211765 - (Color3)",
+        "RoleColor": "0.568627, 0.462745, 0.843137 - (Color3)",
+        "ShirtColor": "0.219608, 0.203922, 0.270588 - (Color3)",
+        "SkinColor": "0.568627, 0.462745, 0.843137 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Bomb Plush": {
@@ -247,6 +432,12 @@
       "DisplayName": "bomb plush",
       "Image": "rbxassetid://81629519124063",
       "Order": 258,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.243137, 0.133333 - (Color3)",
+        "RoleColor": "1, 0.552941, 0.00392157 - (Color3)",
+        "ShirtColor": "1, 0.552941, 0.00392157 - (Color3)",
+        "SkinColor": "1, 0.552941, 0.00392157 - (Color3)"
+      },
       "Rarity": "Holiday2025"
     },
     "Bounder": {
@@ -256,6 +447,12 @@
       "DisplayName": "bounder",
       "Image": "rbxassetid://94259860935344",
       "Order": 243,
+      "PreviewColors": {
+        "PantsColor": "0.541176, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.894118, 0.698039, 0.556863 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Brick": {
@@ -263,6 +460,12 @@
       "DisplayName": "brick man",
       "Image": "rbxassetid://17598826609",
       "Order": 52,
+      "PreviewColors": {
+        "PantsColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "RoleColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "ShirtColor": "0.745098, 0.407843, 0.384314 - (Color3)",
+        "SkinColor": "0.745098, 0.407843, 0.384314 - (Color3)"
+      },
       "Rarity": "Uncommon"
     },
     "BrickBuilder": {
@@ -272,6 +475,12 @@
       "DisplayName": "brick builder",
       "Image": "rbxassetid://17859344695",
       "Order": 6,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.219608, 0.266667 - (Color3)",
+        "RoleColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Bulk": {
@@ -282,6 +491,12 @@
       "DisplayName": "bulk",
       "Image": "rbxassetid://135645851118660",
       "Order": 278,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Bunny": {
@@ -290,6 +505,12 @@
       "DisplayName": "bunny",
       "Image": "rbxassetid://112347184275839",
       "Order": 137,
+      "PreviewColors": {
+        "PantsColor": "0.541176, 0.298039, 0.501961 - (Color3)",
+        "RoleColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "ShirtColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "SkinColor": "0.654902, 0.368627, 0.607843 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "BunnyJammies": {
@@ -299,6 +520,13 @@
       "DisplayName": "bunny jammies",
       "Image": "rbxassetid://139052653609828",
       "Order": 209,
+      "PreviewColors": {
+        "HeadColor": "0.960784, 0.933333, 0.776471 - (Color3)",
+        "PantsColor": "0.921569, 0.921569, 0.933333 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Buzzer": {
@@ -309,6 +537,12 @@
       "Image": "rbxassetid://18771314471",
       "LikeAndGroup": true,
       "Order": 19,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.556863, 0.0784314 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous"
     },
@@ -319,6 +553,12 @@
       "DisplayName": "chef",
       "Image": "rbxassetid://85649573380893",
       "Order": 94,
+      "PreviewColors": {
+        "PantsColor": "0.305882, 0.305882, 0.321569 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "Candy Pranker": {
@@ -328,6 +568,12 @@
       "DisplayName": "the beast",
       "Image": "rbxassetid://89266439363827",
       "Order": 95,
+      "PreviewColors": {
+        "PantsColor": "0.462745, 0.25098, 0.12549 - (Color3)",
+        "RoleColor": "0.721569, 0.407843, 0.188235 - (Color3)",
+        "ShirtColor": "0.721569, 0.407843, 0.188235 - (Color3)",
+        "SkinColor": "0.721569, 0.407843, 0.188235 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "CandyCadet": {
@@ -337,6 +583,12 @@
       "DisplayName": "candy cadet",
       "Image": "rbxassetid://133506514652066",
       "Order": 115,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.305882, 0.305882 - (Color3)",
+        "RoleColor": "0.909804, 0.266667, 0.266667 - (Color3)",
+        "ShirtColor": "0.831373, 0.219608, 0.219608 - (Color3)",
+        "SkinColor": "0.992157, 0.878431, 0.501961 - (Color3)"
+      },
       "Rarity": "Holiday2024"
     },
     "CanyonConstable": {
@@ -346,6 +598,12 @@
       "DisplayName": "canyon constable",
       "Image": "rbxassetid://17859344476",
       "Order": 5,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.294118, 0.258824 - (Color3)",
+        "RoleColor": "0.45098, 0.439216, 0.407843 - (Color3)",
+        "ShirtColor": "0.415686, 0.313726, 0.227451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Cardiobunny": {
@@ -358,6 +616,12 @@
       "DisplayName": "cardiobunny",
       "Image": "rbxassetid://18312589833",
       "Order": 17,
+      "PreviewColors": {
+        "PantsColor": "0.894118, 0.894118, 0.909804 - (Color3)",
+        "RoleColor": "0, 0, 1 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.768627, 0.768627, 0.784314 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "CasualFit": {
@@ -367,6 +631,12 @@
       "DisplayName": "casual fit",
       "Image": "rbxassetid://87223537770551",
       "Order": 119,
+      "PreviewColors": {
+        "PantsColor": "0.184314, 0.329412, 0.47451 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Chance Taker": {
@@ -377,6 +647,12 @@
       "DisplayName": "chance taker",
       "Image": "rbxassetid://135645851118660",
       "Order": 256,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.101961, 0.0705882 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Chicken": {
@@ -384,6 +660,12 @@
       "DisplayName": "chicken",
       "Image": "rbxassetid://17636885833",
       "Order": 12,
+      "PreviewColors": {
+        "PantsColor": "0.866667, 0.662745, 0.427451 - (Color3)",
+        "RoleColor": "1, 0, 0.0156863 - (Color3)",
+        "ShirtColor": "1, 1, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.921569, 0.0980392 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "ChickenBucket": {
@@ -393,6 +675,12 @@
       "DisplayName": "chicken bucket",
       "Image": "rbxassetid://117455586699385",
       "Order": 103,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.823529, 0.839216 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Chocolate Vanguard": {
@@ -402,7 +690,29 @@
       "DisplayName": "chocolate vanguard",
       "Image": "rbxassetid://82319077158540",
       "Order": 232,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.188235, 0.141176 - (Color3)",
+        "RoleColor": "0.415686, 0.290196, 0.219608 - (Color3)",
+        "ShirtColor": "0.360784, 0.25098, 0.188235 - (Color3)",
+        "SkinColor": "0.360784, 0.25098, 0.188235 - (Color3)"
+      },
       "Rarity": "Outrageous"
+    },
+    "ChristmasTree": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "hopefully they don't see me",
+      "DisplayName": "christmas tree",
+      "Exclude": true,
+      "Image": "rbxassetid://107252781918288",
+      "Order": 283,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.470588, 1, 0.27451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "ChristmasBundle"
     },
     "Chroma": {
       "Author": "abrahamabugri",
@@ -411,6 +721,12 @@
       "DisplayName": "chroma",
       "Image": "rbxassetid://103168522114753",
       "Order": 142,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.486275, 0.266667 - (Color3)",
+        "RoleColor": "0.733333, 0.811765, 0.443137 - (Color3)",
+        "ShirtColor": "0.572549, 0.709804, 0.380392 - (Color3)",
+        "SkinColor": "0.733333, 0.811765, 0.443137 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Clockwise": {
@@ -420,6 +736,12 @@
       "DisplayName": "clockwise",
       "Image": "rbxassetid://140387725569242",
       "Order": 109,
+      "PreviewColors": {
+        "PantsColor": "0.360784, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.501961, 0.172549, 0.172549 - (Color3)",
+        "ShirtColor": "0.501961, 0.172549, 0.172549 - (Color3)",
+        "SkinColor": "0.501961, 0.172549, 0.172549 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "ClownUTG": {
@@ -429,6 +751,12 @@
       "DisplayName": "clown",
       "Image": "rbxassetid://76894470385324",
       "Order": 140,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.321569, 0.67451 - (Color3)",
+        "RoleColor": "0.298039, 0.423529, 0.854902 - (Color3)",
+        "ShirtColor": "0.298039, 0.423529, 0.854902 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Crossroader": {
@@ -438,6 +766,12 @@
       "DisplayName": "crossroader",
       "Image": "rbxassetid://18321825694",
       "Order": 30,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.411765, 0.262745 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.156863, 0.498039, 0.278431 - (Color3)",
+        "SkinColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Crossroads": {
@@ -446,6 +780,12 @@
       "DisplayName": "crossroads",
       "Image": "rbxassetid://17599808283",
       "Order": 162,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.439216, 0.188235 - (Color3)",
+        "RoleColor": "0.568627, 0.65098, 0.262745 - (Color3)",
+        "ShirtColor": "0.568627, 0.65098, 0.262745 - (Color3)",
+        "SkinColor": "0.568627, 0.65098, 0.262745 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -456,6 +796,12 @@
       "DisplayName": "crown glitcher",
       "Image": "rbxassetid://79370064763956",
       "Order": 259,
+      "PreviewColors": {
+        "PantsColor": "0.92549, 0.627451, 0.0352941 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "1, 0.819608, 0 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Crusader": {
@@ -465,6 +811,12 @@
       "DisplayName": "crusader",
       "Image": "rbxassetid://97861056287300",
       "Order": 205,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.454902, 0.25098 - (Color3)",
+        "RoleColor": "0.854902, 0.690196, 0.384314 - (Color3)",
+        "ShirtColor": "0.854902, 0.690196, 0.384314 - (Color3)",
+        "SkinColor": "0.854902, 0.690196, 0.384314 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "CuteWitch": {
@@ -474,6 +826,12 @@
       "DisplayName": "apprentice witch",
       "Image": "rbxassetid://94978306211660",
       "Order": 101,
+      "PreviewColors": {
+        "PantsColor": "0.215686, 0.133333, 0.266667 - (Color3)",
+        "RoleColor": "0.654902, 0.368627, 0.607843 - (Color3)",
+        "ShirtColor": "0.12549, 0.0784314, 0.156863 - (Color3)",
+        "SkinColor": "0.360784, 0.690196, 0.305882 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "CyberArms": {
@@ -483,6 +841,12 @@
       "DisplayName": "cyber arms",
       "Image": "rbxassetid://75226939821141",
       "Order": 116,
+      "PreviewColors": {
+        "PantsColor": "0.454902, 0.0941176, 0.0941176 - (Color3)",
+        "RoleColor": "0.580392, 0.12549, 0.12549 - (Color3)",
+        "ShirtColor": "0.580392, 0.12549, 0.12549 - (Color3)",
+        "SkinColor": "0.913725, 0.729412, 0.54902 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "DarkSlayer": {
@@ -492,6 +856,12 @@
       "DisplayName": "dark slayer",
       "Image": "rbxassetid://114384621422941",
       "Order": 113,
+      "PreviewColors": {
+        "PantsColor": "0.388235, 0.372549, 0.384314 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.109804, 0.329412, 0.611765 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Delinquent": {
@@ -501,6 +871,12 @@
       "DisplayName": "delinquent",
       "Image": "rbxassetid://94397170995471",
       "Order": 260,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.180392, 0.203922 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.776471, 0.682353 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Demo": {
@@ -510,6 +886,12 @@
       "DisplayName": "demo",
       "Image": "rbxassetid://18869465779",
       "Order": 3,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Demolitionist": {
@@ -519,6 +901,12 @@
       "DisplayName": "demolitionist",
       "Image": "rbxassetid://18336010791",
       "Order": 31,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.729412, 0.729412, 0.745098 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Detective": {
@@ -531,6 +919,12 @@
       "DisplayName": "detective",
       "Image": "rbxassetid://18309980307",
       "Order": 14,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "DevilHunter": {
@@ -541,6 +935,12 @@
       "Exclude": true,
       "Image": "rbxassetid://17859345636",
       "Order": 2,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.156863, 0.164706 - (Color3)",
+        "RoleColor": "0.768627, 0.12549, 0.12549 - (Color3)",
+        "ShirtColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Doll": {
@@ -550,6 +950,12 @@
       "DisplayName": "doll",
       "Image": "rbxassetid://108319725726962",
       "Order": 267,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.423529, 0.305882 - (Color3)",
+        "RoleColor": "0.658824, 0.501961, 0.368627 - (Color3)",
+        "ShirtColor": "0.658824, 0.501961, 0.368627 - (Color3)",
+        "SkinColor": "0.658824, 0.501961, 0.368627 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "Doors_EGOnesieOutfit": {
@@ -559,6 +965,12 @@
       "DisplayName": "goblino onesie",
       "Image": "rbxassetid://71217492475174",
       "Order": 174,
+      "PreviewColors": {
+        "PantsColor": "0.364706, 0.313726, 0.298039 - (Color3)",
+        "RoleColor": "0.560784, 0.188235, 0.188235 - (Color3)",
+        "ShirtColor": "0.560784, 0.188235, 0.188235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "DoorsCollab"
     },
     "Doors_FigureOutfit": {
@@ -568,6 +980,12 @@
       "DisplayName": "figure",
       "Image": "rbxassetid://133498353798339",
       "Order": 175,
+      "PreviewColors": {
+        "PantsColor": "0.470588, 0.380392, 0.337255 - (Color3)",
+        "RoleColor": "0.454902, 0.156863, 0.172549 - (Color3)",
+        "ShirtColor": "0.454902, 0.156863, 0.172549 - (Color3)",
+        "SkinColor": "0.454902, 0.156863, 0.172549 - (Color3)"
+      },
       "Rarity": "DoorsCollab"
     },
     "Doors_SeekOutfit": {
@@ -577,6 +995,12 @@
       "DisplayName": "seeked",
       "Image": "rbxassetid://98155438682223",
       "Order": 176,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "RoleColor": "0.12549, 0.12549, 0.133333 - (Color3)",
+        "ShirtColor": "0.12549, 0.12549, 0.133333 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.109804 - (Color3)"
+      },
       "Rarity": "DoorsCollab"
     },
     "Doors_SeekuChanOutfit": {
@@ -585,6 +1009,12 @@
       "DisplayName": "seek-u-chan",
       "Image": "rbxassetid://71908824143353",
       "Order": 177,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
       "Rarity": "DoorsCollab"
     },
     "Dragonborn": {
@@ -594,6 +1024,12 @@
       "DisplayName": "dragonborn",
       "Image": "rbxassetid://106553278879680",
       "Order": 215,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.101961, 0.180392 - (Color3)",
+        "RoleColor": "0.580392, 0.133333, 0.227451 - (Color3)",
+        "ShirtColor": "0.580392, 0.133333, 0.227451 - (Color3)",
+        "SkinColor": "0.607843, 0.243137, 0.321569 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Drakobloxxer": {
@@ -606,6 +1042,12 @@
       "DisplayName": "DRAKOBLOXXER",
       "Image": "rbxassetid://129697909721570",
       "Order": 121,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0, 0.34902, 1 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Duck": {
@@ -614,6 +1056,12 @@
       "DisplayName": "duck",
       "Image": "rbxassetid://118889516540139",
       "Order": 136,
+      "PreviewColors": {
+        "PantsColor": "0.823529, 0.658824, 0.141176 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "DustDevil": {
@@ -623,6 +1071,12 @@
       "DisplayName": "dust devil",
       "Image": "rbxassetid://17859344884",
       "Order": 22,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.196078, 0.188235 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.54902, 0.533333, 0.517647 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Elf": {
@@ -632,6 +1086,12 @@
       "DisplayName": "elf",
       "Image": "rbxassetid://106083769192851",
       "Order": 114,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.196078, 0.164706 - (Color3)",
+        "RoleColor": "0.266667, 0.423529, 0.203922 - (Color3)",
+        "ShirtColor": "0.266667, 0.423529, 0.203922 - (Color3)",
+        "SkinColor": "0.913725, 0.8, 0.596078 - (Color3)"
+      },
       "Rarity": "Holiday2024"
     },
     "Elf Warrior": {
@@ -641,6 +1101,12 @@
       "DisplayName": "elf warrior",
       "Image": "rbxassetid://100626466467072",
       "Order": 244,
+      "PreviewColors": {
+        "PantsColor": "0.305882, 0.235294, 0.180392 - (Color3)",
+        "RoleColor": "0.266667, 0.541176, 0.219608 - (Color3)",
+        "ShirtColor": "0.266667, 0.541176, 0.219608 - (Color3)",
+        "SkinColor": "0.913725, 0.760784, 0.647059 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Emperor Sinister": {
@@ -650,6 +1116,12 @@
       "DisplayName": "emperor sinister",
       "Image": "rbxassetid://71927210047232",
       "Order": 235,
+      "PreviewColors": {
+        "PantsColor": "0.686275, 0.360784, 0 - (Color3)",
+        "RoleColor": "1, 0.580392, 0 - (Color3)",
+        "ShirtColor": "1, 0.580392, 0 - (Color3)",
+        "SkinColor": "1, 0.580392, 0 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Engineer": {
@@ -659,6 +1131,12 @@
       "DisplayName": "engie",
       "Image": "rbxassetid://18627236956",
       "Order": 56,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.313726, 0.25098 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.831373, 0.517647 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "FallenAngel": {
@@ -668,6 +1146,12 @@
       "DisplayName": "fallen angel",
       "Image": "rbxassetid://131634678146634",
       "Order": 269,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.211765, 0.219608 - (Color3)",
+        "RoleColor": "0.690196, 0.0470588, 0.14902 - (Color3)",
+        "ShirtColor": "0.501961, 0.0941176, 0.164706 - (Color3)",
+        "SkinColor": "0.690196, 0.0470588, 0.14902 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "FemGuest": {
@@ -677,6 +1161,12 @@
       "DisplayName": "femguest",
       "Image": "rbxassetid://72673117307860",
       "Order": 229,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0, 0, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "FishSkin": {
@@ -686,6 +1176,12 @@
       "DisplayName": "fish",
       "Image": "rbxassetid://129143482122700",
       "Order": 266,
+      "PreviewColors": {
+        "PantsColor": "0.435294, 0.541176, 0.737255 - (Color3)",
+        "RoleColor": "0.556863, 0.662745, 0.858824 - (Color3)",
+        "ShirtColor": "0.556863, 0.662745, 0.858824 - (Color3)",
+        "SkinColor": "0.556863, 0.662745, 0.858824 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Fishermen": {
@@ -695,6 +1191,12 @@
       "DisplayName": "fisherman",
       "Image": "rbxassetid://95185992451072",
       "Order": 131,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "Fortress Crasher": {
@@ -704,6 +1206,12 @@
       "DisplayName": "fortress crasher",
       "Image": "rbxassetid://94070469844969",
       "Order": 242,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.305882, 0.305882 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.768627, 0.156863, 0.109804 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Fox": {
@@ -712,6 +1220,12 @@
       "DisplayName": "wolf",
       "Image": "rbxassetid://138619706004272",
       "Order": 138,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.196078, 0.196078 - (Color3)",
+        "RoleColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "ShirtColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "SkinColor": "0.639216, 0.294118, 0.294118 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Foxie": {
@@ -721,6 +1235,12 @@
       "DisplayName": "foxie",
       "Image": "rbxassetid://90636858267104",
       "Order": 245,
+      "PreviewColors": {
+        "PantsColor": "0.25098, 0.235294, 0.235294 - (Color3)",
+        "RoleColor": "0.768627, 0.203922, 0.188235 - (Color3)",
+        "ShirtColor": "0.768627, 0.203922, 0.188235 - (Color3)",
+        "SkinColor": "0.933333, 0.815686, 0.745098 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "FrankMonster": {
@@ -731,6 +1251,12 @@
       "Exclude": true,
       "Image": "rbxassetid://107371458089882",
       "Order": 106,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.423529, 0.619608, 0.360784 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "GHOUL": {
@@ -740,6 +1266,12 @@
       "DisplayName": "ghoul",
       "Image": "rbxassetid://125244052961414",
       "Order": 93,
+      "PreviewColors": {
+        "PantsColor": "0.85098, 0.32549, 0.32549 - (Color3)",
+        "RoleColor": "0.647059, 0.168627, 0.239216 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "0.647059, 0.168627, 0.239216 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "Gameblox": {
@@ -749,6 +1281,12 @@
       "DisplayName": "gameblox",
       "Image": "rbxassetid://18627053960",
       "Order": 55,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.423529, 0.843137 - (Color3)",
+        "RoleColor": "0.0941176, 0.517647, 0.960784 - (Color3)",
+        "ShirtColor": "0.0941176, 0.517647, 0.960784 - (Color3)",
+        "SkinColor": "0.0941176, 0.517647, 0.960784 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "GhostMod": {
@@ -757,6 +1295,12 @@
       "DisplayName": "ghost mod",
       "Image": "rbxassetid://17601053684",
       "Order": 161,
+      "PreviewColors": {
+        "PantsColor": "0.482353, 0.792157, 1 - (Color3)",
+        "RoleColor": "0.482353, 0.792157, 1 - (Color3)",
+        "ShirtColor": "0.482353, 0.792157, 1 - (Color3)",
+        "SkinColor": "0.482353, 0.792157, 1 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -768,6 +1312,12 @@
       "Exclude": true,
       "Image": "rbxassetid://123178738448051",
       "Order": 279,
+      "PreviewColors": {
+        "PantsColor": "0.129412, 0.129412, 0.129412 - (Color3)",
+        "RoleColor": "0.423529, 0.423529, 0.423529 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.172549 - (Color3)",
+        "SkinColor": "0.12549, 0.12549, 0.141176 - (Color3)"
+      },
       "Rarity": "HalloweenBundle"
     },
     "Gifted": {
@@ -778,6 +1328,12 @@
       "Exclude": true,
       "Image": "rbxassetid://73651602481442",
       "Order": 125,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Guy": {
@@ -786,6 +1342,12 @@
       "Exclude": true,
       "Image": "rbxassetid://131052407030404",
       "Order": 202,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.101961, 0.117647 - (Color3)",
+        "RoleColor": "0.384314, 0.439216, 0.541176 - (Color3)",
+        "ShirtColor": "0.12549, 0.133333, 0.14902 - (Color3)",
+        "SkinColor": "0.690196, 0.721569, 0.768627 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Hallows2024_Crown": {
@@ -794,6 +1356,12 @@
       "DisplayName": "hallows crown",
       "Image": "rbxassetid://18307772546",
       "Order": 180,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "RoleColor": "1, 0.819608, 0 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "1, 0.819608, 0 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_EyelessJack": {
@@ -802,6 +1370,12 @@
       "DisplayName": "hallows eyeless jack",
       "Image": "rbxassetid://18307772546",
       "Order": 184,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.117647, 0.141176 - (Color3)",
+        "RoleColor": "0.164706, 0.180392, 0.219608 - (Color3)",
+        "ShirtColor": "0.164706, 0.180392, 0.219608 - (Color3)",
+        "SkinColor": "0.164706, 0.180392, 0.219608 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_Headless": {
@@ -810,6 +1384,12 @@
       "DisplayName": "hallows headless",
       "Image": "rbxassetid://18307772546",
       "Order": 182,
+      "PreviewColors": {
+        "PantsColor": "0.12549, 0.117647, 0.14902 - (Color3)",
+        "RoleColor": "0.188235, 0.172549, 0.211765 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.211765 - (Color3)",
+        "SkinColor": "0.188235, 0.172549, 0.211765 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_Jason": {
@@ -818,6 +1398,12 @@
       "DisplayName": "hallows jason",
       "Image": "rbxassetid://18307772546",
       "Order": 186,
+      "PreviewColors": {
+        "PantsColor": "0.14902, 0.156863, 0.141176 - (Color3)",
+        "RoleColor": "0.211765, 0.227451, 0.203922 - (Color3)",
+        "ShirtColor": "0.211765, 0.227451, 0.203922 - (Color3)",
+        "SkinColor": "0.211765, 0.227451, 0.203922 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_JeffTheKiller": {
@@ -826,6 +1412,12 @@
       "Image": "rbxassetid://128300680212360",
       "LikeAndGroup": true,
       "Order": 183,
+      "PreviewColors": {
+        "PantsColor": "1, 1, 1 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Legendary"
     },
@@ -835,6 +1427,12 @@
       "DisplayName": "hallows saint",
       "Image": "rbxassetid://18307772546",
       "Order": 189,
+      "PreviewColors": {
+        "PantsColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "RoleColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "ShirtColor": "0.490196, 0.490196, 0.490196 - (Color3)",
+        "SkinColor": "0.490196, 0.490196, 0.490196 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_Skeleton": {
@@ -843,6 +1441,12 @@
       "DisplayName": "hallows skeleton",
       "Image": "rbxassetid://18307772546",
       "Order": 188,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_Slenderman": {
@@ -851,6 +1455,12 @@
       "DisplayName": "hallows slenderman",
       "Image": "rbxassetid://18307772546",
       "Order": 187,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0784314 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.101961 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_SmileDog": {
@@ -859,6 +1469,12 @@
       "DisplayName": "hallows smile dog",
       "Image": "rbxassetid://18307772546",
       "Order": 185,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.12549, 0.12549 - (Color3)",
+        "RoleColor": "0.658824, 0.141176, 0.141176 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.172549 - (Color3)",
+        "SkinColor": "0.658824, 0.141176, 0.141176 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Hallows2024_WitchHat": {
@@ -867,7 +1483,42 @@
       "DisplayName": "hallows witchhat",
       "Image": "rbxassetid://18307772546",
       "Order": 181,
+      "PreviewColors": {
+        "PantsColor": "0.0352941, 0.00784314, 0.0470588 - (Color3)",
+        "RoleColor": "0.313726, 0, 0.352941 - (Color3)",
+        "ShirtColor": "0.305882, 0, 0.384314 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Admin"
+    },
+    "HotChocolate": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "now, how 'bout i fix you some chocolate?",
+      "DisplayName": "hot chocolate",
+      "Exclude": true,
+      "Image": "rbxassetid://84840107932477",
+      "Order": 286,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.262745, 0.270588 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Mythic"
+    },
+    "HungryZombie": {
+      "Description": "brainz...",
+      "DisplayName": "hungry zombie",
+      "Image": "rbxassetid://84665374879308",
+      "Order": 289,
+      "PreviewColors": {
+        "PantsColor": "0.352941, 0.470588, 0.745098 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
+      "Rarity": "Outrageous"
     },
     "IGOR": {
       "Author": "abrahamabugri",
@@ -876,6 +1527,12 @@
       "DisplayName": "igor",
       "Image": "rbxassetid://80593746778633",
       "Order": 200,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.360784, 0.815686 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0941176, 0.423529, 0.92549 - (Color3)",
+        "SkinColor": "0.721569, 0.556863, 0.4 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "InfectionOutfit": {
@@ -885,6 +1542,12 @@
       "DisplayName": "infection",
       "Image": "rbxassetid://105356260077125",
       "Order": 178,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.478431, 0.282353, 0.282353 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "ItsThump": {
@@ -892,6 +1555,12 @@
       "DisplayName": "thump",
       "Image": "rbxassetid://14606409728",
       "Order": 220,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.541176, 0.12549 - (Color3)",
+        "RoleColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "ShirtColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Special"
     },
@@ -905,6 +1574,12 @@
       "DisplayName": "janitor",
       "Image": "rbxassetid://18771492464",
       "Order": 20,
+      "PreviewColors": {
+        "PantsColor": "0, 0.12549, 0.376471 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.278431, 0.290196, 1 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Jester": {
@@ -914,6 +1589,12 @@
       "DisplayName": "jester",
       "Image": "rbxassetid://90068073267489",
       "Order": 111,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "KORE": {
@@ -921,6 +1602,13 @@
       "DisplayName": "kore",
       "Image": "rbxassetid://135944590608710",
       "Order": 193,
+      "PreviewColors": {
+        "HeadColor": "0.376471, 0.447059, 0.556863 - (Color3)",
+        "PantsColor": "0.243137, 0.321569, 0.478431 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.345098, 0.439216, 0.619608 - (Color3)",
+        "SkinColor": "0.854902, 0.878431, 0.917647 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "KillDroid": {
@@ -930,6 +1618,12 @@
       "DisplayName": "killdroid",
       "Image": "rbxassetid://84524402332805",
       "Order": 261,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.203922, 0.203922 - (Color3)",
+        "RoleColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "ShirtColor": "0.639216, 0.294118, 0.294118 - (Color3)",
+        "SkinColor": "0.639216, 0.294118, 0.294118 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Kimono": {
@@ -939,6 +1633,12 @@
       "DisplayName": "kimono",
       "Image": "rbxassetid://106063197994396",
       "Order": 53,
+      "PreviewColors": {
+        "PantsColor": "0.203922, 0.113725, 0.0823529 - (Color3)",
+        "RoleColor": "0.854902, 0.67451, 0.847059 - (Color3)",
+        "ShirtColor": "0.909804, 0.768627, 0.901961 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "King": {
@@ -947,6 +1647,12 @@
       "DisplayName": "king",
       "Image": "rbxassetid://18307772546",
       "Order": 179,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
       "Rarity": "Special"
     },
     "KingWin": {
@@ -955,6 +1661,12 @@
       "DisplayName": "king (winner)",
       "Image": "rbxassetid://18307772546",
       "Order": 190,
+      "PreviewColors": {
+        "PantsColor": "0, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Rarity": "Special"
     },
     "Kitty": {
@@ -964,6 +1676,12 @@
       "DisplayName": "kitty",
       "Image": "rbxassetid://76311030218641",
       "Order": 231,
+      "PreviewColors": {
+        "PantsColor": "0.290196, 0.188235, 0.14902 - (Color3)",
+        "RoleColor": "0.384314, 0.258824, 0.203922 - (Color3)",
+        "ShirtColor": "0.384314, 0.258824, 0.203922 - (Color3)",
+        "SkinColor": "0.94902, 0.831373, 0.729412 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Knight": {
@@ -977,13 +1695,25 @@
       "Image": "rbxassetid://18309579270",
       "LikeAndGroup": true,
       "Order": 13,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "RoleColor": "0.388235, 0.372549, 0.384314 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous",
       "Variants": {
         "PearlescantKnight": {
           "Description": "shiny! don't touch, please",
           "DisplayName": "pearlescant knight",
-          "Image": "rbxassetid://18769075193"
+          "Image": "rbxassetid://18769075193",
+          "PreviewColors": {
+            "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "SkinColor": "0.921569, 0.921569, 0.941176 - (Color3)"
+          }
         }
       }
     },
@@ -994,12 +1724,24 @@
       "DisplayName": "kombatant",
       "Image": "rbxassetid://123933910818562",
       "Order": 271,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Epic",
       "Variants": {
         "Kombat Ninja No Hood": {
           "Description": "GET OVER HERE!",
           "DisplayName": "Kombatant (hoodless)",
           "Image": "rbxassetid://123933910818562",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+          },
           "Rarity": "Epic"
         }
       }
@@ -1011,6 +1753,12 @@
       "Exclude": true,
       "Image": "rbxassetid://139854766358175",
       "Order": 195,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Leprechaun": {
@@ -1020,6 +1768,12 @@
       "DisplayName": "leprechaun",
       "Image": "rbxassetid://103464654671517",
       "Order": 203,
+      "PreviewColors": {
+        "PantsColor": "0.266667, 0.203922, 0.12549 - (Color3)",
+        "RoleColor": "0, 0.498039, 0 - (Color3)",
+        "ShirtColor": "0, 0.498039, 0 - (Color3)",
+        "SkinColor": "0.941176, 0.8, 0.67451 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Lifeguard": {
@@ -1030,6 +1784,12 @@
       "DisplayName": "lifeguard",
       "Image": "rbxassetid://135645851118660",
       "Order": 275,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "MELO": {
@@ -1039,13 +1799,25 @@
       "DisplayName": "melo",
       "Image": "rbxassetid://79393443861392",
       "Order": 214,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.164706, 0.227451 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.94902, 0.878431, 0.831373 - (Color3)"
+      },
       "Rarity": "Outrageous",
       "Variants": {
         "MESSYMELO": {
           "Author": "GlaresOfChaos & NicolaiXeno",
           "Description": "popipo",
           "DisplayName": "messy hair melo",
-          "Image": "rbxassetid://81813503935517"
+          "Image": "rbxassetid://81813503935517",
+          "PreviewColors": {
+            "PantsColor": "0.180392, 0.219608, 0.25098 - (Color3)",
+            "RoleColor": "0.443137, 0.72549, 0.858824 - (Color3)",
+            "ShirtColor": "0.501961, 0.733333, 0.858824 - (Color3)",
+            "SkinColor": "0.94902, 0.878431, 0.831373 - (Color3)"
+          }
         }
       }
     },
@@ -1056,6 +1828,12 @@
       "DisplayName": "maid",
       "Image": "rbxassetid://127372620913310",
       "Order": 96,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Mark": {
@@ -1065,6 +1843,12 @@
       "DisplayName": "mark",
       "Image": "rbxassetid://87153017013139",
       "Order": 145,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.235294, 0.243137 - (Color3)",
+        "RoleColor": "0.305882, 0.313726, 0.321569 - (Color3)",
+        "ShirtColor": "0.305882, 0.313726, 0.321569 - (Color3)",
+        "SkinColor": "0.423529, 0.439216, 0.454902 - (Color3)"
+      },
       "Rarity": "CICollab"
     },
     "MeloBunny": {
@@ -1074,6 +1858,12 @@
       "DisplayName": "melo bunny",
       "Image": "rbxassetid://104755835076816",
       "Order": 211,
+      "PreviewColors": {
+        "PantsColor": "0.203922, 0.211765, 0.235294 - (Color3)",
+        "RoleColor": "0.737255, 0.827451, 1 - (Color3)",
+        "ShirtColor": "0.439216, 0.494118, 0.619608 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Mimic": {
@@ -1083,6 +1873,12 @@
       "DisplayName": "mimic",
       "Image": "rbxassetid://121669657587452",
       "Order": 117,
+      "PreviewColors": {
+        "PantsColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "RoleColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "ShirtColor": "0.0352941, 0.537255, 0.811765 - (Color3)",
+        "SkinColor": "0.14902, 0.517647, 0.792157 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Mito": {
@@ -1092,6 +1888,12 @@
       "DisplayName": "mito",
       "Image": "rbxassetid://110809361921124",
       "Order": 234,
+      "PreviewColors": {
+        "PantsColor": "0.462745, 0.203922, 0.219608 - (Color3)",
+        "RoleColor": "0.619608, 0.282353, 0.298039 - (Color3)",
+        "ShirtColor": "0.619608, 0.282353, 0.298039 - (Color3)",
+        "SkinColor": "0.92549, 0.784314, 0.698039 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "MonsterHouseOutfit": {
@@ -1101,6 +1903,12 @@
       "DisplayName": "haunted house",
       "Image": "rbxassetid://113722372778759",
       "Order": 104,
+      "PreviewColors": {
+        "PantsColor": "0.419608, 0.376471, 0.419608 - (Color3)",
+        "RoleColor": "1, 0.533333, 0 - (Color3)",
+        "ShirtColor": "0.529412, 0.478431, 0.529412 - (Color3)",
+        "SkinColor": "1, 0.533333, 0 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "MrRobot": {
@@ -1108,7 +1916,40 @@
       "DisplayName": "mr. robot",
       "Image": "rbxassetid://17590371172",
       "Order": 42,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.329412, 0.235294 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.8, 0.556863, 0.411765 - (Color3)",
+        "SkinColor": "0.690196, 0.52549, 0.407843 - (Color3)"
+      },
       "Rarity": "Legendary"
+    },
+    "MrWellington": {
+      "Description": "come close!",
+      "DisplayName": "mr wellington",
+      "Exclude": true,
+      "Image": "rbxassetid://80599179034867",
+      "Order": 282,
+      "PreviewColors": {
+        "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "RoleColor": "0.458824, 0, 0 - (Color3)",
+        "ShirtColor": "0.458824, 0, 0 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
+      "Rarity": "ChristmasBundle",
+      "Variants": {
+        "MeltedWellington": {
+          "Description": "enough of this...",
+          "DisplayName": "melted wellington",
+          "Image": "rbxassetid://75446462843966",
+          "PreviewColors": {
+            "PantsColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "RoleColor": "0.458824, 0, 0 - (Color3)",
+            "ShirtColor": "0.458824, 0, 0 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
+        }
+      }
     },
     "Mummy": {
       "Author": "abrahamabugri",
@@ -1117,6 +1958,12 @@
       "DisplayName": "mummy",
       "Image": "rbxassetid://137890030934340",
       "Order": 105,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.839216, 0.776471, 0.65098 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "Nightstitch": {
@@ -1126,6 +1973,12 @@
       "DisplayName": "nightstitch",
       "Image": "rbxassetid://83139212250841",
       "Order": 236,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "RoleColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "ShirtColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "SkinColor": "0.227451, 0.227451, 0.243137 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Nutcracker": {
@@ -1135,6 +1988,12 @@
       "DisplayName": "Nutcracker",
       "Image": "rbxassetid://81539401661594",
       "Order": 118,
+      "PreviewColors": {
+        "PantsColor": "0.196078, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.670588 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
       "Rarity": "Holiday2024"
     },
     "PRINCESS": {
@@ -1144,6 +2003,12 @@
       "DisplayName": "princess",
       "Image": "rbxassetid://77704621905028",
       "Order": 89,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.423529, 0.133333 - (Color3)",
+        "RoleColor": "0.886275, 0.196078, 0.196078 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "PUMPKIN": {
@@ -1153,6 +2018,12 @@
       "DisplayName": "pumpkin",
       "Image": "rbxassetid://128210521315602",
       "Order": 92,
+      "PreviewColors": {
+        "PantsColor": "0.647059, 0.141176, 0.141176 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "SkinColor": "0.917647, 0.580392, 0.266667 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "Pal": {
@@ -1162,6 +2033,12 @@
       "DisplayName": "pal",
       "Image": "rbxassetid://118091828780969",
       "Order": 228,
+      "PreviewColors": {
+        "PantsColor": "0, 0.388235, 0.831373 - (Color3)",
+        "RoleColor": "0, 0, 0 - (Color3)",
+        "ShirtColor": "0, 0.45098, 1 - (Color3)",
+        "SkinColor": "1, 0.8, 0.6 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "PeanutButterJelly": {
@@ -1171,6 +2048,12 @@
       "DisplayName": "pb&j",
       "Image": "rbxassetid://18763673427",
       "Order": 60,
+      "PreviewColors": {
+        "PantsColor": "0.886275, 0.607843, 0.25098 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.835294, 0.45098, 0.239216 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Pirate": {
@@ -1179,6 +2062,12 @@
       "Exclude": true,
       "Image": "rbxassetid://118289245091461",
       "Order": 194,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "PixelBunny": {
@@ -1188,6 +2077,12 @@
       "DisplayName": "pixel bunny",
       "Image": "rbxassetid://117227457460509",
       "Order": 213,
+      "PreviewColors": {
+        "PantsColor": "0, 0.266667, 0.8 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0, 0.34902, 1 - (Color3)",
+        "SkinColor": "0, 0.34902, 1 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "PlagueDoctor": {
@@ -1201,6 +2096,12 @@
       "Exclude": true,
       "Image": "rbxassetid://18312522334",
       "Order": 16,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.14902, 0.14902, 0.164706 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Plumber": {
@@ -1210,6 +2111,12 @@
       "DisplayName": "plumber",
       "Image": "rbxassetid://70496204530522",
       "Order": 210,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.227451, 0.619608 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0, 0.34902, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Plushie": {
@@ -1219,6 +2126,12 @@
       "DisplayName": "plushie",
       "Image": "rbxassetid://122179105265446",
       "Order": 133,
+      "PreviewColors": {
+        "PantsColor": "0.0156863, 0.686275, 0.92549 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.0431373, 0.45098, 0.686275 - (Color3)",
+        "SkinColor": "0.8, 0.815686, 0.839216 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Pretty Princess": {
@@ -1229,6 +2142,12 @@
       "DisplayName": "pretty princess",
       "Image": "rbxassetid://135645851118660",
       "Order": 233,
+      "PreviewColors": {
+        "PantsColor": "0, 0.345098, 0.72549 - (Color3)",
+        "RoleColor": "0, 0.517647, 1 - (Color3)",
+        "ShirtColor": "0, 0.517647, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "RavenReaper": {
@@ -1238,6 +2157,12 @@
       "DisplayName": "raven reaper",
       "Image": "rbxassetid://17859345455",
       "Order": 4,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.156863, 0.172549 - (Color3)",
+        "RoleColor": "0.211765, 0.203922, 0.211765 - (Color3)",
+        "ShirtColor": "0.211765, 0.203922, 0.211765 - (Color3)",
+        "SkinColor": "0.266667, 0.282353, 0.305882 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Regiment": {
@@ -1247,12 +2172,24 @@
       "DisplayName": "regiment",
       "Image": "rbxassetid://94893980604343",
       "Order": 230,
+      "PreviewColors": {
+        "PantsColor": "0.321569, 0.266667, 0.203922 - (Color3)",
+        "RoleColor": "0.266667, 0.462745, 0.25098 - (Color3)",
+        "ShirtColor": "0.266667, 0.462745, 0.25098 - (Color3)",
+        "SkinColor": "0.941176, 0.8, 0.682353 - (Color3)"
+      },
       "Rarity": "Outrageous",
       "Variants": {
         "Titan Shifter": {
           "Description": "standard issue uniform of those who dare to fight beyond the walls",
           "DisplayName": "titan shifter",
           "Image": "rbxassetid://73752741001376",
+          "PreviewColors": {
+            "PantsColor": "0.266667, 0.203922, 0.156863 - (Color3)",
+            "RoleColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+            "ShirtColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+            "SkinColor": "0.941176, 0.8, 0.682353 - (Color3)"
+          },
           "Rarity": "Outrageous"
         }
       }
@@ -1264,6 +2201,12 @@
       "DisplayName": "renegade",
       "Image": "rbxassetid://18625477260",
       "Order": 54,
+      "PreviewColors": {
+        "PantsColor": "0.192157, 0.172549, 0.188235 - (Color3)",
+        "RoleColor": "0.25098, 0.235294, 0.25098 - (Color3)",
+        "ShirtColor": "0.192157, 0.172549, 0.188235 - (Color3)",
+        "SkinColor": "0.180392, 0.188235, 0.203922 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "RoboArms": {
@@ -1273,6 +2216,12 @@
       "DisplayName": "robo arms",
       "Image": "rbxassetid://105554016226368",
       "Order": 44,
+      "PreviewColors": {
+        "PantsColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Rockstar": {
@@ -1286,6 +2235,12 @@
       "Image": "rbxassetid://18325895613",
       "LikeAndGroup": true,
       "Order": 24,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.141176 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.831373, 0.776471, 0.752941 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous"
     },
@@ -1296,6 +2251,12 @@
       "DisplayName": "roswell",
       "Image": "rbxassetid://17863914821",
       "Order": 23,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.611765, 0.541176 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.658824, 0.690196, 0.619608 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "RuinGuard": {
@@ -1305,6 +2266,12 @@
       "DisplayName": "ruin guard",
       "Image": "rbxassetid://112318080069990",
       "Order": 268,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.454902, 0.462745, 0.494118 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Runner Plush": {
@@ -1314,6 +2281,12 @@
       "DisplayName": "runner plush",
       "Image": "rbxassetid://111262054338170",
       "Order": 257,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Holiday2025"
     },
     "SB_Jorgis": {
@@ -1323,6 +2296,12 @@
       "DisplayName": "jorgis",
       "Image": "rbxassetid://92983294400204",
       "Order": 148,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.329412, 0.345098 - (Color3)",
+        "RoleColor": "0.403922, 0, 0.635294 - (Color3)",
+        "ShirtColor": "0.403922, 0, 0.635294 - (Color3)",
+        "SkinColor": "0.572549, 0.572549, 0.588235 - (Color3)"
+      },
       "Rarity": "SlapBattlesCollab"
     },
     "SB_Pablo": {
@@ -1332,6 +2311,12 @@
       "DisplayName": "pablo",
       "Image": "rbxassetid://109886832085407",
       "Order": 149,
+      "PreviewColors": {
+        "PantsColor": "0.803922, 0.803922, 0.803922 - (Color3)",
+        "RoleColor": "0.0745098, 0.741176, 0 - (Color3)",
+        "ShirtColor": "0.803922, 0.803922, 0.803922 - (Color3)",
+        "SkinColor": "0.0745098, 0.741176, 0 - (Color3)"
+      },
       "Rarity": "SlapBattlesCollab"
     },
     "SCARECROW": {
@@ -1341,6 +2326,12 @@
       "DisplayName": "scarecrow",
       "Image": "rbxassetid://96506498524106",
       "Order": 90,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.647059, 0.239216, 0.313726 - (Color3)",
+        "ShirtColor": "0.647059, 0.176471, 0.176471 - (Color3)",
+        "SkinColor": "0.690196, 0.219608, 0.219608 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "SCP096": {
@@ -1349,12 +2340,24 @@
       "DisplayName": "scp-096",
       "Image": "rbxassetid://17617086834",
       "Order": 167,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.705882, 0.698039 - (Color3)",
+        "RoleColor": "0.823529, 0.807843, 0.8 - (Color3)",
+        "ShirtColor": "0.823529, 0.807843, 0.8 - (Color3)",
+        "SkinColor": "0.823529, 0.807843, 0.8 - (Color3)"
+      },
       "Rarity": "Admin",
       "Variants": {
         "Enraged": {
           "Description": "JOE",
           "DisplayName": "4 freaking studs",
-          "Image": "rbxassetid://17618539228"
+          "Image": "rbxassetid://17618539228",
+          "PreviewColors": {
+            "PantsColor": "0.721569, 0.705882, 0.698039 - (Color3)",
+            "RoleColor": "0.823529, 0.807843, 0.8 - (Color3)",
+            "ShirtColor": "0.823529, 0.807843, 0.8 - (Color3)",
+            "SkinColor": "0.823529, 0.807843, 0.8 - (Color3)"
+          }
         }
       }
     },
@@ -1365,12 +2368,24 @@
       "DisplayName": "SWAT",
       "Image": "rbxassetid://18309068903",
       "Order": 26,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+        "RoleColor": "0.596078, 0.592157, 0.603922 - (Color3)",
+        "ShirtColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+        "SkinColor": "0.298039, 0.313726, 0.337255 - (Color3)"
+      },
       "Rarity": "Mythic",
       "Variants": {
         "SWATNoShield": {
           "Description": "to just serve. serving.",
           "DisplayName": "SWAT (no shield)",
           "Image": "rbxassetid://18309142066",
+          "PreviewColors": {
+            "PantsColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+            "RoleColor": "0.596078, 0.592157, 0.603922 - (Color3)",
+            "ShirtColor": "0.172549, 0.188235, 0.211765 - (Color3)",
+            "SkinColor": "0.298039, 0.313726, 0.337255 - (Color3)"
+          },
           "Price": 0,
           "Rarity": ""
         }
@@ -1383,6 +2398,12 @@
       "DisplayName": "samurai",
       "Image": "rbxassetid://136640068908045",
       "Order": 262,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.243137, 0.305882 - (Color3)",
+        "RoleColor": "0.960784, 0.145098, 0.0823529 - (Color3)",
+        "ShirtColor": "0.960784, 0.145098, 0.0823529 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Scientist": {
@@ -1395,6 +2416,12 @@
       "DisplayName": "scientist",
       "Image": "rbxassetid://90970995183033",
       "Order": 15,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.243137, 0.25098 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.768627, 0.768627, 0.784314 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Scout": {
@@ -1404,6 +2431,12 @@
       "DisplayName": "scout",
       "Image": "rbxassetid://112225487612456",
       "Order": 239,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.376471, 0.321569 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.913725, 0.737255, 0.619608 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Shark": {
@@ -1414,6 +2447,14 @@
       "Exclude": true,
       "Image": "rbxassetid://98185756050660",
       "Order": 277,
+      "PreviewColors": {
+        "ArmsColor": "0, 0.286275, 0.705882 - (Color3)",
+        "HeadColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "PantsColor": "0, 0.219608, 0.580392 - (Color3)",
+        "RoleColor": "0, 0.286275, 0.705882 - (Color3)",
+        "ShirtColor": "0, 0.286275, 0.705882 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "SummerBundle"
     },
     "ShortFuse": {
@@ -1426,6 +2467,12 @@
       "DisplayName": "shortfuse",
       "Image": "rbxassetid://80430844055890",
       "Order": 132,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.337255, 0.164706 - (Color3)",
+        "RoleColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "ShirtColor": "0.854902, 0.521569, 0.254902 - (Color3)",
+        "SkinColor": "0.847059, 0.529412, 0.286275 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Skater": {
@@ -1435,6 +2482,12 @@
       "DisplayName": "skater",
       "Image": "rbxassetid://17859345636",
       "Order": 1,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.0784314, 0.0784314 - (Color3)",
+        "RoleColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "ShirtColor": "0.721569, 0.109804, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Sleep": {
@@ -1444,6 +2497,12 @@
       "DisplayName": "sleep",
       "Image": "rbxassetid://101159726715308",
       "Order": 102,
+      "PreviewColors": {
+        "PantsColor": "0.509804, 0.513726, 0.529412 - (Color3)",
+        "RoleColor": "0.356863, 0.364706, 0.411765 - (Color3)",
+        "ShirtColor": "0.356863, 0.364706, 0.411765 - (Color3)",
+        "SkinColor": "0.815686, 0.815686, 0.831373 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Slenderman": {
@@ -1452,6 +2511,12 @@
       "DisplayName": "slenderman",
       "Image": "rbxassetid://18823365296",
       "Order": 219,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "Slim": {
@@ -1461,7 +2526,29 @@
       "DisplayName": "slim man",
       "Image": "rbxassetid://109332746667535",
       "Order": 110,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.109804 - (Color3)",
+        "RoleColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "ShirtColor": "0.109804, 0.109804, 0.12549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Outrageous"
+    },
+    "SnowGal": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "when is this shift over",
+      "DisplayName": "snow gal",
+      "Exclude": true,
+      "Image": "rbxassetid://80200128752609",
+      "Order": 284,
+      "PreviewColors": {
+        "PantsColor": "0.470588, 0.313726, 0.254902 - (Color3)",
+        "RoleColor": "0.901961, 0.176471, 0.313726 - (Color3)",
+        "ShirtColor": "0.941176, 0.411765, 0.215686 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Epic"
     },
     "Snowman": {
       "Author": "SnowyCrest",
@@ -1470,6 +2557,12 @@
       "DisplayName": "snowman",
       "Image": "rbxassetid://104959605588933",
       "Order": 112,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.721569, 0.737255 - (Color3)",
+        "RoleColor": "0.815686, 0.815686, 0.815686 - (Color3)",
+        "ShirtColor": "0.815686, 0.815686, 0.815686 - (Color3)",
+        "SkinColor": "0.815686, 0.815686, 0.815686 - (Color3)"
+      },
       "Rarity": "Holiday2024"
     },
     "Soldier": {
@@ -1479,6 +2572,12 @@
       "DisplayName": "soldier",
       "Image": "rbxassetid://118843484344960",
       "Order": 238,
+      "PreviewColors": {
+        "PantsColor": "0.360784, 0.305882, 0.266667 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.913725, 0.737255, 0.619608 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "Spade Knight": {
@@ -1488,6 +2587,12 @@
       "DisplayName": "spade knight",
       "Image": "rbxassetid://73314681431772",
       "Order": 241,
+      "PreviewColors": {
+        "PantsColor": "0.156863, 0.235294, 0.580392 - (Color3)",
+        "RoleColor": "0.219608, 0.321569, 0.768627 - (Color3)",
+        "ShirtColor": "0.219608, 0.321569, 0.768627 - (Color3)",
+        "SkinColor": "0.219608, 0.321569, 0.768627 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Sparkletime": {
@@ -1497,6 +2602,12 @@
       "DisplayName": "sparkletime",
       "Image": "rbxassetid://17859345069",
       "Order": 21,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.141176, 0.156863 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0.223529, 0.235294 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Split": {
@@ -1504,6 +2615,14 @@
       "DisplayName": "split",
       "Image": "rbxassetid://102455348215066",
       "Order": 196,
+      "PreviewColors": {
+        "HeadColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RightArmColor": "0.992157, 0.917647, 0.552941 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.501961, 0.470588, 0.329412 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Spy": {
@@ -1513,6 +2632,12 @@
       "DisplayName": "spy",
       "Image": "rbxassetid://80948809243368",
       "Order": 237,
+      "PreviewColors": {
+        "PantsColor": "0.329412, 0.235294, 0.203922 - (Color3)",
+        "RoleColor": "0.439216, 0.305882, 0.25098 - (Color3)",
+        "ShirtColor": "0.439216, 0.305882, 0.25098 - (Color3)",
+        "SkinColor": "0.658824, 0.501961, 0.423529 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "StarGuardian": {
@@ -1523,6 +2648,12 @@
       "DisplayName": "star guardian",
       "Image": "rbxassetid://90068073267489",
       "Order": 130,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.243137 - (Color3)",
+        "SkinColor": "0.878431, 0.243137, 0.243137 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "StarWarrior": {
@@ -1532,6 +2663,12 @@
       "DisplayName": "star warrior",
       "Image": "rbxassetid://121573110687514",
       "Order": 129,
+      "PreviewColors": {
+        "PantsColor": "0.439216, 0.14902, 0.768627 - (Color3)",
+        "RoleColor": "0.517647, 0.180392, 0.862745 - (Color3)",
+        "ShirtColor": "0.517647, 0.180392, 0.862745 - (Color3)",
+        "SkinColor": "0.768627, 0.878431, 0.92549 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "StickerManiac": {
@@ -1541,6 +2678,12 @@
       "DisplayName": "sticker maniac",
       "Image": "rbxassetid://18307756841",
       "Order": 25,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.188235, 0.486275 - (Color3)",
+        "RoleColor": "0.164706, 0.235294, 0.596078 - (Color3)",
+        "ShirtColor": "0.164706, 0.235294, 0.596078 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "Student": {
@@ -1548,6 +2691,12 @@
       "DisplayName": "student",
       "Image": "rbxassetid://108646799547480",
       "Order": 197,
+      "PreviewColors": {
+        "PantsColor": "0.219608, 0.25098, 0.305882 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.580392, 0.658824, 0.823529 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "SuperHero": {
@@ -1557,6 +2706,12 @@
       "DisplayName": "super hero",
       "Image": "rbxassetid://95524851859534",
       "Order": 139,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.141176, 0.439216 - (Color3)",
+        "RoleColor": "0.188235, 0.156863, 0.494118 - (Color3)",
+        "ShirtColor": "0.188235, 0.156863, 0.494118 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "SuperTagger": {
@@ -1566,6 +2721,12 @@
       "DisplayName": "super tagger",
       "Image": "rbxassetid://82573960861069",
       "Order": 212,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.4, 0.909804 - (Color3)",
+        "RoleColor": "1, 0.533333, 0.188235 - (Color3)",
+        "ShirtColor": "0.164706, 0.4, 0.909804 - (Color3)",
+        "SkinColor": "0.933333, 0.745098, 0.596078 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "Sweater": {
@@ -1575,6 +2736,28 @@
       "DisplayName": "sweater weather",
       "Image": "rbxassetid://128527363280887",
       "Order": 126,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.203922, 0.321569 - (Color3)",
+        "RoleColor": "0.133333, 0.517647, 0.721569 - (Color3)",
+        "ShirtColor": "0.133333, 0.517647, 0.721569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
+      "Rarity": "Legendary"
+    },
+    "SweetBon": {
+      "Author": "GlaresOfChaos",
+      "AuthorsNew": "320935834",
+      "Description": "boss, can i leave?",
+      "DisplayName": "sweet bon",
+      "Exclude": true,
+      "Image": "rbxassetid://128860185962345",
+      "Order": 285,
+      "PreviewColors": {
+        "PantsColor": "0.105882, 0.164706, 0.207843 - (Color3)",
+        "RoleColor": "1, 0.34902, 0.34902 - (Color3)",
+        "ShirtColor": "1, 0.34902, 0.34902 - (Color3)",
+        "SkinColor": "0.8, 0.556863, 0.411765 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "SwordMaster": {
@@ -1582,6 +2765,13 @@
       "DisplayName": "swordmaster",
       "Image": "rbxassetid://136541314626015",
       "Order": 199,
+      "PreviewColors": {
+        "ArmsColor": "0.14902, 0.298039, 0.721569 - (Color3)",
+        "PantsColor": "0.12549, 0.243137, 0.596078 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.14902, 0.298039, 0.721569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "THEBLOXER": {
@@ -1591,6 +2781,12 @@
       "DisplayName": "the bloxler",
       "Image": "rbxassetid://128250763905061",
       "Order": 108,
+      "PreviewColors": {
+        "PantsColor": "0.211765, 0.211765, 0.235294 - (Color3)",
+        "RoleColor": "1, 0.615686, 1 - (Color3)",
+        "ShirtColor": "0.14902, 0.14902, 0.172549 - (Color3)",
+        "SkinColor": "1, 0.615686, 1 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "Tagbot": {
@@ -1602,6 +2798,12 @@
       "Exclude": true,
       "Image": "rbxassetid://107040202334519",
       "Order": 281,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.227451, 0.203922 - (Color3)",
+        "RoleColor": "0.376471, 0.25098, 0.227451 - (Color3)",
+        "ShirtColor": "0.376471, 0.25098, 0.227451 - (Color3)",
+        "SkinColor": "0.964706, 0.92549, 0.67451 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "TaggerDrone": {
@@ -1611,6 +2813,12 @@
       "DisplayName": "tagger drone",
       "Image": "rbxassetid://122272109562996",
       "Order": 264,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "RoleColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "The Bold Action Man": {
@@ -1620,6 +2828,12 @@
       "DisplayName": "the bold action man",
       "Image": "rbxassetid://120729555446175",
       "Order": 240,
+      "PreviewColors": {
+        "PantsColor": "0.501961, 0.109804, 0.0784314 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.635294, 0.141176, 0.109804 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "TheArcader": {
@@ -1629,6 +2843,12 @@
       "DisplayName": "the arcader",
       "Image": "rbxassetid://103566903136012",
       "Order": 207,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.25098, 0.329412 - (Color3)",
+        "RoleColor": "0.603922, 0.65098, 1 - (Color3)",
+        "ShirtColor": "0.603922, 0.65098, 1 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "TheComedian": {
@@ -1638,7 +2858,28 @@
       "DisplayName": "the comedian",
       "Image": "rbxassetid://124677749805798",
       "Order": 208,
+      "PreviewColors": {
+        "ArmsColor": "1, 0.870588, 0.164706 - (Color3)",
+        "HeadColor": "0.431373, 0.698039, 0.243137 - (Color3)",
+        "PantsColor": "0.843137, 0.721569, 0.12549 - (Color3)",
+        "RoleColor": "1, 0.870588, 0.164706 - (Color3)",
+        "ShirtColor": "1, 0.870588, 0.164706 - (Color3)",
+        "SkinColor": "0.431373, 0.698039, 0.243137 - (Color3)"
+      },
       "Rarity": "Legendary"
+    },
+    "TheLegend": {
+      "Description": "give me one more tag",
+      "DisplayName": "the legend",
+      "Image": "rbxassetid://109241805027839",
+      "Order": 290,
+      "PreviewColors": {
+        "PantsColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "RoleColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "ShirtColor": "0.882353, 0.117647, 0.117647 - (Color3)",
+        "SkinColor": "0.8, 0.556863, 0.411765 - (Color3)"
+      },
+      "Rarity": "Outrageous"
     },
     "TheRunner": {
       "Author": "GlaresOfChaos",
@@ -1647,6 +2888,12 @@
       "DisplayName": "parkourist",
       "Image": "rbxassetid://18771674198",
       "Order": 45,
+      "PreviewColors": {
+        "PantsColor": "0.854902, 0.8, 0.556863 - (Color3)",
+        "RoleColor": "0.768627, 0.160784, 0.160784 - (Color3)",
+        "ShirtColor": "0.768627, 0.160784, 0.160784 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "TheStalker": {
@@ -1655,6 +2902,12 @@
       "DisplayName": "the stalker",
       "Image": "rbxassetid://17599428840",
       "Order": 169,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0784314, 0.0784314 - (Color3)",
+        "SkinColor": "1, 1, 1 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -1665,6 +2918,12 @@
       "DisplayName": "toonguy",
       "Image": "rbxassetid://118963642219204",
       "Order": 206,
+      "PreviewColors": {
+        "PantsColor": "0.619608, 0.619608, 0.635294 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.92549, 0.92549, 0.941176 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "ToyFigure": {
@@ -1674,6 +2933,12 @@
       "DisplayName": "toy figure",
       "Image": "rbxassetid://18771641611",
       "Order": 18,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "ToyNico": {
@@ -1682,6 +2947,12 @@
       "DisplayName": "toy Nicolai",
       "Image": "rbxassetid://17590581201",
       "Order": 172,
+      "PreviewColors": {
+        "PantsColor": "0.156863, 0.156863, 0.156863 - (Color3)",
+        "RoleColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "ShirtColor": "0.596078, 0.0784314, 0.0862745 - (Color3)",
+        "SkinColor": "0.596078, 0.596078, 0.611765 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -1695,6 +2966,12 @@
       "DisplayName": "track runner",
       "Image": "rbxassetid://17713547536",
       "Order": 43,
+      "PreviewColors": {
+        "PantsColor": "0.14902, 0.164706, 0.196078 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "TreasureFinder": {
@@ -1708,6 +2985,12 @@
       "Exclude": true,
       "Image": "rbxassetid://18769330288",
       "Order": 61,
+      "PreviewColors": {
+        "PantsColor": "1, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.878431, 0.745098, 0.635294 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous"
     },
@@ -1720,6 +3003,12 @@
       "Exclude": true,
       "Image": "rbxassetid://18628306440",
       "Order": 57,
+      "PreviewColors": {
+        "PantsColor": "0.580392, 0.580392, 0.596078 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.768627, 0.156863, 0.109804 - (Color3)"
+      },
       "Price": 25000,
       "Rarity": "Outrageous"
     },
@@ -1731,6 +3020,12 @@
       "Exclude": true,
       "Image": "rbxassetid://107670714991865",
       "Order": 276,
+      "PreviewColors": {
+        "PantsColor": "0.643137, 0.054902, 0.054902 - (Color3)",
+        "RoleColor": "0.831373, 0.0705882, 0.0705882 - (Color3)",
+        "ShirtColor": "0.768627, 0.0627451, 0.0627451 - (Color3)",
+        "SkinColor": "0.992157, 0.933333, 0.698039 - (Color3)"
+      },
       "Rarity": "SummerBundle"
     },
     "Urotsuki": {
@@ -1739,6 +3034,12 @@
       "DisplayName": "urotsuki",
       "Image": "rbxassetid://17600714112",
       "Order": 160,
+      "PreviewColors": {
+        "PantsColor": "0.337255, 0.258824, 0.215686 - (Color3)",
+        "RoleColor": "0.470588, 0.384314, 0.321569 - (Color3)",
+        "ShirtColor": "0.470588, 0.384314, 0.321569 - (Color3)",
+        "SkinColor": "0.894118, 0.729412, 0.658824 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -1749,6 +3050,12 @@
       "DisplayName": "valentad",
       "Image": "rbxassetid://137601363140576",
       "Order": 272,
+      "PreviewColors": {
+        "PantsColor": "0.619608, 0.133333, 0.243137 - (Color3)",
+        "RoleColor": "0.823529, 0.188235, 0.329412 - (Color3)",
+        "ShirtColor": "0.823529, 0.188235, 0.329412 - (Color3)",
+        "SkinColor": "0.933333, 0.768627, 0.831373 - (Color3)"
+      },
       "Rarity": "Valentines2026"
     },
     "Vampire": {
@@ -1759,6 +3066,12 @@
       "Exclude": true,
       "Image": "rbxassetid://94856671420457",
       "Order": 107,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "VampireGarfield": {
@@ -1769,6 +3082,12 @@
       "Exclude": true,
       "Image": "rbxassetid://107040202334519",
       "Order": 280,
+      "PreviewColors": {
+        "PantsColor": "0.345098, 0.137255, 0.137255 - (Color3)",
+        "RoleColor": "0.470588, 0.298039, 0.266667 - (Color3)",
+        "ShirtColor": "0.470588, 0.298039, 0.266667 - (Color3)",
+        "SkinColor": "0.964706, 0.92549, 0.67451 - (Color3)"
+      },
       "Rarity": "HalloweenBundle"
     },
     "WEREWOLF": {
@@ -1778,6 +3097,12 @@
       "DisplayName": "werewolf",
       "Image": "rbxassetid://97776129244456",
       "Order": 88,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.14902, 0.14902 - (Color3)",
+        "RoleColor": "0.690196, 0.203922, 0.203922 - (Color3)",
+        "ShirtColor": "0.690196, 0.203922, 0.203922 - (Color3)",
+        "SkinColor": "0.690196, 0.203922, 0.203922 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "WINSTON": {
@@ -1788,6 +3113,12 @@
       "Exclude": true,
       "Image": "rbxassetid://114789370078148",
       "Order": 127,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "WITCH": {
@@ -1797,6 +3128,12 @@
       "DisplayName": "elder witch",
       "Image": "rbxassetid://100348995088653",
       "Order": 91,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.266667, 0.305882 - (Color3)",
+        "RoleColor": "0.647059, 0.239216, 0.313726 - (Color3)",
+        "ShirtColor": "0.831373, 0.2, 0.2 - (Color3)",
+        "SkinColor": "0.407843, 0.658824, 0.337255 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "Wellington": {
@@ -1805,6 +3142,12 @@
       "DisplayName": "wellington",
       "Image": "rbxassetid://18307772546",
       "Order": 263,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "WheelChairMan": {
@@ -1814,7 +3157,26 @@
       "DisplayName": "ouch",
       "Image": "rbxassetid://103558457613862",
       "Order": 265,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.105882, 0.164706, 0.207843 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
+    },
+    "WrappedGuy": {
+      "Description": "hide behind this",
+      "DisplayName": "wrapped guy",
+      "Image": "rbxassetid://74451580877003",
+      "Order": 288,
+      "PreviewColors": {
+        "PantsColor": "0.431373, 0.588235, 0.862745 - (Color3)",
+        "RoleColor": "0.235294, 0.294118, 0.509804 - (Color3)",
+        "ShirtColor": "0.235294, 0.294118, 0.509804 - (Color3)",
+        "SkinColor": "1, 0.870588, 0.784314 - (Color3)"
+      },
+      "Rarity": "Outrageous"
     },
     "ZACK": {
       "Author": "00MF00",
@@ -1824,6 +3186,12 @@
       "Exclude": true,
       "Image": "rbxassetid://78029236452370",
       "Order": 128,
+      "PreviewColors": {
+        "PantsColor": "0.109804, 0.266667, 0.341176 - (Color3)",
+        "RoleColor": "0.14902, 0.368627, 0.478431 - (Color3)",
+        "ShirtColor": "0.14902, 0.368627, 0.478431 - (Color3)",
+        "SkinColor": "0.933333, 0.784314, 0.67451 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "amongus": {
@@ -1831,6 +3199,12 @@
       "DisplayName": "crewmate",
       "Image": "rbxassetid://17580108039",
       "Order": 38,
+      "PreviewColors": {
+        "PantsColor": "0.803922, 0.0470588, 0.0470588 - (Color3)",
+        "RoleColor": "0.921569, 0.0705882, 0.0705882 - (Color3)",
+        "ShirtColor": "0.921569, 0.0705882, 0.0705882 - (Color3)",
+        "SkinColor": "0.921569, 0.0705882, 0.0705882 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "arsonist": {
@@ -1841,6 +3215,12 @@
       "DisplayName": "arsonist",
       "Image": "rbxassetid://135645851118660",
       "Order": 246,
+      "PreviewColors": {
+        "PantsColor": "0.0470588, 0.027451, 0.0941176 - (Color3)",
+        "RoleColor": "1, 0.65098, 0.0470588 - (Color3)",
+        "ShirtColor": "1, 0.372549, 0.164706 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "bear": {
@@ -1848,6 +3228,12 @@
       "DisplayName": "bear",
       "Image": "rbxassetid://18764066012",
       "Order": 37,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.258824, 0.172549 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.470588, 0.329412, 0.219608 - (Color3)",
+        "SkinColor": "0.454902, 0.337255, 0.211765 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "bobby": {
@@ -1857,6 +3243,12 @@
       "DisplayName": "bobby",
       "Image": "rbxassetid://108805651682269",
       "Order": 146,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.196078, 0.235294 - (Color3)",
+        "RoleColor": "0.243137, 0.266667, 0.313726 - (Color3)",
+        "ShirtColor": "0.243137, 0.266667, 0.313726 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "CICollab"
     },
     "bomberman_outfit": {
@@ -1866,6 +3258,12 @@
       "DisplayName": "bomberman",
       "Image": "rbxassetid://117519768723036",
       "Order": 120,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "boss zombie": {
@@ -1873,6 +3271,12 @@
       "DisplayName": "boss zombie",
       "Image": "rbxassetid://17580113724",
       "Order": 51,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "RoleColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "ShirtColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "SkinColor": "0.298039, 0.564706, 0.266667 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "brickbattler": {
@@ -1882,6 +3286,12 @@
       "DisplayName": "brickbattler",
       "Image": "rbxassetid://17713547346",
       "Order": 40,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "browncoat": {
@@ -1894,6 +3304,12 @@
       "DisplayName": "browncoat",
       "Image": "rbxassetid://75324262176418",
       "Order": 134,
+      "PreviewColors": {
+        "PantsColor": "0.486275, 0.360784, 0.27451 - (Color3)",
+        "RoleColor": "0.298039, 0.243137, 0.258824 - (Color3)",
+        "ShirtColor": "0.298039, 0.243137, 0.258824 - (Color3)",
+        "SkinColor": "0.462745, 0.596078, 0.360784 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "businessman": {
@@ -1903,6 +3319,12 @@
       "DisplayName": "businessman",
       "Image": "rbxassetid://77473283823941",
       "Order": 77,
+      "PreviewColors": {
+        "PantsColor": "0.384314, 0.305882, 0.258824 - (Color3)",
+        "RoleColor": "0.298039, 0.298039, 0.290196 - (Color3)",
+        "ShirtColor": "0.298039, 0.298039, 0.290196 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "card": {
@@ -1911,6 +3333,12 @@
       "DisplayName": "card",
       "Image": "rbxassetid://18565542713",
       "Order": 153,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.439216, 0.698039 - (Color3)",
+        "RoleColor": "0.407843, 0.635294, 0.886275 - (Color3)",
+        "ShirtColor": "0.407843, 0.635294, 0.886275 - (Color3)",
+        "SkinColor": "0.792157, 0.796078, 0.819608 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -1922,6 +3350,12 @@
       "DisplayName": "career boy",
       "Image": "rbxassetid://135645851118660",
       "Order": 253,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "chef": {
@@ -1931,6 +3365,12 @@
       "DisplayName": "meatball",
       "Image": "rbxassetid://85890353747017 ",
       "Order": 69,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.658824, 0.282353, 0.219608 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "chemist": {
@@ -1941,6 +3381,12 @@
       "DisplayName": "chemist",
       "Image": "rbxassetid://135645851118660",
       "Order": 250,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.054902, 0.458824, 0.74902 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "classic": {
@@ -1948,12 +3394,24 @@
       "DisplayName": "classic",
       "Image": "rbxassetid://17598759531",
       "Order": 27,
+      "PreviewColors": {
+        "PantsColor": "0.101961, 0.14902, 0.188235 - (Color3)",
+        "RoleColor": "0.133333, 0.188235, 0.235294 - (Color3)",
+        "ShirtColor": "0.133333, 0.188235, 0.235294 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Common",
       "Variants": {
         "template": {
           "Description": "shoutout my boy Dummy",
           "DisplayName": "template",
           "Image": "rbxassetid://17599770276",
+          "PreviewColors": {
+            "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "RoleColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "ShirtColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+            "SkinColor": "0.556863, 0.556863, 0.572549 - (Color3)"
+          },
           "Price": 0,
           "Rarity": ""
         }
@@ -1964,6 +3422,12 @@
       "DisplayName": "zombie",
       "Image": "rbxassetid://17580943639",
       "Order": 28,
+      "PreviewColors": {
+        "PantsColor": "0.172549, 0.266667, 0.12549 - (Color3)",
+        "RoleColor": "0.227451, 0.360784, 0.164706 - (Color3)",
+        "ShirtColor": "0.227451, 0.360784, 0.164706 - (Color3)",
+        "SkinColor": "0.376471, 0.572549, 0.203922 - (Color3)"
+      },
       "Rarity": "Common"
     },
     "climber": {
@@ -1974,6 +3438,12 @@
       "Exclude": true,
       "Image": "rbxassetid://139378574476492",
       "Order": 74,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.282353, 0.305882, 0.423529 - (Color3)",
+        "SkinColor": "0.376471, 0.4, 0.501961 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "cola": {
@@ -1983,6 +3453,12 @@
       "DisplayName": "cola",
       "Image": "rbxassetid://109554296652420",
       "Order": 82,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.533333, 0.541176, 0.556863 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "creeper": {
@@ -1990,6 +3466,12 @@
       "DisplayName": "creeper",
       "Image": "rbxassetid://17599553547",
       "Order": 46,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.376471, 0.109804 - (Color3)",
+        "RoleColor": "0.219608, 0.486275, 0.14902 - (Color3)",
+        "ShirtColor": "0.219608, 0.486275, 0.14902 - (Color3)",
+        "SkinColor": "0.266667, 0.52549, 0.188235 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "cybernetic": {
@@ -1998,6 +3480,12 @@
       "DisplayName": "cybernetic",
       "Image": "rbxassetid://108522739918125",
       "Order": 65,
+      "PreviewColors": {
+        "PantsColor": "0.592157, 0, 0 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "cyberpunk": {
@@ -2006,6 +3494,12 @@
       "DisplayName": "cyberpunk",
       "Image": "rbxassetid://129168132498847",
       "Order": 66,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "demonduster": {
@@ -2015,6 +3509,12 @@
       "DisplayName": "demon duster",
       "Image": "rbxassetid://122550990529325",
       "Order": 98,
+      "PreviewColors": {
+        "PantsColor": "0.164706, 0.14902, 0.156863 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.188235, 0.172549, 0.180392 - (Color3)",
+        "SkinColor": "0.8, 0.784314, 0.8 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "dino": {
@@ -2024,6 +3524,12 @@
       "DisplayName": "dino",
       "Image": "rbxassetid://132571988618048",
       "Order": 80,
+      "PreviewColors": {
+        "PantsColor": "0.219608, 0.470588, 0.14902 - (Color3)",
+        "RoleColor": "0.290196, 0.603922, 0.196078 - (Color3)",
+        "ShirtColor": "0.290196, 0.603922, 0.196078 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "diver": {
@@ -2034,6 +3540,12 @@
       "Exclude": true,
       "Image": "rbxassetid://109884807121547",
       "Order": 81,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "doge": {
@@ -2041,6 +3553,12 @@
       "DisplayName": "doge",
       "Image": "rbxassetid://17590395193",
       "Order": 33,
+      "PreviewColors": {
+        "PantsColor": "0.772549, 0.623529, 0.282353 - (Color3)",
+        "RoleColor": "0.784314, 0.803922, 0.6 - (Color3)",
+        "ShirtColor": "0.780392, 0.67451, 0.470588 - (Color3)",
+        "SkinColor": "0.784314, 0.803922, 0.6 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "drone": {
@@ -2049,6 +3567,12 @@
       "DisplayName": "droneTest",
       "Image": "rbxassetid://17600045598",
       "Order": 157,
+      "PreviewColors": {
+        "PantsColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.639216, 0.635294, 0.647059 - (Color3)",
+        "SkinColor": "1, 0, 0 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2058,6 +3582,14 @@
       "Exclude": true,
       "Image": "rbxassetid://17581178891",
       "Order": 48,
+      "PreviewColors": {
+        "ArmsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "HeadColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "PantsColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "RoleColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "ShirtColor": "0.886275, 0.45098, 0.0745098 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "ew": {
@@ -2066,6 +3598,12 @@
       "DisplayName": "ew",
       "Image": "rbxassetid://17580852557",
       "Order": 156,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2076,6 +3614,12 @@
       "DisplayName": "farmer",
       "Image": "rbxassetid://96053665485058",
       "Order": 78,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "garfield": {
@@ -2083,19 +3627,37 @@
       "DisplayName": "garfield",
       "Image": "rbxassetid://17580699919",
       "Order": 9,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Uncommon",
       "Variants": {
         "Reggie": {
           "Description": "reginald",
           "DisplayName": "reggie",
           "Image": "rbxassetid://17581451755",
-          "LayoutOrder": 1
+          "LayoutOrder": 1,
+          "PreviewColors": {
+            "PantsColor": "0.592157, 0, 0 - (Color3)",
+            "RoleColor": "1, 0, 0 - (Color3)",
+            "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
         },
         "Tourist": {
           "Description": "wish you were here!",
           "DisplayName": "tourist",
           "Image": "rbxassetid://17615695818",
-          "LayoutOrder": 99
+          "LayoutOrder": 99,
+          "PreviewColors": {
+            "PantsColor": "0.203922, 0.360784, 0.52549 - (Color3)",
+            "RoleColor": "1, 1, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
         }
       }
     },
@@ -2107,6 +3669,12 @@
       "Exclude": true,
       "Image": "rbxassetid://89989402139338 ",
       "Order": 67,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.14902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "glassblower": {
@@ -2116,6 +3684,12 @@
       "DisplayName": "glassblower",
       "Image": "rbxassetid://73232748278350",
       "Order": 73,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "god": {
@@ -2124,6 +3698,12 @@
       "DisplayName": "god",
       "Image": "rbxassetid://18307772546",
       "Order": 217,
+      "PreviewColors": {
+        "PantsColor": "0.0705882, 0.0705882, 0.0705882 - (Color3)",
+        "RoleColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)",
+        "SkinColor": "0.0941176, 0.0941176, 0.0941176 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "gorilla": {
@@ -2131,6 +3711,12 @@
       "DisplayName": "gorilla",
       "Image": "rbxassetid://85699219864295",
       "Order": 154,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Special"
     },
     "guest": {
@@ -2138,6 +3724,12 @@
       "DisplayName": "guest",
       "Image": "rbxassetid://17581016291",
       "Order": 32,
+      "PreviewColors": {
+        "PantsColor": "0.133333, 0.133333, 0.133333 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "0.133333, 0.133333, 0.133333 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "jason": {
@@ -2147,6 +3739,12 @@
       "DisplayName": "jason",
       "Image": "rbxassetid://77704621905028",
       "Order": 143,
+      "PreviewColors": {
+        "PantsColor": "0.556863, 0.423529, 0.133333 - (Color3)",
+        "RoleColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "ShirtColor": "0.164706, 0.164706, 0.180392 - (Color3)",
+        "SkinColor": "0.921569, 0.909804, 0.878431 - (Color3)"
+      },
       "Rarity": "CICollab"
     },
     "jungle_dweller_outfit": {
@@ -2156,6 +3754,12 @@
       "DisplayName": "jungle dweller",
       "Image": "rbxassetid://18976566375",
       "Order": 63,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.164706, 0.305882, 0.439216 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "lich": {
@@ -2165,6 +3769,12 @@
       "DisplayName": "primordial",
       "Image": "rbxassetid://91230082920842",
       "Order": 87,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.25098, 0.376471 - (Color3)",
+        "RoleColor": "0.278431, 0.411765, 1 - (Color3)",
+        "ShirtColor": "0.282353, 0.356863, 0.690196 - (Color3)",
+        "SkinColor": "0.878431, 0.831373, 0.752941 - (Color3)"
+      },
       "Rarity": "Halloween2024"
     },
     "littlemen": {
@@ -2173,6 +3783,12 @@
       "DisplayName": "little men",
       "Image": "rbxassetid://17599990066",
       "Order": 163,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2181,6 +3797,12 @@
       "DisplayName": "lsplash",
       "Image": "rbxassetid://17599726968",
       "Order": 168,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.12549, 0.133333, 0.156863 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Special"
     },
@@ -2189,6 +3811,12 @@
       "DisplayName": "mannequin",
       "Image": "rbxassetid://17599202639",
       "Order": 35,
+      "PreviewColors": {
+        "PantsColor": "0.572549, 0.376471, 0.27451 - (Color3)",
+        "RoleColor": "0.658824, 0.439216, 0.321569 - (Color3)",
+        "ShirtColor": "0.658824, 0.439216, 0.321569 - (Color3)",
+        "SkinColor": "0.658824, 0.439216, 0.321569 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "markiplier": {
@@ -2197,6 +3825,12 @@
       "DisplayName": "markiplier",
       "Image": "rbxassetid://1739858881",
       "Order": 170,
+      "PreviewColors": {
+        "PantsColor": "0.45098, 0.486275, 0.690196 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.913725, 0.760784, 0.647059 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2205,6 +3839,12 @@
       "DisplayName": "sacred knight",
       "Image": "rbxassetid://122947897146614",
       "Order": 191,
+      "PreviewColors": {
+        "PantsColor": "0.243137, 0.258824, 0.282353 - (Color3)",
+        "RoleColor": "0.384314, 0.407843, 0.439216 - (Color3)",
+        "ShirtColor": "0.305882, 0.321569, 0.345098 - (Color3)",
+        "SkinColor": "0.384314, 0.407843, 0.439216 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "monarch's guard": {
@@ -2214,6 +3854,12 @@
       "DisplayName": "monarch's guard",
       "Image": "rbxassetid://102132281205489",
       "Order": 249,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "muffin": {
@@ -2224,6 +3870,12 @@
       "Exclude": true,
       "Image": "rbxassetid://122993254733618 ",
       "Order": 72,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "mushroom": {
@@ -2233,6 +3885,12 @@
       "DisplayName": "mushroom",
       "Image": "rbxassetid://81881502356314 ",
       "Order": 68,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "newBear": {
@@ -2241,6 +3899,12 @@
       "DisplayName": "grizz",
       "Image": "rbxassetid://87083390161384",
       "Order": 135,
+      "PreviewColors": {
+        "PantsColor": "0.407843, 0.298039, 0.219608 - (Color3)",
+        "RoleColor": "0.54902, 0.407843, 0.309804 - (Color3)",
+        "ShirtColor": "0.54902, 0.407843, 0.309804 - (Color3)",
+        "SkinColor": "0.54902, 0.407843, 0.309804 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "nightguard": {
@@ -2250,6 +3914,12 @@
       "DisplayName": "nightguard",
       "Image": "rbxassetid://116287517793946",
       "Order": 70,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "oh god": {
@@ -2260,6 +3930,12 @@
       "Exclude": true,
       "Image": "rbxassetid://17598858545",
       "Order": 50,
+      "PreviewColors": {
+        "PantsColor": "0.941176, 0.294118, 0.294118 - (Color3)",
+        "RoleColor": "1, 1, 1 - (Color3)",
+        "ShirtColor": "0.0392157, 0.431373, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "oswald": {
@@ -2268,6 +3944,12 @@
       "DisplayName": "oswald",
       "Image": "rbxassetid://17598726922",
       "Order": 166,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.290196, 0.227451 - (Color3)",
+        "RoleColor": "0.329412, 0.517647, 0.298039 - (Color3)",
+        "ShirtColor": "0.329412, 0.517647, 0.298039 - (Color3)",
+        "SkinColor": "1, 0.788235, 0.788235 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2276,6 +3958,12 @@
       "DisplayName": "outline",
       "Image": "rbxassetid://17598799271",
       "Order": 8,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "package": {
@@ -2283,6 +3971,12 @@
       "DisplayName": "package giver",
       "Image": "rbxassetid://17599622925",
       "Order": 29,
+      "PreviewColors": {
+        "PantsColor": "0.321569, 0.596078, 0.831373 - (Color3)",
+        "RoleColor": "0.321569, 0.596078, 0.831373 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
       "Rarity": "Uncommon"
     },
     "paintball": {
@@ -2290,6 +3984,12 @@
       "DisplayName": "paintball gear",
       "Image": "rbxassetid://17598629830",
       "Order": 41,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "painter_outfit": {
@@ -2300,12 +4000,24 @@
       "Exclude": true,
       "Image": "rbxassetid://18976566207",
       "Order": 64,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.572549, 0.572549, 0.588235 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "paralysis": {
       "Description": "Help",
       "DisplayName": "paralysis",
       "Order": 36,
+      "PreviewColors": {
+        "PantsColor": "0.0941176, 0.0941176, 0.109804 - (Color3)",
+        "RoleColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "ShirtColor": "0.133333, 0.133333, 0.14902 - (Color3)",
+        "SkinColor": "0.12549, 0.12549, 0.141176 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "pingus": {
@@ -2314,6 +4026,12 @@
       "DisplayName": "pingus",
       "Image": "rbxassetid://17287694937",
       "Order": 152,
+      "PreviewColors": {
+        "PantsColor": "0.141176, 0.141176, 0.156863 - (Color3)",
+        "RoleColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "ShirtColor": "0.768627, 0.156863, 0.109804 - (Color3)",
+        "SkinColor": "0.984314, 0.788235, 0.701961 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2324,6 +4042,12 @@
       "DisplayName": "player",
       "Image": "rbxassetid://71865691519473",
       "Order": 255,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "punk": {
@@ -2333,6 +4057,12 @@
       "DisplayName": "punk",
       "Image": "rbxassetid://136157793938499",
       "Order": 247,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0.25098, 0.431373, 0.639216 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "raver": {
@@ -2342,6 +4072,12 @@
       "DisplayName": "raver",
       "Image": "rbxassetid://100299010013166",
       "Order": 254,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.603922, 0.290196 - (Color3)",
+        "RoleColor": "0.776471, 0.752941, 0.321569 - (Color3)",
+        "ShirtColor": "0.776471, 0.752941, 0.321569 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "redekbob": {
@@ -2350,6 +4086,12 @@
       "DisplayName": "redekbob",
       "Image": "rbxassetid://18307772546",
       "Order": 216,
+      "PreviewColors": {
+        "PantsColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "RoleColor": "0, 0, 0 - (Color3)",
+        "ShirtColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "SkinColor": "0, 0, 0 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "reefdefender": {
@@ -2360,6 +4102,12 @@
       "DisplayName": "reef defender",
       "Image": "rbxassetid://86622600980151",
       "Order": 122,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.345098, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.670588 - (Color3)",
+        "SkinColor": "0.141176, 0.290196, 0.423529 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "rockdigger": {
@@ -2369,6 +4117,12 @@
       "DisplayName": "rockdigger",
       "Image": "rbxassetid://99223388507698",
       "Order": 76,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Common"
     },
     "rudetagger": {
@@ -2376,6 +4130,12 @@
       "DisplayName": "rude tagger",
       "Image": "rbxassetid://96108379342607",
       "Order": 192,
+      "PreviewColors": {
+        "PantsColor": "0.0862745, 0.12549, 0.243137 - (Color3)",
+        "RoleColor": "0.721569, 0.721569, 0.721569 - (Color3)",
+        "ShirtColor": "0.109804, 0.164706, 0.305882 - (Color3)",
+        "SkinColor": "0.941176, 0.933333, 0.92549 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "sailor": {
@@ -2385,6 +4145,12 @@
       "DisplayName": "sailor",
       "Image": "rbxassetid://71707117737861",
       "Order": 79,
+      "PreviewColors": {
+        "PantsColor": "0.854902, 0.854902, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.988235 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.988235 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "security": {
@@ -2394,6 +4160,12 @@
       "DisplayName": "security",
       "Image": "rbxassetid://78871012079422",
       "Order": 248,
+      "PreviewColors": {
+        "PantsColor": "0.25098, 0.431373, 0.639216 - (Color3)",
+        "RoleColor": "0, 0.254902, 0.713726 - (Color3)",
+        "ShirtColor": "0.164706, 0.470588, 0.737255 - (Color3)",
+        "SkinColor": "0.690196, 0.690196, 0.705882 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "seek": {
@@ -2403,6 +4175,12 @@
       "DisplayName": "seek",
       "Image": "rbxassetid://18307772546",
       "Order": 173,
+      "PreviewColors": {
+        "PantsColor": "0.0784314, 0.0784314, 0.0862745 - (Color3)",
+        "RoleColor": "0.6, 0.556863, 0.54902 - (Color3)",
+        "ShirtColor": "0.0941176, 0.0941176, 0.101961 - (Color3)",
+        "SkinColor": "0.6, 0.556863, 0.54902 - (Color3)"
+      },
       "Rarity": "Special"
     },
     "show host": {
@@ -2412,6 +4190,12 @@
       "DisplayName": "show host",
       "Image": "rbxassetid://125917979217953",
       "Order": 251,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.235294, 0.290196 - (Color3)",
+        "RoleColor": "0.878431, 0.243137, 0.384314 - (Color3)",
+        "ShirtColor": "0.878431, 0.243137, 0.384314 - (Color3)",
+        "SkinColor": "0.835294, 0.835294, 0.835294 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "silverfit": {
@@ -2419,6 +4203,12 @@
       "DisplayName": "silver fit",
       "Image": "rbxassetid://17599312072",
       "Order": 47,
+      "PreviewColors": {
+        "PantsColor": "1, 0, 0 - (Color3)",
+        "RoleColor": "1, 0, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "simplicity": {
@@ -2426,12 +4216,24 @@
       "DisplayName": "simplicity",
       "Image": "rbxassetid://17580746343",
       "Order": 49,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Rare",
       "Variants": {
         "Semi Simplicity": {
           "Description": "now with notches",
           "DisplayName": "semi simplicity",
-          "Image": "rbxassetid://17616225032"
+          "Image": "rbxassetid://17616225032",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0, 0.34902, 1 - (Color3)",
+            "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+            "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+          }
         }
       }
     },
@@ -2440,6 +4242,12 @@
       "DisplayName": "skeleton",
       "Image": "rbxassetid://17580996055",
       "Order": 34,
+      "PreviewColors": {
+        "PantsColor": "0.862745, 0.862745, 0.878431 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "1, 1, 1 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "spice merchant": {
@@ -2449,6 +4257,12 @@
       "DisplayName": "spice merchant",
       "Image": "rbxassetid://72285414479109",
       "Order": 83,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.878431, 0.878431, 0.894118 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "spidercovered": {
@@ -2456,6 +4270,13 @@
       "DisplayName": "spiders",
       "Image": "rbxassetid://17599019771",
       "Order": 10,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.960784, 0.803922, 0.188235 - (Color3)",
+        "TextOuterColor": "0.0666667, 0.0666667, 0.0666667 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "stronghold_brute_outfit": {
@@ -2465,6 +4286,12 @@
       "DisplayName": "the brute",
       "Image": "rbxassetid://106501873170625",
       "Order": 99,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.227451, 0.243137 - (Color3)",
+        "RoleColor": "0.529412, 0.529412, 0.529412 - (Color3)",
+        "ShirtColor": "0.0588235, 0.0588235, 0.0588235 - (Color3)",
+        "SkinColor": "0.266667, 0.266667, 0.290196 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "subspacePossess": {
@@ -2474,6 +4301,12 @@
       "DisplayName": "subspace",
       "Image": "rbxassetid://17580974595",
       "Order": 7,
+      "PreviewColors": {
+        "PantsColor": "0.482353, 0.184314, 0.482353 - (Color3)",
+        "RoleColor": "0.686275, 0.392157, 1 - (Color3)",
+        "ShirtColor": "0.482353, 0.184314, 0.482353 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "surfer": {
@@ -2483,6 +4316,12 @@
       "DisplayName": "surfer",
       "Image": "rbxassetid://116062484195543",
       "Order": 252,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "tagman": {
@@ -2492,6 +4331,13 @@
       "DisplayName": "tag man",
       "Image": "rbxassetid://103000285999507",
       "Order": 198,
+      "PreviewColors": {
+        "ArmsColor": "0.133333, 0.203922, 0.415686 - (Color3)",
+        "PantsColor": "0.109804, 0.164706, 0.345098 - (Color3)",
+        "RoleColor": "0.188235, 0.282353, 0.580392 - (Color3)",
+        "ShirtColor": "0.133333, 0.203922, 0.415686 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Epic"
     },
     "testingoutfit": {
@@ -2500,6 +4346,12 @@
       "DisplayName": "testing outfit",
       "Image": "rbxassetid://18307772546",
       "Order": 218,
+      "PreviewColors": {
+        "PantsColor": "0.376471, 0.376471, 0.376471 - (Color3)",
+        "RoleColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "ShirtColor": "0.498039, 0.498039, 0.498039 - (Color3)",
+        "SkinColor": "0.498039, 0.498039, 0.498039 - (Color3)"
+      },
       "Rarity": "Admin"
     },
     "the shadow": {
@@ -2508,6 +4360,12 @@
       "DisplayName": "the shadow",
       "Image": "rbxassetid://17599677009",
       "Order": 165,
+      "PreviewColors": {
+        "PantsColor": "0.721569, 0.721569, 0.721569 - (Color3)",
+        "RoleColor": "0.823529, 0.823529, 0.823529 - (Color3)",
+        "ShirtColor": "0.823529, 0.823529, 0.823529 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2518,18 +4376,36 @@
       "DisplayName": "the worm™",
       "Image": "rbxassetid://17580766134",
       "Order": 164,
+      "PreviewColors": {
+        "PantsColor": "0.847059, 0.439216, 0.588235 - (Color3)",
+        "RoleColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+        "ShirtColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+        "SkinColor": "0.894118, 0.529412, 0.658824 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin",
       "Variants": {
         "Round Worm": {
           "Description": "this is like equivalent to apple releasing a new phone",
           "DisplayName": "roundworm™",
-          "Image": "rbxassetid://17663761950"
+          "Image": "rbxassetid://17663761950",
+          "PreviewColors": {
+            "PantsColor": "0.847059, 0.439216, 0.588235 - (Color3)",
+            "RoleColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+            "ShirtColor": "0.909804, 0.494118, 0.643137 - (Color3)",
+            "SkinColor": "0.894118, 0.529412, 0.658824 - (Color3)"
+          }
         },
         "The Grub": {
           "Description": "my second greatest creation",
           "DisplayName": "the grub™",
-          "Image": "rbxassetid://17615864998"
+          "Image": "rbxassetid://17615864998",
+          "PreviewColors": {
+            "PantsColor": "0.721569, 0.658824, 0.52549 - (Color3)",
+            "RoleColor": "0.8, 0.760784, 0.635294 - (Color3)",
+            "ShirtColor": "0.8, 0.760784, 0.635294 - (Color3)",
+            "SkinColor": "0.839216, 0.776471, 0.635294 - (Color3)"
+          }
         }
       }
     },
@@ -2538,6 +4414,12 @@
       "DisplayName": "thundxr",
       "Image": "rbxassetid://17600151726",
       "Order": 151,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0156863, 0.686275, 0.92549 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Special"
     },
@@ -2548,11 +4430,23 @@
       "DisplayName": "toony",
       "Image": "rbxassetid://17599383150",
       "Order": 39,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0, 0.34902, 1 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Mythic",
       "Variants": {
         "toonette": {
           "DisplayName": "toonette",
-          "Image": "rbxassetid://17590297126"
+          "Image": "rbxassetid://17590297126",
+          "PreviewColors": {
+            "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+            "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+            "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+          }
         }
       }
     },
@@ -2563,6 +4457,12 @@
       "DisplayName": "trash",
       "Image": "rbxassetid://139047280416311",
       "Order": 84,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.0509804, 0.411765, 0.67451 - (Color3)"
+      },
       "Rarity": "Mythic"
     },
     "trooper": {
@@ -2572,6 +4472,12 @@
       "DisplayName": "trooper",
       "Image": "rbxassetid://114739184481680",
       "Order": 147,
+      "PreviewColors": {
+        "PantsColor": "0.227451, 0.27451, 0.180392 - (Color3)",
+        "RoleColor": "0.298039, 0.368627, 0.227451 - (Color3)",
+        "ShirtColor": "0.298039, 0.368627, 0.227451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "CICollab"
     },
     "unfathomable rage beyond recognition": {
@@ -2580,6 +4486,12 @@
       "DisplayName": "unfathomable rage",
       "Image": "rbxassetid://17580870797",
       "Order": 158,
+      "PreviewColors": {
+        "PantsColor": "0.878431, 0.878431, 0.894118 - (Color3)",
+        "RoleColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "ShirtColor": "0.972549, 0.972549, 0.972549 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Admin"
     },
@@ -2588,6 +4500,12 @@
       "DisplayName": "untanieled",
       "Image": "rbxassetid://17590328425",
       "Order": 150,
+      "PreviewColors": {
+        "PantsColor": "0, 0.8, 0.8 - (Color3)",
+        "RoleColor": "0, 1, 1 - (Color3)",
+        "ShirtColor": "0, 1, 1 - (Color3)",
+        "SkinColor": "0, 1, 1 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Special"
     },
@@ -2598,6 +4516,12 @@
       "DisplayName": "vagabond",
       "Image": "rbxassetid://126331371666602",
       "Order": 144,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "CICollab"
     },
     "vampirehunter": {
@@ -2608,6 +4532,12 @@
       "Exclude": true,
       "Image": "rbxassetid://77219172731404 ",
       "Order": 71,
+      "PreviewColors": {
+        "PantsColor": "0.2, 0.345098, 0.509804 - (Color3)",
+        "RoleColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "ShirtColor": "0.0509804, 0.411765, 0.67451 - (Color3)",
+        "SkinColor": "0.992157, 0.917647, 0.552941 - (Color3)"
+      },
       "Rarity": "Outrageous"
     },
     "vaultboy": {
@@ -2621,6 +4551,12 @@
       "Exclude": true,
       "Image": "rbxassetid://139186300067310",
       "Order": 86,
+      "PreviewColors": {
+        "PantsColor": "0.298039, 0.462745, 0.8 - (Color3)",
+        "RoleColor": "0.486275, 0.666667, 1 - (Color3)",
+        "ShirtColor": "0.486275, 0.666667, 1 - (Color3)",
+        "SkinColor": "0.639216, 0.635294, 0.647059 - (Color3)"
+      },
       "Price": 0,
       "Rarity": "Outrageous"
     },
@@ -2631,6 +4567,12 @@
       "DisplayName": "vigilante",
       "Image": "rbxassetid://113009715850078",
       "Order": 201,
+      "PreviewColors": {
+        "PantsColor": "0.0470588, 0.12549, 0.67451 - (Color3)",
+        "RoleColor": "0.0627451, 0.164706, 0.862745 - (Color3)",
+        "ShirtColor": "0.0627451, 0.164706, 0.862745 - (Color3)",
+        "SkinColor": "0.972549, 0.972549, 0.972549 - (Color3)"
+      },
       "Rarity": "Rare"
     },
     "witch": {
@@ -2640,6 +4582,12 @@
       "DisplayName": "witch",
       "Image": "rbxassetid://102177185622232",
       "Order": 75,
+      "PreviewColors": {
+        "PantsColor": "0.180392, 0.172549, 0.188235 - (Color3)",
+        "RoleColor": "0.243137, 0.235294, 0.25098 - (Color3)",
+        "ShirtColor": "0.243137, 0.235294, 0.25098 - (Color3)",
+        "SkinColor": "0.329412, 0.596078, 0.282353 - (Color3)"
+      },
       "Rarity": "Legendary"
     },
     "wizard": {
@@ -2653,9 +4601,15 @@
       "Exclude": true,
       "Image": "rbxassetid://108409761929374",
       "Order": 85,
+      "PreviewColors": {
+        "PantsColor": "0.294118, 0.247059, 0.392157 - (Color3)",
+        "RoleColor": "1, 0.666667, 0 - (Color3)",
+        "ShirtColor": "1, 0, 0.0156863 - (Color3)",
+        "SkinColor": "0.729412, 0.729412, 0.745098 - (Color3)"
+      },
       "Rarity": "Outrageous"
     }
   },
-  "PlaceVersion": 22765,
-  "Timestamp": "2026-12-12T05:10:30Z"
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
 }

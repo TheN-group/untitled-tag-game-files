@@ -213,6 +213,13 @@
       "Color": "0.164706, 0.639216, 1 - (Color3)",
       "Icon": "rbxassetid://15739378255",
       "Name": "bloxburg",
+      "Unavailable": true
+    },
+    "BloxburgTest": {
+      "Author": "@Redekbob, @ck7608, @thatchronical",
+      "Color": "0.164706, 0.639216, 1 - (Color3)",
+      "Icon": "rbxassetid://83860730104458",
+      "Name": "bloxburg",
       "Unavailable": false,
       "Variants": {
         "Chinatown": {
@@ -231,13 +238,6 @@
           "Weight": 8
         }
       }
-    },
-    "BloxburgTest": {
-      "Author": "@Redekbob, @ck7608, @thatchronical",
-      "Color": "0.164706, 0.639216, 1 - (Color3)",
-      "Icon": "rbxassetid://83860730104458",
-      "Name": "bloxburg (test)",
-      "Unavailable": false
     },
     "BloxiaSewers": {
       "Color": "0.235294, 0.309804, 0.223529 - (Color3)",
@@ -630,16 +630,36 @@
       "Author": "@Redekbob",
       "Color": "0.372549, 0.207843, 0.705882 - (Color3)",
       "Icon": "rbxassetid://84423907130095",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
       "Name": "festive town",
-      "Unavailable": false,
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Unavailable": true,
       "Weight": 15
     },
     "FestiveTown3": {
-      "Author": "@thatchronical",
+      "Author": "@thatchronical, @ck7608, @Squistic, @craigalaigg, & @Redekbob",
       "Color": "0.372549, 0.207843, 0.705882 - (Color3)",
       "Icon": "rbxassetid://84423907130095",
-      "Name": "festive town test",
-      "Unavailable": true,
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
+      "Name": "festive town",
+      "NavmeshConfig": {
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
+      "Unavailable": false,
       "Weight": 15
     },
     "FightField": {
@@ -666,7 +686,18 @@
       "Author": "@SnowyCrest",
       "Color": "0.564706, 0.647059, 0.568627 - (Color3)",
       "Icon": "rbxassetid://82538836818669",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
       "Name": "frostroads",
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
       "Tags": [
         "Community"
       ],
@@ -909,6 +940,16 @@
       "Color": "0.741176, 0.988235, 1 - (Color3)",
       "Icon": "rbxassetid://17844200995",
       "Name": "mellow mansion",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
+    "MercyHospital": {
+      "Author": "@thatchronical",
+      "Color": "0.294118, 0.0431373, 0.0470588 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "Mercy Hospital",
       "Tags": [
         "Community"
       ],
@@ -1182,7 +1223,18 @@
       "Author": "@Redekbob",
       "Color": "0.615686, 0.835294, 0.788235 - (Color3)",
       "Icon": "rbxassetid://124760556878616",
+      "IncludeGamemode": {
+        "Permafrost": true,
+        "SnowballFFA": true
+      },
       "Name": "xmas raven rock",
+      "NavmeshConfig": {
+        "AgentHeight": 7,
+        "AgentRadius": 5,
+        "JumpDistance": 54,
+        "JumpHeight": 52,
+        "Resolution": 32
+      },
       "Tags": [
         "Seasonal"
       ],
@@ -1638,7 +1690,7 @@
       "Tags": [
         "Community"
       ],
-      "Unavailable": false
+      "Unavailable": true
     },
     "ToyCastle": {
       "Color": "0.835294, 0.227451, 0.239216 - (Color3)",
@@ -2017,6 +2069,16 @@
       "Name": "santa's stronghold reboot (wip)",
       "Unavailable": true
     },
+    "ss3": {
+      "Author": "@ck7608",
+      "Color": "1, 0.643137, 0.34902 - (Color3)",
+      "Icon": "rbxassetid://18314460985",
+      "Name": "ss3",
+      "Tags": [
+        "Community"
+      ],
+      "Unavailable": true
+    },
     "wuhbluh": {
       "Color": "0, 0, 0 - (Color3)",
       "Icon": "rbxassetid://135645851118660",
@@ -2024,6 +2086,6 @@
       "Unavailable": true
     }
   },
-  "PlaceVersion": 22765,
-  "Timestamp": "2026-12-12T05:10:30Z"
+  "PlaceVersion": 22785,
+  "Timestamp": "2026-12-26T13:41:27Z"
 }
